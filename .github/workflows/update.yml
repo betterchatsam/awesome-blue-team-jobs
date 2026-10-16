@@ -1,0 +1,35 @@
+name: Update job list
+
+# Rebuilds README.md and jobs/ from https://blueteamjobs.com/feed/jobs.json
+# once a day and commits only when something changed.
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-job-list
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+      - name: Build pages from the feed
+        run: node scripts/build.mjs
+      - name: Commit changes
+        run: |
+          git add -A README.md jobs
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898299+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update job list for $(date -u +%F)"
+          git push
