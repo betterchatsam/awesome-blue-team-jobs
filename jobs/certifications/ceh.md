@@ -3,7 +3,7 @@
 
 Defensive security roles that mention CEH.
 
-**26 open jobs** · updated 2026-10-16 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ceh/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh)
+**26 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ceh/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh)
 
 [← All categories](../../README.md)
 

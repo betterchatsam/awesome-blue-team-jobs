@@ -3,12 +3,14 @@
 
 Defensive security roles based in United Kingdom, including hybrid and remote roles tied to it.
 
-**9 open jobs** · updated 2026-10-16 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb)
+**11 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Information Security Analyst (Remote in the UK)](https://blueteamjobs.com/job/information-security-analyst-remote-in-the-uk-knowbe4-3v4ksb/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | KnowBe4 | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (United Kingdom) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-16 |
+| [Snr. Information Security Analyst(Remote)](https://blueteamjobs.com/job/snr-information-security-analyst-remote-knowbe4-a9azr8/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | KnowBe4 | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (United Kingdom) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-16 |
 | [Incident Response Engineer 2](https://blueteamjobs.com/job/incident-response-engineer-2-sophos-84a3h1/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Sophos | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (United Kingdom) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-25 |
 | [Incident Response & Forensics Lead](https://blueteamjobs.com/job/incident-response-and-forensics-lead-anaplan-c1sx68/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Anaplan | [Incident Responder](../../jobs/roles/incident-responder.md) | United Kingdom | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-08-24 |
 | [Security Operations Analyst- UK](https://blueteamjobs.com/job/security-operations-analyst-uk-huntress-aswgc6/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Huntress | [SOC Analyst](../../jobs/roles/soc-analyst.md) | United Kingdom | [Mid level](../../jobs/levels/mid-level.md) | £62k–£71k/yr | 2026-08-07 |

@@ -3,7 +3,7 @@
 
 Defensive security roles based in India, including hybrid and remote roles tied to it.
 
-**15 open jobs** · updated 2026-10-16 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-in)
+**15 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-in)
 
 [← All categories](../../README.md)
 

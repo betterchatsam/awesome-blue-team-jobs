@@ -3,7 +3,7 @@
 
 Defensive security roles based in Canada, including hybrid and remote roles tied to it.
 
-**9 open jobs** · updated 2026-10-16 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca)
+**9 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca)
 
 [← All categories](../../README.md)
 
@@ -12,10 +12,10 @@ Defensive security roles based in Canada, including hybrid and remote roles tied
 | [Junior Security Engineer](https://blueteamjobs.com/job/junior-security-engineer-1password-3cbkqd/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | 1Password | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote (Canada) | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-10-15 |
 | [Senior Incident Response Consultant, Rapid Response](https://blueteamjobs.com/job/senior-incident-response-consultant-rapid-response-sophos-3vzj2h/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | Sophos | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (Canada) | [Senior](../../jobs/levels/senior.md) | CA$109k–CA$181k/yr | 2026-10-01 |
 | [Senior MDR Analyst](https://blueteamjobs.com/job/senior-mdr-analyst-blackpoint-cyber-6ks6xk/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | Blackpoint Cyber | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (Canada) | [Senior](../../jobs/levels/senior.md) | CA$108k–CA$135k/yr | 2026-09-22 |
-| [Senior Incident Response Analyst, MDR](https://blueteamjobs.com/job/senior-incident-response-analyst-mdr-sophos-asw4fy/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | Sophos | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (Canada) | [Senior](../../jobs/levels/senior.md) | CA$131k–CA$219k/yr | 2026-09-22 |
 | [Staff Security Engineer, Security Incident Response](https://blueteamjobs.com/job/staff-security-engineer-security-incident-response-1password-kjj7d4/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | 1Password | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (Canada) | [Senior](../../jobs/levels/senior.md) |  | 2026-09-14 |
 | [Security Engineer (Threat Response), Sophos Security Team (IDR)](https://blueteamjobs.com/job/security-engineer-threat-response-sophos-security-team-idr-sophos-y4fb1d/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | Sophos | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (Canada) | [Mid level](../../jobs/levels/mid-level.md) | CA$86k–CA$143k/yr | 2026-09-04 |
 | [Manager, Security Incident Response](https://blueteamjobs.com/job/manager-security-incident-response-1password-tagp2x/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | 1Password | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote (Canada) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-09-01 |
+| [Security Infrastructure Engineer](https://blueteamjobs.com/job/security-infrastructure-engineer-tailscale-6mtbft/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | Tailscale | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote (Canada) | [Mid level](../../jobs/levels/mid-level.md) | $163k–$204k/yr | 2026-08-20 |
 | [Security Infrastructure Engineer](https://blueteamjobs.com/job/security-infrastructure-engineer-tailscale-ae4694/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | Tailscale | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote (Canada) | [Mid level](../../jobs/levels/mid-level.md) | CA$218k–CA$273k/yr | 2026-08-20 |
 | [Security Operations Engineer](https://blueteamjobs.com/job/security-operations-engineer-take-two-interactive-2hpr6p/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | Take-Two Interactive | [Security Engineer](../../jobs/roles/security-engineer.md) | Canada | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-20 |
 

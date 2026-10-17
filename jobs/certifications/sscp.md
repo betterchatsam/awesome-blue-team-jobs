@@ -3,7 +3,7 @@
 
 Defensive security roles that mention SSCP.
 
-**11 open jobs** · updated 2026-10-16 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/sscp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp)
+**11 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/sscp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp)
 
 [← All categories](../../README.md)
 

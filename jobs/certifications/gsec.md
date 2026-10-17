@@ -3,12 +3,14 @@
 
 Defensive security roles that mention GSEC.
 
-**17 open jobs** · updated 2026-10-16 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gsec/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec)
+**19 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gsec/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Information Security Analyst (Remote in the UK)](https://blueteamjobs.com/job/information-security-analyst-remote-in-the-uk-knowbe4-3v4ksb/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | KnowBe4 | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (United Kingdom) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-16 |
+| [Snr. Information Security Analyst(Remote)](https://blueteamjobs.com/job/snr-information-security-analyst-remote-knowbe4-a9azr8/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | KnowBe4 | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (United Kingdom) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-16 |
 | [Cyber Incident Response Analyst](https://blueteamjobs.com/job/cyber-incident-response-analyst-accenture-federal-services-ehjqhq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Accenture Federal Services | [Incident Responder](../../jobs/roles/incident-responder.md) | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-12 |
 | [Cybersecurity Engineer (Splunk)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-horizon-industries-mxwe7z/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-07 |
 | [Security Analyst II](https://blueteamjobs.com/job/security-analyst-ii-cyderes-ea1cnq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Cyderes | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) | $70k–$75k/yr | 2026-09-30 |

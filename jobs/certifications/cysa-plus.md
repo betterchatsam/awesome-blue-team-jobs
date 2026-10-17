@@ -3,12 +3,14 @@
 
 Defensive security roles that mention CySA+.
 
-**32 open jobs** · updated 2026-10-16 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cysa-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus)
+**34 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cysa-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Information Security Analyst (Remote in the UK)](https://blueteamjobs.com/job/information-security-analyst-remote-in-the-uk-knowbe4-3v4ksb/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | KnowBe4 | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (United Kingdom) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-16 |
+| [Snr. Information Security Analyst(Remote)](https://blueteamjobs.com/job/snr-information-security-analyst-remote-knowbe4-a9azr8/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | KnowBe4 | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (United Kingdom) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-16 |
 | [Cybersecurity Engineer – Cyber Defense Operations (ISSE)](https://blueteamjobs.com/job/cybersecurity-engineer-cyber-defense-operations-isse-data-systems-analysts-inc-hhbeap/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | Data Systems Analysts, Inc. | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Charlottesville, VA | [Mid level](../../jobs/levels/mid-level.md) | $140k–$170k/yr | 2026-10-15 |
 | [Incident Response Specialist](https://blueteamjobs.com/job/incident-response-specialist-anavation-7mc2vd/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | AnaVation | [Incident Responder](../../jobs/roles/incident-responder.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) | $89k–$196k/yr | 2026-10-14 |
 | [Senior Information Systems Security Engineer](https://blueteamjobs.com/job/senior-information-systems-security-engineer-m9-solutions-m7k2e7/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | M9 Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) |  | [Senior](../../jobs/levels/senior.md) | $125k–$140k/yr | 2026-10-13 |

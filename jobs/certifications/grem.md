@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GREM.
 
-**13 open jobs** · updated 2026-10-16 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/grem/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem)
+**13 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/grem/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem)
 
 [← All categories](../../README.md)
 
@@ -13,7 +13,7 @@ Defensive security roles that mention GREM.
 | [Senior Staff Security Engineer, Security Operations](https://blueteamjobs.com/job/senior-staff-security-engineer-security-operations-robinhood-q8bzv7/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem) | Robinhood | [Security Engineer](../../jobs/roles/security-engineer.md) | Bellevue, WA | [Senior](../../jobs/levels/senior.md) | $247k–$290k/yr | 2026-10-06 |
 | [Senior Security Analyst](https://blueteamjobs.com/job/senior-security-analyst-blacksky-k5g5kr/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem) | BlackSky | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (Herndon, VA) | [Senior](../../jobs/levels/senior.md) | $80k–$90k/yr | 2026-10-02 |
 | [Principal DFIR Consultant - Remote (Anywhere in the U.S.)](https://blueteamjobs.com/job/principal-dfir-consultant-remote-anywhere-in-the-u-s-guidepoint-security-aesrnn/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem) | GuidePoint Security | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-09-14 |
-| [Senior Detection Engineer II](https://blueteamjobs.com/job/senior-detection-engineer-ii-instacart-dem419/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem) | Instacart | [Detection Engineer](../../jobs/roles/detection-engineer.md) | Remote | [Senior](../../jobs/levels/senior.md) | $230k–$243k/yr | 2026-08-24 |
+| [Senior Detection Engineer II](https://blueteamjobs.com/job/senior-detection-engineer-ii-instacart-x4a38a/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem) | Instacart | [Detection Engineer](../../jobs/roles/detection-engineer.md) | Remote | [Senior](../../jobs/levels/senior.md) | $196k–$207k/yr | 2026-08-24 |
 | [Digital Forensics Lead (CBP)](https://blueteamjobs.com/job/digital-forensics-lead-cbp-agile-defense-jjtwt8/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem) | Agile Defense | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Reston, VA (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $155k–$175k/yr | 2026-08-19 |
 | [Threat Hunt Lead (CBP)](https://blueteamjobs.com/job/threat-hunt-lead-cbp-agile-defense-2g26pv/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem) | Agile Defense | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Reston, VA (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $165k–$200k/yr | 2026-08-19 |
 | [Security Operations Center Manager (CBP)](https://blueteamjobs.com/job/security-operations-center-manager-cbp-agile-defense-s60jnp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem) | Agile Defense | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Reston, VA (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $155k–$185k/yr | 2026-08-18 |

@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GCIH.
 
-**53 open jobs** · updated 2026-10-16 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcih/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih)
+**52 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcih/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih)
 
 [← All categories](../../README.md)
 
@@ -29,7 +29,6 @@ Defensive security roles that mention GCIH.
 | [Senior Security Incident Responder](https://blueteamjobs.com/job/senior-security-incident-responder-wpp-3za7qs/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | WPP | [Incident Responder](../../jobs/roles/incident-responder.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-09-25 |
 | [Security Analyst - Tier 3 (West Coast)](https://blueteamjobs.com/job/security-analyst-tier-3-west-coast-seven-ai-t78nvk/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | Seven AI | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (United States) | [Senior](../../jobs/levels/senior.md) | $140k–$152k/yr | 2026-09-24 |
 | [Head of Security Incident Management](https://blueteamjobs.com/job/head-of-security-incident-management-wpp-9d7392/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | WPP | [Incident Responder](../../jobs/roles/incident-responder.md) |  | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-09-23 |
-| [Senior Incident Response Analyst, MDR](https://blueteamjobs.com/job/senior-incident-response-analyst-mdr-sophos-asw4fy/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | Sophos | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (Canada) | [Senior](../../jobs/levels/senior.md) | CA$131k–CA$219k/yr | 2026-09-22 |
 | [Security Analyst](https://blueteamjobs.com/job/security-analyst-litmos-bzdm1r/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | Litmos | [SOC Analyst](../../jobs/roles/soc-analyst.md) | India | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-22 |
 | [Security Threat Hunting Specialist](https://blueteamjobs.com/job/security-threat-hunting-specialist-wpp-k4cm6n/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | WPP | [Threat Hunter](../../jobs/roles/threat-hunter.md) | India | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-22 |
 | [Principal DFIR Consultant - Remote (Anywhere in the U.S.)](https://blueteamjobs.com/job/principal-dfir-consultant-remote-anywhere-in-the-u-s-guidepoint-security-aesrnn/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | GuidePoint Security | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-09-14 |

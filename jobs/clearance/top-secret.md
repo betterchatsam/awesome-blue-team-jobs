@@ -3,7 +3,7 @@
 
 Defensive security roles that require a Top Secret clearance.
 
-**29 open jobs** · updated 2026-10-16 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/top-secret/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret)
+**28 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/top-secret/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret)
 
 [← All categories](../../README.md)
 
@@ -33,7 +33,6 @@ Defensive security roles that require a Top Secret clearance.
 | [Digital Forensics and Incident Analyst (Active Top Secret Required)](https://blueteamjobs.com/job/digital-forensics-and-incident-analyst-active-top-secret-required-agile-defense-n3049s/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | Agile Defense | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Washington, DC (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-18 |
 | [Senior Cybersecurity Engineer](https://blueteamjobs.com/job/senior-cybersecurity-engineer-dark-wolf-solutions-z7m1zn/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | Dark Wolf Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Alexandria, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-07-15 |
 | [Network Security Engineer (Zscaler)](https://blueteamjobs.com/job/network-security-engineer-zscaler-ultraviolet-cyber-ftjhw7/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | UltraViolet Cyber | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote | [Mid level](../../jobs/levels/mid-level.md) | $140k–$165k/yr | 2026-07-13 |
-| [EDAT- Cyber Security Engineer- Tampa FL](https://blueteamjobs.com/job/edat-cyber-security-engineer-tampa-fl-barbaricum-e57sfc/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | Barbaricum | [Security Engineer](../../jobs/roles/security-engineer.md) | Tampa, FL | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-02 |
 | [Senior Data Security Engineer (DRM Specialist)](https://blueteamjobs.com/job/senior-data-security-engineer-drm-specialist-barbaricum-8qf5bn/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | Barbaricum | [Security Engineer](../../jobs/roles/security-engineer.md) | Tampa, FL | [Senior](../../jobs/levels/senior.md) |  | 2026-03-12 |
 | [Security Systems Engineer](https://blueteamjobs.com/job/security-systems-engineer-palantir-technologies-0bb1j9/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | Palantir Technologies | [Security Engineer](../../jobs/roles/security-engineer.md) | Denver, CO (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $95k–$142k/yr | 2018-11-13 |
 | [Security Systems Engineer](https://blueteamjobs.com/job/security-systems-engineer-palantir-technologies-dfy0n5/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | Palantir Technologies | [Security Engineer](../../jobs/roles/security-engineer.md) | New York, NY (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $95k–$142k/yr | 2018-08-23 |

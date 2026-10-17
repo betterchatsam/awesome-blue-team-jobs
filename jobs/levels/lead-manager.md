@@ -3,7 +3,7 @@
 
 Lead / manager defensive security roles.
 
-**49 open jobs** · updated 2026-10-16 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager)
+**48 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager)
 
 [← All categories](../../README.md)
 
@@ -34,7 +34,6 @@ Lead / manager defensive security roles.
 | [Digital Forensics Lead (CBP)](https://blueteamjobs.com/job/digital-forensics-lead-cbp-agile-defense-jjtwt8/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Agile Defense | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Reston, VA (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $155k–$175k/yr | 2026-08-19 |
 | [Threat Hunt Lead (CBP)](https://blueteamjobs.com/job/threat-hunt-lead-cbp-agile-defense-2g26pv/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Agile Defense | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Reston, VA (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $165k–$200k/yr | 2026-08-19 |
 | [Security Operations Center Manager (CBP)](https://blueteamjobs.com/job/security-operations-center-manager-cbp-agile-defense-s60jnp/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Agile Defense | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Reston, VA (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $155k–$185k/yr | 2026-08-18 |
-| [Principal Vulnerability Analyst](https://blueteamjobs.com/job/principal-vulnerability-analyst-dragos-39bc4s/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Dragos | [Vulnerability Management](../../jobs/roles/vulnerability-management.md) | United States | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-08-05 |
 | [Incident Response Lead, Germany (m/w/d)*](https://blueteamjobs.com/job/incident-response-lead-germany-m-w-d-coalition-rtdkq3/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Coalition | [Incident Responder](../../jobs/roles/incident-responder.md) | Germany | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-07-31 |
 | [Associate Principal Incident Responder](https://blueteamjobs.com/job/associate-principal-incident-responder-dragos-ptqsfq/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Dragos | [Incident Responder](../../jobs/roles/incident-responder.md) | United States | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-07-29 |
 | [Detection Engineering Lead](https://blueteamjobs.com/job/detection-engineering-lead-dropzone-ai-eaa8xn/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Dropzone AI | [Detection Engineer](../../jobs/roles/detection-engineer.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $200k–$250k/yr | 2026-07-20 |

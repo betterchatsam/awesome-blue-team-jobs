@@ -3,16 +3,19 @@
 
 Open SOC Analyst roles at defensive security teams.
 
-**66 open jobs** · updated 2026-10-16 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/soc-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst)
+**68 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/soc-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst)
 
 [← All categories](../../README.md)
 
 | Job | Company | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Information Security Analyst (Remote in the UK)](https://blueteamjobs.com/job/information-security-analyst-remote-in-the-uk-knowbe4-3v4ksb/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | KnowBe4 | Remote (United Kingdom) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-16 |
+| [Snr. Information Security Analyst(Remote)](https://blueteamjobs.com/job/snr-information-security-analyst-remote-knowbe4-a9azr8/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | KnowBe4 | Remote (United Kingdom) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-16 |
 | [Cybersecurity Engineer – Cyber Defense Operations (ISSE)](https://blueteamjobs.com/job/cybersecurity-engineer-cyber-defense-operations-isse-data-systems-analysts-inc-hhbeap/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Data Systems Analysts, Inc. | Charlottesville, VA | [Mid level](../../jobs/levels/mid-level.md) | $140k–$170k/yr | 2026-10-15 |
 | [Cybersecurity Specialist 2](https://blueteamjobs.com/job/cybersecurity-specialist-2-m9-solutions-mfd8we/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | M9 Solutions |  | [Mid level](../../jobs/levels/mid-level.md) | $60k–$180k/yr | 2026-10-13 |
 | [Security Analyst II: Guardian](https://blueteamjobs.com/job/security-analyst-ii-guardian-cyderes-ca28tf/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Cyderes | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) | $68k–$75k/yr | 2026-10-06 |
 | [Senior Security Analyst](https://blueteamjobs.com/job/senior-security-analyst-blacksky-k5g5kr/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | BlackSky | Remote (Herndon, VA) | [Senior](../../jobs/levels/senior.md) | $80k–$90k/yr | 2026-10-02 |
+| [Triage Analyst](https://blueteamjobs.com/job/triage-analyst-accenture-federal-services-0trc5w/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Accenture Federal Services | Lorton, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-02 |
 | [Triage Analyst](https://blueteamjobs.com/job/triage-analyst-accenture-federal-services-61gt04/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Accenture Federal Services | Lorton, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-02 |
 | [Security Analyst](https://blueteamjobs.com/job/security-analyst-lyft-8heb1h/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Lyft | Mexico | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-01 |
 | [Information Security Analyst](https://blueteamjobs.com/job/information-security-analyst-skyepoint-decisions-ab1fmw/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | SkyePoint Decisions | Springfield, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-30 |
@@ -41,7 +44,6 @@ Open SOC Analyst roles at defensive security teams.
 | [Cybersecurity Specialist - ACWS](https://blueteamjobs.com/job/cybersecurity-specialist-acws-data-systems-analysts-inc-55dv9q/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Data Systems Analysts, Inc. | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) | $135k–$145k/yr | 2026-09-01 |
 | [SOC Analyst](https://blueteamjobs.com/job/soc-analyst-cato-networks-q5fksy/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Cato Networks | Philippines | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-27 |
 | [Security Analyst - Tier 2](https://blueteamjobs.com/job/security-analyst-tier-2-seven-ai-49w1e0/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Seven AI | Boston, MA (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $100k–$140k/yr | 2026-08-26 |
-| [Security Analyst](https://blueteamjobs.com/job/security-analyst-stripe-6byfxf/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Stripe | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-19 |
 | [Senior MDR Analyst](https://blueteamjobs.com/job/senior-mdr-analyst-blackpoint-cyber-755r5b/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Blackpoint Cyber | Remote (United States) | [Senior](../../jobs/levels/senior.md) | $115k–$128k/yr | 2026-08-11 |
 | [Security Operations Analyst- UK](https://blueteamjobs.com/job/security-operations-analyst-uk-huntress-aswgc6/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Huntress | United Kingdom | [Mid level](../../jobs/levels/mid-level.md) | £62k–£71k/yr | 2026-08-07 |
 | [Security Operations Analyst- Ireland](https://blueteamjobs.com/job/security-operations-analyst-ireland-huntress-qc5sts/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Huntress | Ireland | [Mid level](../../jobs/levels/mid-level.md) | €70k–€90k/yr | 2026-08-07 |

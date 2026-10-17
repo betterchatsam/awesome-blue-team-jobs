@@ -3,7 +3,7 @@
 
 Open Detection Engineer roles at defensive security teams.
 
-**19 open jobs** · updated 2026-10-16 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/detection-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer)
+**20 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/detection-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer)
 
 [← All categories](../../README.md)
 
@@ -19,11 +19,12 @@ Open Detection Engineer roles at defensive security teams.
 | [Staff Detection Engineer](https://blueteamjobs.com/job/staff-detection-engineer-zscaler-svhzgy/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Zscaler |  | [Senior](../../jobs/levels/senior.md) |  | 2026-09-01 |
 | [Senior Threat Detection Engineer](https://blueteamjobs.com/job/senior-threat-detection-engineer-dragos-10bf63/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Dragos | United States | [Senior](../../jobs/levels/senior.md) |  | 2026-08-31 |
 | [Threat Detection Engineer (Cloud Security)](https://blueteamjobs.com/job/threat-detection-engineer-cloud-security-dark-wolf-solutions-786brs/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Dark Wolf Solutions | Ogden, UT | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-31 |
-| [Senior Detection Engineer II](https://blueteamjobs.com/job/senior-detection-engineer-ii-instacart-dem419/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Instacart | Remote | [Senior](../../jobs/levels/senior.md) | $230k–$243k/yr | 2026-08-24 |
+| [Senior Detection Engineer II](https://blueteamjobs.com/job/senior-detection-engineer-ii-instacart-x4a38a/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Instacart | Remote | [Senior](../../jobs/levels/senior.md) | $196k–$207k/yr | 2026-08-24 |
 | [Senior Detection Engineer](https://blueteamjobs.com/job/senior-detection-engineer-doordash-xn4r5c/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | DoorDash | Remote (San Francisco, CA) | [Senior](../../jobs/levels/senior.md) | $160k–$235k/yr | 2026-08-20 |
 | [Vectra Detection Engineer](https://blueteamjobs.com/job/vectra-detection-engineer-guidepoint-security-c4wbjr/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | GuidePoint Security | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-12 |
 | [Senior Detection and Response Engineer](https://blueteamjobs.com/job/senior-detection-and-response-engineer-roblox-e1s1ye/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Roblox | San Mateo, CA | [Senior](../../jobs/levels/senior.md) | $197k–$243k/yr | 2026-07-21 |
 | [Detection Engineering Lead](https://blueteamjobs.com/job/detection-engineering-lead-dropzone-ai-eaa8xn/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Dropzone AI | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $200k–$250k/yr | 2026-07-20 |
+| [Staff Detection Engineer](https://blueteamjobs.com/job/staff-detection-engineer-zscaler-sqbbte/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Zscaler |  | [Senior](../../jobs/levels/senior.md) |  | 2026-04-29 |
 | [AI Detection Engineer - SOC Analyst IV](https://blueteamjobs.com/job/ai-detection-engineer-soc-analyst-iv-saviynt-ww8rf3/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Saviynt | India (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-03-20 |
 | [Detection Engineer](https://blueteamjobs.com/job/detection-engineer-accenture-federal-services-9h4j8s/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Accenture Federal Services | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-02-27 |
 | [Staff Detection Engineer](https://blueteamjobs.com/job/staff-detection-engineer-asana-91bcy9/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Asana | Poland | [Senior](../../jobs/levels/senior.md) |  | 2025-10-23 |

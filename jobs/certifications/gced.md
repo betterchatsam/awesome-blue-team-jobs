@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GCED.
 
-**15 open jobs** · updated 2026-10-16 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gced/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced)
+**14 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gced/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced)
 
 [← All categories](../../README.md)
 
@@ -16,7 +16,6 @@ Defensive security roles that mention GCED.
 | [Incident Response Engineer 2](https://blueteamjobs.com/job/incident-response-engineer-2-sophos-84a3h1/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | Sophos | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (United Kingdom) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-25 |
 | [Senior Security Incident Responder](https://blueteamjobs.com/job/senior-security-incident-responder-wpp-3za7qs/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | WPP | [Incident Responder](../../jobs/roles/incident-responder.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-09-25 |
 | [Head of Security Incident Management](https://blueteamjobs.com/job/head-of-security-incident-management-wpp-9d7392/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | WPP | [Incident Responder](../../jobs/roles/incident-responder.md) |  | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-09-23 |
-| [Senior Incident Response Analyst, MDR](https://blueteamjobs.com/job/senior-incident-response-analyst-mdr-sophos-asw4fy/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | Sophos | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (Canada) | [Senior](../../jobs/levels/senior.md) | CA$131k–CA$219k/yr | 2026-09-22 |
 | [Vectra Detection Engineer](https://blueteamjobs.com/job/vectra-detection-engineer-guidepoint-security-c4wbjr/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | GuidePoint Security | [Detection Engineer](../../jobs/roles/detection-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-12 |
 | [Cybersecurity Incident Response Triage Analyst](https://blueteamjobs.com/job/cybersecurity-incident-response-triage-analyst-accenture-federal-services-vjvjh2/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | Accenture Federal Services | [Incident Responder](../../jobs/roles/incident-responder.md) | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-11 |
 | [Cloud Security Engineer](https://blueteamjobs.com/job/cloud-security-engineer-guidepoint-security-f2scen/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | GuidePoint Security | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-08 |
