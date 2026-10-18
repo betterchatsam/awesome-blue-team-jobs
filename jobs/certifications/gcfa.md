@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GCFA.
 
-**33 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcfa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfa)
+**33 open jobs** · updated 2026-10-18 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcfa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfa)
 
 [← All categories](../../README.md)
 

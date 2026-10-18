@@ -3,7 +3,7 @@
 
 Defensive security roles that mention AWS Security – Specialty.
 
-**18 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/aws-security-specialty/?utm_source=github&utm_medium=job_list&utm_campaign=cert-aws-security-specialty)
+**18 open jobs** · updated 2026-10-18 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/aws-security-specialty/?utm_source=github&utm_medium=job_list&utm_campaign=cert-aws-security-specialty)
 
 [← All categories](../../README.md)
 

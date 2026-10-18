@@ -3,7 +3,7 @@
 
 Lead / manager defensive security roles.
 
-**48 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager)
+**48 open jobs** · updated 2026-10-18 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager)
 
 [← All categories](../../README.md)
 

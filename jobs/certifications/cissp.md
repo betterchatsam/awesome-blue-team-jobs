@@ -3,7 +3,7 @@
 
 Defensive security roles that mention CISSP.
 
-**84 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cissp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp)
+**83 open jobs** · updated 2026-10-18 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cissp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp)
 
 [← All categories](../../README.md)
 
@@ -14,7 +14,6 @@ Defensive security roles that mention CISSP.
 | [Senior Information Systems Security Engineer](https://blueteamjobs.com/job/senior-information-systems-security-engineer-m9-solutions-m7k2e7/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | M9 Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) |  | [Senior](../../jobs/levels/senior.md) | $125k–$140k/yr | 2026-10-13 |
 | [Security Engineer - Senior](https://blueteamjobs.com/job/security-engineer-senior-accenture-federal-services-wzt09q/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Chantilly, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-10-13 |
 | [Cybersecurity Specialist 2](https://blueteamjobs.com/job/cybersecurity-specialist-2-m9-solutions-mfd8we/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | M9 Solutions | [SOC Analyst](../../jobs/roles/soc-analyst.md) |  | [Mid level](../../jobs/levels/mid-level.md) | $60k–$180k/yr | 2026-10-13 |
-| [Information Systems Security Engineer (ISSE)](https://blueteamjobs.com/job/information-systems-security-engineer-isse-accenture-federal-services-nt0rp0/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-12 |
 | [Staff Enterprise Security Engineer](https://blueteamjobs.com/job/staff-enterprise-security-engineer-sofi-8ckkjf/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | SoFi | [Security Engineer](../../jobs/roles/security-engineer.md) |  | [Senior](../../jobs/levels/senior.md) |  | 2026-10-08 |
 | [Information System Security Engineer (ISSE) Senior - Top Secret Clearance Required](https://blueteamjobs.com/job/information-system-security-engineer-isse-senior-top-secret-clearance-required-q3hkm7/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | Agile Defense | [Security Engineer](../../jobs/roles/security-engineer.md) | Quantico, VA | [Senior](../../jobs/levels/senior.md) | $140k–$155k/yr | 2026-10-08 |
 | [Information System Security Engineer (ISSE) Senior - Top Secret Clearance Required](https://blueteamjobs.com/job/information-system-security-engineer-isse-senior-top-secret-clearance-required-mnj790/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | Agile Defense | [Security Engineer](../../jobs/roles/security-engineer.md) | Huntsville, AL | [Senior](../../jobs/levels/senior.md) | $140k–$155k/yr | 2026-10-08 |

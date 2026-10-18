@@ -3,7 +3,7 @@
 
 Open Incident Responder roles at defensive security teams.
 
-**44 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/incident-responder/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder)
+**43 open jobs** · updated 2026-10-18 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/incident-responder/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder)
 
 [← All categories](../../README.md)
 
@@ -42,7 +42,6 @@ Open Incident Responder roles at defensive security teams.
 | [Senior Security Engineer, Incident Response](https://blueteamjobs.com/job/senior-security-engineer-incident-response-twilio-ywys40/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Twilio | Remote | [Senior](../../jobs/levels/senior.md) |  | 2026-07-17 |
 | [Security Engineer, Incident Response](https://blueteamjobs.com/job/security-engineer-incident-response-twilio-4peezc/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Twilio | Remote | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-10 |
 | [Senior Security Engineer, Security Incident Response Team (SIRT) - EMEA](https://blueteamjobs.com/job/senior-security-engineer-security-incident-response-team-sirt-emea-gitlab-tfmzyq/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | GitLab | Remote | [Senior](../../jobs/levels/senior.md) |  | 2026-07-10 |
-| [Security Engineer, Incident Response](https://blueteamjobs.com/job/security-engineer-incident-response-twilio-6rqbyq/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Twilio | Remote | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-10 |
 | [Incident Responder](https://blueteamjobs.com/job/incident-responder-wiz-jv9tga/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Wiz |  | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-06-30 |
 | [Incident Responder](https://blueteamjobs.com/job/incident-responder-wiz-msr3t1/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Wiz | United Kingdom | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-06-30 |
 | [Security Engineer - Incident Response](https://blueteamjobs.com/job/security-engineer-incident-response-squarespace-9kkvr5/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Squarespace |  | [Mid level](../../jobs/levels/mid-level.md) | €70k–€108k/yr | 2026-06-23 |

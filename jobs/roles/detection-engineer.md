@@ -3,7 +3,7 @@
 
 Open Detection Engineer roles at defensive security teams.
 
-**20 open jobs** · updated 2026-10-17 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/detection-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer)
+**19 open jobs** · updated 2026-10-18 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/detection-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer)
 
 [← All categories](../../README.md)
 
@@ -16,7 +16,6 @@ Open Detection Engineer roles at defensive security teams.
 | [Senior Detection & Response Engineer](https://blueteamjobs.com/job/senior-detection-and-response-engineer-expel-rjs6kc/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Expel | Remote | [Senior](../../jobs/levels/senior.md) | $143k–$207k/yr | 2026-09-26 |
 | [Security Detection Engineer](https://blueteamjobs.com/job/security-detection-engineer-wpp-srm4a3/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | WPP | India | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-25 |
 | [Detection & Response Engineer](https://blueteamjobs.com/job/detection-and-response-engineer-beyond-finance-fv1fvg/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Beyond Finance | Chicago, IL (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $100k–$120k/yr | 2026-09-23 |
-| [Staff Detection Engineer](https://blueteamjobs.com/job/staff-detection-engineer-zscaler-svhzgy/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Zscaler |  | [Senior](../../jobs/levels/senior.md) |  | 2026-09-01 |
 | [Senior Threat Detection Engineer](https://blueteamjobs.com/job/senior-threat-detection-engineer-dragos-10bf63/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Dragos | United States | [Senior](../../jobs/levels/senior.md) |  | 2026-08-31 |
 | [Threat Detection Engineer (Cloud Security)](https://blueteamjobs.com/job/threat-detection-engineer-cloud-security-dark-wolf-solutions-786brs/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Dark Wolf Solutions | Ogden, UT | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-31 |
 | [Senior Detection Engineer II](https://blueteamjobs.com/job/senior-detection-engineer-ii-instacart-x4a38a/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Instacart | Remote | [Senior](../../jobs/levels/senior.md) | $196k–$207k/yr | 2026-08-24 |
