@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GCIA.
 
-**18 open jobs** · updated 2026-10-18 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcia/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia)
+**18 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcia/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia)
 
 [← All categories](../../README.md)
 

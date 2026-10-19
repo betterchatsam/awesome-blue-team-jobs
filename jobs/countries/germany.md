@@ -3,7 +3,7 @@
 
 Defensive security roles based in Germany, including hybrid and remote roles tied to it.
 
-**3 open jobs** · updated 2026-10-18 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-de)
+**3 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-de)
 
 [← All categories](../../README.md)
 

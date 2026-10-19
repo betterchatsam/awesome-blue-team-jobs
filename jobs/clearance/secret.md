@@ -3,13 +3,14 @@
 
 Defensive security roles that require a Secret clearance.
 
-**26 open jobs** · updated 2026-10-18 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/secret/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret)
+**27 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/secret/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Network Security Engineer](https://blueteamjobs.com/job/network-security-engineer-accenture-federal-services-xpjy0t/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-14 |
+| [Information Systems Security Engineer (ISSE)](https://blueteamjobs.com/job/information-systems-security-engineer-isse-accenture-federal-services-nt0rp0/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-12 |
 | [Cybersecurity Analyst](https://blueteamjobs.com/job/cybersecurity-analyst-ultraviolet-cyber-y8hdk8/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret) | UltraViolet Cyber | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Portland, OR | [Mid level](../../jobs/levels/mid-level.md) | $75k–$80k/yr | 2026-09-24 |
 | [Cybersecurity Engineer - ForeScout](https://blueteamjobs.com/job/cybersecurity-engineer-forescout-electrosoft-z5pje5/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret) | Electrosoft | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $140k–$150k/yr | 2026-09-17 |
 | [Cybersecurity Engineer - Insider Threat](https://blueteamjobs.com/job/cybersecurity-engineer-insider-threat-electrosoft-w6gx5e/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret) | Electrosoft | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $140k–$150k/yr | 2026-09-17 |

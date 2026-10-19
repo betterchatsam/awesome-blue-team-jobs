@@ -3,7 +3,7 @@
 
 Fully remote defensive security roles. Check each listing for the countries it hires in.
 
-**114 open jobs** · updated 2026-10-18 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/remote/?utm_source=github&utm_medium=job_list&utm_campaign=remote)
+**114 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/remote/?utm_source=github&utm_medium=job_list&utm_campaign=remote)
 
 [← All categories](../README.md)
 

@@ -3,7 +3,7 @@
 
 Defensive security roles that require a TS/SCI clearance.
 
-**55 open jobs** · updated 2026-10-18 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/ts-sci/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci)
+**56 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/ts-sci/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci)
 
 [← All categories](../../README.md)
 
@@ -17,6 +17,7 @@ Defensive security roles that require a TS/SCI clearance.
 | [Information System Security Engineer (ISSE) Senior - Top Secret Clearance Required](https://blueteamjobs.com/job/information-system-security-engineer-isse-senior-top-secret-clearance-required-mnj790/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci) | Agile Defense | [Security Engineer](../../jobs/roles/security-engineer.md) | Huntsville, AL | [Senior](../../jobs/levels/senior.md) | $140k–$155k/yr | 2026-10-08 |
 | [Information System Security Engineer (ISSE)](https://blueteamjobs.com/job/information-system-security-engineer-isse-dark-wolf-solutions-01aj75/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci) | Dark Wolf Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Omaha, NE | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-02 |
 | [Cybersecurity Engineer 793](https://blueteamjobs.com/job/cybersecurity-engineer-793-freedom-technology-solutions-group-e78hym/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci) | Freedom Technology Solutions Group | [Security Engineer](../../jobs/roles/security-engineer.md) | St. Louis, MO | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-02 |
+| [Triage Analyst](https://blueteamjobs.com/job/triage-analyst-accenture-federal-services-0trc5w/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci) | Accenture Federal Services | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Lorton, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-02 |
 | [Triage Analyst](https://blueteamjobs.com/job/triage-analyst-accenture-federal-services-61gt04/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci) | Accenture Federal Services | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Lorton, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-02 |
 | [Information Security Analyst](https://blueteamjobs.com/job/information-security-analyst-skyepoint-decisions-ab1fmw/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci) | SkyePoint Decisions | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Springfield, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-30 |
 | [Forescout Cyber Security Engineer - Mid](https://blueteamjobs.com/job/forescout-cyber-security-engineer-mid-guidepoint-security-f0xfyc/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci) | GuidePoint Security | [Security Engineer](../../jobs/roles/security-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-28 |

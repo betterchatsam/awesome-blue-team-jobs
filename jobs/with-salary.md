@@ -3,7 +3,7 @@
 
 Roles that list pay up front. See [salary data](https://blueteamjobs.com/salaries/?utm_source=github&utm_medium=job_list&utm_campaign=with-salary) by role.
 
-**176 open jobs** · updated 2026-10-18 · [see them on BlueTeamJobs](https://blueteamjobs.com/salaries/?utm_source=github&utm_medium=job_list&utm_campaign=with-salary)
+**176 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/salaries/?utm_source=github&utm_medium=job_list&utm_campaign=with-salary)
 
 [← All categories](../README.md)
 

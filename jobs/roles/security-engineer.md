@@ -3,7 +3,7 @@
 
 Open Security Engineer roles at defensive security teams.
 
-**174 open jobs** · updated 2026-10-18 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer)
+**175 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer)
 
 [← All categories](../../README.md)
 
@@ -24,6 +24,7 @@ Open Security Engineer roles at defensive security teams.
 | [Security Engineer, Applied Research & Labs](https://blueteamjobs.com/job/security-engineer-applied-research-and-labs-cloudflare-r2t7sk/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Cloudflare | Austin, TX (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-13 |
 | [Security Engineer - Senior](https://blueteamjobs.com/job/security-engineer-senior-accenture-federal-services-wzt09q/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Accenture Federal Services | Chantilly, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-10-13 |
 | [Security Engineer - Enterprise Security](https://blueteamjobs.com/job/security-engineer-enterprise-security-spotify-taacdy/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Spotify | (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-13 |
+| [Information Systems Security Engineer (ISSE)](https://blueteamjobs.com/job/information-systems-security-engineer-isse-accenture-federal-services-nt0rp0/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Accenture Federal Services | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-12 |
 | [Infrastructure Security Engineer (Bare Metal & Platform)](https://blueteamjobs.com/job/infrastructure-security-engineer-bare-metal-and-platform-xai-hc25pd/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | xAI | Palo Alto, CA | [Mid level](../../jobs/levels/mid-level.md) | $100k–$258k/yr | 2026-10-10 |
 | [Senior/Staff Security Engineer, Detection & Response](https://blueteamjobs.com/job/senior-staff-security-engineer-detection-and-response-anthropic-f7q2gp/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Anthropic | Switzerland | [Senior](../../jobs/levels/senior.md) |  | 2026-10-09 |
 | [Staff Enterprise Security Engineer](https://blueteamjobs.com/job/staff-enterprise-security-engineer-sofi-8ckkjf/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | SoFi |  | [Senior](../../jobs/levels/senior.md) |  | 2026-10-08 |

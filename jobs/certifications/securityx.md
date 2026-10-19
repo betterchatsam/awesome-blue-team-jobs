@@ -3,7 +3,7 @@
 
 Defensive security roles that mention SecurityX (CASP+).
 
-**22 open jobs** · updated 2026-10-18 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/securityx/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx)
+**23 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/securityx/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx)
 
 [← All categories](../../README.md)
 
@@ -11,6 +11,7 @@ Defensive security roles that mention SecurityX (CASP+).
 | --- | --- | --- | --- | --- | --- | --- |
 | [Cybersecurity Engineer – Cyber Defense Operations (ISSE)](https://blueteamjobs.com/job/cybersecurity-engineer-cyber-defense-operations-isse-data-systems-analysts-inc-hhbeap/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx) | Data Systems Analysts, Inc. | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Charlottesville, VA | [Mid level](../../jobs/levels/mid-level.md) | $140k–$170k/yr | 2026-10-15 |
 | [Cybersecurity Specialist 2](https://blueteamjobs.com/job/cybersecurity-specialist-2-m9-solutions-mfd8we/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx) | M9 Solutions | [SOC Analyst](../../jobs/roles/soc-analyst.md) |  | [Mid level](../../jobs/levels/mid-level.md) | $60k–$180k/yr | 2026-10-13 |
+| [Information Systems Security Engineer (ISSE)](https://blueteamjobs.com/job/information-systems-security-engineer-isse-accenture-federal-services-nt0rp0/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-12 |
 | [Cyber Defense Forensics Specialist](https://blueteamjobs.com/job/cyber-defense-forensics-specialist-accenture-federal-services-7a2vdf/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx) | Accenture Federal Services | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-07 |
 | [Information Systems Security Engineer (ISSE)](https://blueteamjobs.com/job/information-systems-security-engineer-isse-accenture-federal-services-5mcngp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-06 |
 | [Cyber Threat Hunt Analyst](https://blueteamjobs.com/job/cyber-threat-hunt-analyst-accenture-federal-services-vz16hm/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx) | Accenture Federal Services | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-01 |

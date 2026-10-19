@@ -3,7 +3,7 @@
 
 Senior defensive security roles.
 
-**119 open jobs** · updated 2026-10-18 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=level-senior)
+**119 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=level-senior)
 
 [← All categories](../../README.md)
 
