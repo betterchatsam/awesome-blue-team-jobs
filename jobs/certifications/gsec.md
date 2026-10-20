@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GSEC.
 
-**19 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gsec/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec)
+**17 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gsec/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec)
 
 [← All categories](../../README.md)
 
@@ -20,10 +20,8 @@ Defensive security roles that mention GSEC.
 | [Security Analyst - Tier 3 (West Coast)](https://blueteamjobs.com/job/security-analyst-tier-3-west-coast-seven-ai-t78nvk/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Seven AI | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (United States) | [Senior](../../jobs/levels/senior.md) | $140k–$152k/yr | 2026-09-24 |
 | [Cybersecurity Analyst (Cloud)](https://blueteamjobs.com/job/cybersecurity-analyst-cloud-dark-wolf-solutions-5e4xs5/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Dark Wolf Solutions | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Herndon, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-10 |
 | [Information Security Analyst III](https://blueteamjobs.com/job/information-security-analyst-iii-allegiant-air-8gfmm2/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Allegiant Air | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Las Vegas, NV | [Senior](../../jobs/levels/senior.md) | $108k–$131k/yr | 2026-09-02 |
-| [Information System Security Engineer (ISSE)](https://blueteamjobs.com/job/information-system-security-engineer-isse-age-solutions-4y2w14/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | AGE Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Fort Meade, MD | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-28 |
 | [Security Analyst - Tier 2](https://blueteamjobs.com/job/security-analyst-tier-2-seven-ai-49w1e0/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Seven AI | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Boston, MA (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $100k–$140k/yr | 2026-08-26 |
 | [Security Operations Engineer](https://blueteamjobs.com/job/security-operations-engineer-take-two-interactive-2hpr6p/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Take-Two Interactive | [Security Engineer](../../jobs/roles/security-engineer.md) | Canada | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-20 |
-| [Senior Cyber Security Analyst 743](https://blueteamjobs.com/job/senior-cyber-security-analyst-743-freedom-technology-solutions-group-59zjpb/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Freedom Technology Solutions Group | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Denver, CO | [Senior](../../jobs/levels/senior.md) |  | 2026-07-29 |
 | [Cyber Security Analyst](https://blueteamjobs.com/job/cyber-security-analyst-lts-03w2g8/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | LTS | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote | [Mid level](../../jobs/levels/mid-level.md) | $80k–$93k/yr | 2026-07-03 |
 | [Security Operations Engineer](https://blueteamjobs.com/job/security-operations-engineer-take-two-interactive-bbz9y6/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Take-Two Interactive | [Security Engineer](../../jobs/roles/security-engineer.md) | Austin, TX | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-01 |
 | [Security Analyst (Cyber Defense Analyst)](https://blueteamjobs.com/job/security-analyst-cyber-defense-analyst-ahead-n82jk6/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | AHEAD | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (India) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-06-11 |

@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GCFE.
 
-**14 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcfe/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe)
+**14 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcfe/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe)
 
 [← All categories](../../README.md)
 
@@ -14,7 +14,7 @@ Defensive security roles that mention GCFE.
 | [Senior Security Analyst](https://blueteamjobs.com/job/senior-security-analyst-blacksky-k5g5kr/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe) | BlackSky | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (Herndon, VA) | [Senior](../../jobs/levels/senior.md) | $80k–$90k/yr | 2026-10-02 |
 | [Security Analyst](https://blueteamjobs.com/job/security-analyst-litmos-bzdm1r/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe) | Litmos | [SOC Analyst](../../jobs/roles/soc-analyst.md) | India | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-22 |
 | [Principal DFIR Consultant - Remote (Anywhere in the U.S.)](https://blueteamjobs.com/job/principal-dfir-consultant-remote-anywhere-in-the-u-s-guidepoint-security-aesrnn/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe) | GuidePoint Security | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-09-14 |
-| [Senior Detection Engineer II](https://blueteamjobs.com/job/senior-detection-engineer-ii-instacart-x4a38a/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe) | Instacart | [Detection Engineer](../../jobs/roles/detection-engineer.md) | Remote | [Senior](../../jobs/levels/senior.md) | $196k–$207k/yr | 2026-08-24 |
+| [Senior Detection Engineer II](https://blueteamjobs.com/job/senior-detection-engineer-ii-instacart-dem419/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe) | Instacart | [Detection Engineer](../../jobs/roles/detection-engineer.md) | Remote | [Senior](../../jobs/levels/senior.md) | $230k–$243k/yr | 2026-08-24 |
 | [Manager, Incident Response](https://blueteamjobs.com/job/manager-incident-response-sophos-mtncjb/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe) | Sophos | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote (India) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-08-21 |
 | [Digital Forensics Lead (CBP)](https://blueteamjobs.com/job/digital-forensics-lead-cbp-agile-defense-jjtwt8/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe) | Agile Defense | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Reston, VA (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $155k–$175k/yr | 2026-08-19 |
 | [Mid-Level Digital Forensic Analyst](https://blueteamjobs.com/job/mid-level-digital-forensic-analyst-skyepoint-decisions-vhkxf8/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe) | SkyePoint Decisions | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Rosslyn, VA | [Mid level](../../jobs/levels/mid-level.md) | $100k–$116k/yr | 2026-08-18 |

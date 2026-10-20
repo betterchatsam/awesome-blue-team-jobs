@@ -3,15 +3,15 @@
 
 Defensive security roles that mention CEH.
 
-**26 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ceh/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh)
+**26 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ceh/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Cybersecurity Engineer – Cyber Defense Operations (ISSE)](https://blueteamjobs.com/job/cybersecurity-engineer-cyber-defense-operations-isse-data-systems-analysts-inc-hhbeap/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | Data Systems Analysts, Inc. | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Charlottesville, VA | [Mid level](../../jobs/levels/mid-level.md) | $140k–$170k/yr | 2026-10-15 |
+| [Security Analyst II, CrowdStrike Next-Gen SIEM](https://blueteamjobs.com/job/security-analyst-ii-crowdstrike-next-gen-siem-cyderes-wacm5q/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | Cyderes | [SOC Analyst](../../jobs/roles/soc-analyst.md) | (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-15 |
 | [Incident Response Specialist](https://blueteamjobs.com/job/incident-response-specialist-anavation-7mc2vd/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | AnaVation | [Incident Responder](../../jobs/roles/incident-responder.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) | $89k–$196k/yr | 2026-10-14 |
-| [Senior Information Systems Security Engineer](https://blueteamjobs.com/job/senior-information-systems-security-engineer-m9-solutions-m7k2e7/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | M9 Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) |  | [Senior](../../jobs/levels/senior.md) | $125k–$140k/yr | 2026-10-13 |
 | [AWS Cloud Security Engineer (Top Secret)](https://blueteamjobs.com/job/aws-cloud-security-engineer-top-secret-ultraviolet-cyber-tv0e4h/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | UltraViolet Cyber | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Springfield, VA (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $150k–$180k/yr | 2026-10-13 |
 | [Cybersecurity Engineer (Splunk)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-horizon-industries-mxwe7z/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-07 |
 | [Security Analyst II](https://blueteamjobs.com/job/security-analyst-ii-cyderes-ea1cnq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | Cyderes | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) | $70k–$75k/yr | 2026-09-30 |

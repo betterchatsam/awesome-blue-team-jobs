@@ -3,12 +3,13 @@
 
 Open Security Operations Leadership roles at defensive security teams.
 
-**15 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/security-operations-manager/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-operations-manager)
+**16 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/security-operations-manager/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-operations-manager)
 
 [← All categories](../../README.md)
 
 | Job | Company | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Manager, Security Operations Center](https://blueteamjobs.com/job/manager-security-operations-center-huntress-xftgk9/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-operations-manager) | Huntress | United States | [Lead / manager](../../jobs/levels/lead-manager.md) | $165k–$185k/yr | 2026-10-20 |
 | [Sr Manager, Incident Response](https://blueteamjobs.com/job/sr-manager-incident-response-ultraviolet-cyber-ysefde/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-operations-manager) | UltraViolet Cyber | San Jose, CA (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $175k–$205k/yr | 2026-10-14 |
 | [Manager, MDR & Threat Hunting](https://blueteamjobs.com/job/manager-mdr-and-threat-hunting-zscaler-x1fw4e/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-operations-manager) | Zscaler | Remote (Bellevue, WA) | [Lead / manager](../../jobs/levels/lead-manager.md) | $144k–$205k/yr | 2026-09-30 |
 | [Senior Manager, Security Operations Center](https://blueteamjobs.com/job/senior-manager-security-operations-center-rubrik-2j7r8y/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-operations-manager) | Rubrik | Palo Alto, CA | [Lead / manager](../../jobs/levels/lead-manager.md) | $213k–$319k/yr | 2026-09-29 |

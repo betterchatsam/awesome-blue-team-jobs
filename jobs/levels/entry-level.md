@@ -3,13 +3,12 @@
 
 Entry level defensive security roles.
 
-**19 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/entry-level/?utm_source=github&utm_medium=job_list&utm_campaign=level-entry-level)
+**18 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/entry-level/?utm_source=github&utm_medium=job_list&utm_campaign=level-entry-level)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Junior Security Engineer](https://blueteamjobs.com/job/junior-security-engineer-1password-3cbkqd/?utm_source=github&utm_medium=job_list&utm_campaign=level-entry-level) | 1Password | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote (Canada) | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-10-15 |
 | [Security Engineer, New Grad](https://blueteamjobs.com/job/security-engineer-new-grad-stripe-9h4ms0/?utm_source=github&utm_medium=job_list&utm_campaign=level-entry-level) | Stripe | [Security Engineer](../../jobs/roles/security-engineer.md) | Ireland | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-10-07 |
 | [Cybersecurity Engineer Jr. (Connection Approval Support)](https://blueteamjobs.com/job/cybersecurity-engineer-jr-connection-approval-support-age-solutions-q4n9x5/?utm_source=github&utm_medium=job_list&utm_campaign=level-entry-level) | AGE Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Ft. Meade, MD | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-10-02 |
 | [Cloud Security Intern](https://blueteamjobs.com/job/cloud-security-intern-tanium-21aj07/?utm_source=github&utm_medium=job_list&utm_campaign=level-entry-level) | Tanium | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Durham, NC (Hybrid) | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-09-22 |

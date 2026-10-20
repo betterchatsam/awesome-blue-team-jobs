@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GMON.
 
-**4 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gmon/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon)
+**3 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gmon/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon)
 
 [← All categories](../../README.md)
 
@@ -12,5 +12,4 @@ Defensive security roles that mention GMON.
 | [Cybersecurity Engineer (Splunk)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-horizon-industries-mxwe7z/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-07 |
 | [Security Analyst II](https://blueteamjobs.com/job/security-analyst-ii-cyderes-ea1cnq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon) | Cyderes | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) | $70k–$75k/yr | 2026-09-30 |
 | [Security Automation Engineer](https://blueteamjobs.com/job/security-automation-engineer-wpp-bga3ns/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon) | WPP | [Security Engineer](../../jobs/roles/security-engineer.md) | India | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-10 |
-| [Information System Security Engineer (ISSE)](https://blueteamjobs.com/job/information-system-security-engineer-isse-age-solutions-4y2w14/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon) | AGE Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Fort Meade, MD | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-28 |
 

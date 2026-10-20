@@ -3,7 +3,7 @@
 
 Defensive security roles that require a Public Trust clearance.
 
-**7 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/public-trust/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust)
+**7 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/public-trust/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust)
 
 [← All categories](../../README.md)
 

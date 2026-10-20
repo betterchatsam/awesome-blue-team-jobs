@@ -3,12 +3,13 @@
 
 Defensive security roles based in Netherlands, including hybrid and remote roles tied to it.
 
-**3 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-nl)
+**4 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-nl)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Senior SOC Analyst](https://blueteamjobs.com/job/senior-soc-analyst-eye-security-s7q23p/?utm_source=github&utm_medium=job_list&utm_campaign=country-nl) | Eye Security | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Netherlands (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-10-19 |
 | [Lead Incident Response](https://blueteamjobs.com/job/lead-incident-response-eye-security-5zd7xg/?utm_source=github&utm_medium=job_list&utm_campaign=country-nl) | Eye Security | [Incident Responder](../../jobs/roles/incident-responder.md) | Netherlands (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-09-29 |
 | [Principal Cybersecurity Specialist - Research & Innovation (f/m/x)](https://blueteamjobs.com/job/principal-cybersecurity-specialist-research-and-innovation-f-m-x-eye-security-ep9grk/?utm_source=github&utm_medium=job_list&utm_campaign=country-nl) | Eye Security | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Netherlands (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-06-08 |
 | [Staff Cybersecurity Specialist – Incident Response (NL)](https://blueteamjobs.com/job/staff-cybersecurity-specialist-incident-response-nl-eye-security-2d1pg6/?utm_source=github&utm_medium=job_list&utm_campaign=country-nl) | Eye Security | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (Netherlands) | [Senior](../../jobs/levels/senior.md) |  | 2026-06-04 |

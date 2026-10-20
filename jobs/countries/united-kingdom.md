@@ -3,7 +3,7 @@
 
 Defensive security roles based in United Kingdom, including hybrid and remote roles tied to it.
 
-**11 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb)
+**10 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb)
 
 [← All categories](../../README.md)
 
@@ -15,7 +15,6 @@ Defensive security roles based in United Kingdom, including hybrid and remote ro
 | [Incident Response & Forensics Lead](https://blueteamjobs.com/job/incident-response-and-forensics-lead-anaplan-c1sx68/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Anaplan | [Incident Responder](../../jobs/roles/incident-responder.md) | United Kingdom | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-08-24 |
 | [Security Operations Analyst- UK](https://blueteamjobs.com/job/security-operations-analyst-uk-huntress-aswgc6/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Huntress | [SOC Analyst](../../jobs/roles/soc-analyst.md) | United Kingdom | [Mid level](../../jobs/levels/mid-level.md) | £62k–£71k/yr | 2026-08-07 |
 | [Senior Incident Response Consultant, Rapid Response](https://blueteamjobs.com/job/senior-incident-response-consultant-rapid-response-sophos-qethqd/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Sophos | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (United Kingdom) | [Senior](../../jobs/levels/senior.md) |  | 2026-07-31 |
-| [Operations Advisor, Cyber Defense Operations](https://blueteamjobs.com/job/operations-advisor-cyber-defense-operations-cyderes-fmhwwn/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Cyderes | [SOC Analyst](../../jobs/roles/soc-analyst.md) | United Kingdom (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-29 |
 | [Senior Security Engineer, Detection and Response](https://blueteamjobs.com/job/senior-security-engineer-detection-and-response-roblox-vj8s1w/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Roblox | [Security Engineer](../../jobs/roles/security-engineer.md) | United Kingdom | [Senior](../../jobs/levels/senior.md) |  | 2026-07-06 |
 | [Incident Responder](https://blueteamjobs.com/job/incident-responder-wiz-msr3t1/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Wiz | [Incident Responder](../../jobs/roles/incident-responder.md) | United Kingdom | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-06-30 |
 | [Cloud Security Engineer](https://blueteamjobs.com/job/cloud-security-engineer-intercom-84gp1b/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Intercom | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | United Kingdom | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-06-26 |

@@ -3,7 +3,7 @@
 
 Open Cloud Security Engineer roles at defensive security teams.
 
-**20 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/cloud-security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer)
+**20 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/cloud-security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer)
 
 [← All categories](../../README.md)
 

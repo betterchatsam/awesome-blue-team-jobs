@@ -3,7 +3,7 @@
 
 Defensive security roles that require a Top Secret clearance.
 
-**28 open jobs** · updated 2026-10-19 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/top-secret/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret)
+**27 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/top-secret/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret)
 
 [← All categories](../../README.md)
 
@@ -26,7 +26,6 @@ Defensive security roles that require a Top Secret clearance.
 | [Information System Security Engineer (ISSE)](https://blueteamjobs.com/job/information-system-security-engineer-isse-accenture-federal-services-dvj5dc/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Huntsville, AL | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-25 |
 | [Security Systems Engineer](https://blueteamjobs.com/job/security-systems-engineer-palantir-technologies-1x79pj/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | Palantir Technologies | [Security Engineer](../../jobs/roles/security-engineer.md) | Seattle, WA (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $95k–$142k/yr | 2026-09-23 |
 | [Senior Cybersecurity Engineer, Cloud Automation & Security Controls](https://blueteamjobs.com/job/senior-cybersecurity-engineer-cloud-automation-and-security-controls-dark-wolf-n3hez1/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | Dark Wolf Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Arlington, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-09-17 |
-| [Information System Security Engineer (ISSE)](https://blueteamjobs.com/job/information-system-security-engineer-isse-age-solutions-4y2w14/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | AGE Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Fort Meade, MD | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-28 |
 | [Information System Security Engineer (ISSE)](https://blueteamjobs.com/job/information-system-security-engineer-isse-anavation-45xs30/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | AnaVation | [Security Engineer](../../jobs/roles/security-engineer.md) | Huntsville, AL | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-10 |
 | [IT Systems Analyst V (AFCAT) Endpoint Security Solutions (ESS)](https://blueteamjobs.com/job/it-systems-analyst-v-afcat-endpoint-security-solutions-ess-computer-world-36fx7z/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | Computer World Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Lackland AFB, TX | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-27 |
 | [Infrastructure Security Engineer, Public Sector](https://blueteamjobs.com/job/infrastructure-security-engineer-public-sector-scale-ai-v62y4a/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | Scale AI | [Security Engineer](../../jobs/roles/security-engineer.md) | New York, NY | [Mid level](../../jobs/levels/mid-level.md) | $198k–$342k/yr | 2026-07-24 |
