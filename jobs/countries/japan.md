@@ -3,7 +3,7 @@
 
 Defensive security roles based in Japan, including hybrid and remote roles tied to it.
 
-**4 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-jp)
+**4 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-jp)
 
 [← All categories](../../README.md)
 

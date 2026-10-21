@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GCED.
 
-**14 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gced/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced)
+**13 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gced/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced)
 
 [← All categories](../../README.md)
 
@@ -11,7 +11,6 @@ Defensive security roles that mention GCED.
 | --- | --- | --- | --- | --- | --- | --- |
 | [Cybersecurity Specialist 2](https://blueteamjobs.com/job/cybersecurity-specialist-2-m9-solutions-mfd8we/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | M9 Solutions | [SOC Analyst](../../jobs/roles/soc-analyst.md) |  | [Mid level](../../jobs/levels/mid-level.md) | $60k–$180k/yr | 2026-10-13 |
 | [Cyber Defense Forensics Specialist](https://blueteamjobs.com/job/cyber-defense-forensics-specialist-accenture-federal-services-7a2vdf/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | Accenture Federal Services | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-07 |
-| [Cyber Threat Hunt Analyst](https://blueteamjobs.com/job/cyber-threat-hunt-analyst-accenture-federal-services-vz16hm/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | Accenture Federal Services | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-01 |
 | [Forescout Cyber Security Engineer - Mid](https://blueteamjobs.com/job/forescout-cyber-security-engineer-mid-guidepoint-security-f0xfyc/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | GuidePoint Security | [Security Engineer](../../jobs/roles/security-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-28 |
 | [Incident Response Engineer 2](https://blueteamjobs.com/job/incident-response-engineer-2-sophos-84a3h1/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | Sophos | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (United Kingdom) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-25 |
 | [Senior Security Incident Responder](https://blueteamjobs.com/job/senior-security-incident-responder-wpp-3za7qs/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | WPP | [Incident Responder](../../jobs/roles/incident-responder.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-09-25 |

@@ -3,18 +3,16 @@
 
 Defensive security roles that mention Network+.
 
-**8 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/network-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-network-plus)
+**6 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/network-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-network-plus)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Network Security Engineer](https://blueteamjobs.com/job/network-security-engineer-accenture-federal-services-xpjy0t/?utm_source=github&utm_medium=job_list&utm_campaign=cert-network-plus) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-14 |
 | [Cyber Incident Response Analyst](https://blueteamjobs.com/job/cyber-incident-response-analyst-accenture-federal-services-ehjqhq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-network-plus) | Accenture Federal Services | [Incident Responder](../../jobs/roles/incident-responder.md) | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-12 |
 | [Networking Security Engineer (R-00236)](https://blueteamjobs.com/job/networking-security-engineer-r-00236-true-zero-technologies-33ccdt/?utm_source=github&utm_medium=job_list&utm_campaign=cert-network-plus) | True Zero Technologies | [Security Engineer](../../jobs/roles/security-engineer.md) | Ashburn, VA (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-02 |
 | [Lead SOC Engineer](https://blueteamjobs.com/job/lead-soc-engineer-lyra-technology-group-9k0tcb/?utm_source=github&utm_medium=job_list&utm_campaign=cert-network-plus) | Lyra Technology Group | [Detection Engineer](../../jobs/roles/detection-engineer.md) | Brentwood, TN | [Lead / manager](../../jobs/levels/lead-manager.md) | $90k–$95k/yr | 2026-09-30 |
 | [Senior Corporate Security Engineer](https://blueteamjobs.com/job/senior-corporate-security-engineer-toast-f90ktj/?utm_source=github&utm_medium=job_list&utm_campaign=cert-network-plus) | Toast | [Security Engineer](../../jobs/roles/security-engineer.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-09-21 |
 | [Network Security Administrator II - Fortinet Firewall Specialist](https://blueteamjobs.com/job/network-security-administrator-ii-fortinet-firewall-specialist-digital-hands-5yadfc/?utm_source=github&utm_medium=job_list&utm_campaign=cert-network-plus) | Digital Hands | [Security Engineer](../../jobs/roles/security-engineer.md) | Tampa, FL | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-18 |
-| [Security Engineering Lead](https://blueteamjobs.com/job/security-engineering-lead-accenture-federal-services-hfgxhv/?utm_source=github&utm_medium=job_list&utm_campaign=cert-network-plus) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Arlington, VA | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-04-01 |
 | [Security Engineering Lead](https://blueteamjobs.com/job/security-engineering-lead-agile-defense-2rtzkw/?utm_source=github&utm_medium=job_list&utm_campaign=cert-network-plus) | Agile Defense | [Security Engineer](../../jobs/roles/security-engineer.md) | Reston, VA (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $165k–$201k/yr | 2026-02-19 |
 

@@ -3,7 +3,7 @@
 
 Defensive security roles that mention SSCP.
 
-**10 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/sscp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp)
+**11 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/sscp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp)
 
 [← All categories](../../README.md)
 
@@ -16,6 +16,7 @@ Defensive security roles that mention SSCP.
 | [Forescout Cyber Security Engineer - Mid](https://blueteamjobs.com/job/forescout-cyber-security-engineer-mid-guidepoint-security-f0xfyc/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | GuidePoint Security | [Security Engineer](../../jobs/roles/security-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-28 |
 | [Cybersecurity Analyst (Cloud)](https://blueteamjobs.com/job/cybersecurity-analyst-cloud-dark-wolf-solutions-5e4xs5/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Dark Wolf Solutions | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Herndon, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-10 |
 | [Vectra Detection Engineer](https://blueteamjobs.com/job/vectra-detection-engineer-guidepoint-security-c4wbjr/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | GuidePoint Security | [Detection Engineer](../../jobs/roles/detection-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-12 |
+| [Cloud Cybersecurity Analyst](https://blueteamjobs.com/job/cloud-cybersecurity-analyst-dark-wolf-solutions-qgytbz/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Dark Wolf Solutions | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Herndon, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-22 |
 | [Senior Cybersecurity Engineer](https://blueteamjobs.com/job/senior-cybersecurity-engineer-dark-wolf-solutions-z7m1zn/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Dark Wolf Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Alexandria, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-07-15 |
 | [Cloud Security Engineer](https://blueteamjobs.com/job/cloud-security-engineer-guidepoint-security-f2scen/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | GuidePoint Security | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-08 |
 | [Security Analyst (Cyber Defense Analyst)](https://blueteamjobs.com/job/security-analyst-cyber-defense-analyst-ahead-n82jk6/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | AHEAD | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (India) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-06-11 |

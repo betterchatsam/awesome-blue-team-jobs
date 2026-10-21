@@ -3,7 +3,7 @@
 
 Defensive security roles based in Mexico, including hybrid and remote roles tied to it.
 
-**5 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-mx)
+**4 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-mx)
 
 [← All categories](../../README.md)
 
@@ -12,6 +12,5 @@ Defensive security roles based in Mexico, including hybrid and remote roles tied
 | [Security Analyst](https://blueteamjobs.com/job/security-analyst-lyft-8heb1h/?utm_source=github&utm_medium=job_list&utm_campaign=country-mx) | Lyft | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Mexico | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-01 |
 | [CyberSecurity Analyst](https://blueteamjobs.com/job/cybersecurity-analyst-avertium-52pv68/?utm_source=github&utm_medium=job_list&utm_campaign=country-mx) | Avertium | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (Mexico) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-03 |
 | [CyberSecurity Engineer \| USM Anywhere](https://blueteamjobs.com/job/cybersecurity-engineer-usm-anywhere-avertium-rppjga/?utm_source=github&utm_medium=job_list&utm_campaign=country-mx) | Avertium | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote (Mexico) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-19 |
-| [Sr. Security Engineer, Corporate Security](https://blueteamjobs.com/job/sr-security-engineer-corporate-security-lyft-ehx3qc/?utm_source=github&utm_medium=job_list&utm_campaign=country-mx) | Lyft | [Security Engineer](../../jobs/roles/security-engineer.md) | Mexico | [Senior](../../jobs/levels/senior.md) |  | 2026-02-13 |
 | [CyberSecurity Engineer \| Microsoft](https://blueteamjobs.com/job/cybersecurity-engineer-microsoft-avertium-cajyf1/?utm_source=github&utm_medium=job_list&utm_campaign=country-mx) | Avertium | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote (Mexico) | [Mid level](../../jobs/levels/mid-level.md) |  | 2024-01-02 |
 

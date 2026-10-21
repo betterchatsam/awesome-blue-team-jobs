@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GCIA.
 
-**16 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcia/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia)
+**16 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcia/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia)
 
 [← All categories](../../README.md)
 
@@ -16,7 +16,7 @@ Defensive security roles that mention GCIA.
 | [Information Security Analyst III](https://blueteamjobs.com/job/information-security-analyst-iii-allegiant-air-8gfmm2/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia) | Allegiant Air | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Las Vegas, NV | [Senior](../../jobs/levels/senior.md) | $108k–$131k/yr | 2026-09-02 |
 | [Senior Threat Detection Engineer](https://blueteamjobs.com/job/senior-threat-detection-engineer-dragos-10bf63/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia) | Dragos | [Detection Engineer](../../jobs/roles/detection-engineer.md) | United States | [Senior](../../jobs/levels/senior.md) |  | 2026-08-31 |
 | [Incident Response Lead/Advisor](https://blueteamjobs.com/job/incident-response-lead-advisor-anavation-a43sah/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia) | AnaVation | [Incident Responder](../../jobs/roles/incident-responder.md) | Reston, VA | [Lead / manager](../../jobs/levels/lead-manager.md) | $89k–$196k/yr | 2026-08-25 |
-| [Senior Detection Engineer II](https://blueteamjobs.com/job/senior-detection-engineer-ii-instacart-dem419/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia) | Instacart | [Detection Engineer](../../jobs/roles/detection-engineer.md) | Remote | [Senior](../../jobs/levels/senior.md) | $230k–$243k/yr | 2026-08-24 |
+| [Senior Detection Engineer II](https://blueteamjobs.com/job/senior-detection-engineer-ii-instacart-x4a38a/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia) | Instacart | [Detection Engineer](../../jobs/roles/detection-engineer.md) | Remote | [Senior](../../jobs/levels/senior.md) | $196k–$207k/yr | 2026-08-24 |
 | [Threat Hunt Lead (CBP)](https://blueteamjobs.com/job/threat-hunt-lead-cbp-agile-defense-2g26pv/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia) | Agile Defense | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Reston, VA (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $165k–$200k/yr | 2026-08-19 |
 | [Senior DFIR Consultant - Remote (Anywhere in the U.S.)](https://blueteamjobs.com/job/senior-dfir-consultant-remote-anywhere-in-the-u-s-guidepoint-security-qv5pt4/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia) | GuidePoint Security | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Remote | [Senior](../../jobs/levels/senior.md) |  | 2026-08-12 |
 | [Vectra Detection Engineer](https://blueteamjobs.com/job/vectra-detection-engineer-guidepoint-security-c4wbjr/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia) | GuidePoint Security | [Detection Engineer](../../jobs/roles/detection-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-12 |

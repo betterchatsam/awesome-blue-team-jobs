@@ -3,13 +3,13 @@
 
 Defensive security roles that mention CCSP.
 
-**21 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccsp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp)
+**21 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccsp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Sr. Security Engineer - Southeast region](https://blueteamjobs.com/job/sr-security-engineer-southeast-region-guidepoint-security-2r3k6m/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | GuidePoint Security | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote | [Senior](../../jobs/levels/senior.md) |  | 2026-10-19 |
+| [Staff Engineer, Cloud Security](https://blueteamjobs.com/job/staff-engineer-cloud-security-toast-jsz3ws/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | Toast | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Remote | [Senior](../../jobs/levels/senior.md) | $193k–$309k/yr | 2026-10-20 |
 | [Security Engineer - Senior](https://blueteamjobs.com/job/security-engineer-senior-accenture-federal-services-wzt09q/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Chantilly, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-10-13 |
 | [Infrastructure Security Engineer (Bare Metal & Platform)](https://blueteamjobs.com/job/infrastructure-security-engineer-bare-metal-and-platform-xai-hc25pd/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | xAI | [Security Engineer](../../jobs/roles/security-engineer.md) | Palo Alto, CA | [Mid level](../../jobs/levels/mid-level.md) | $100k–$258k/yr | 2026-10-10 |
 | [Staff Enterprise Security Engineer](https://blueteamjobs.com/job/staff-enterprise-security-engineer-sofi-8ckkjf/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | SoFi | [Security Engineer](../../jobs/roles/security-engineer.md) |  | [Senior](../../jobs/levels/senior.md) |  | 2026-10-08 |

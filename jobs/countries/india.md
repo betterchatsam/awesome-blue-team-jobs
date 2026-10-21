@@ -3,12 +3,13 @@
 
 Defensive security roles based in India, including hybrid and remote roles tied to it.
 
-**15 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-in)
+**15 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-in)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Security Engineer III -SOC](https://blueteamjobs.com/job/security-engineer-iii-soc-anaplan-e6qd8q/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Anaplan | [SOC Analyst](../../jobs/roles/soc-analyst.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-10-19 |
 | [Senior Incident Response Analyst](https://blueteamjobs.com/job/senior-incident-response-analyst-sophos-8chhb2/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Sophos | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (India) | [Senior](../../jobs/levels/senior.md) |  | 2026-10-08 |
 | [Sr. Staff Engineer, Endpoint Security](https://blueteamjobs.com/job/sr-staff-engineer-endpoint-security-netskope-py9c1h/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Netskope | [Security Engineer](../../jobs/roles/security-engineer.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-09-28 |
 | [Security Detection Engineer](https://blueteamjobs.com/job/security-detection-engineer-wpp-srm4a3/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | WPP | [Detection Engineer](../../jobs/roles/detection-engineer.md) | India | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-25 |
@@ -19,7 +20,6 @@ Defensive security roles based in India, including hybrid and remote roles tied 
 | [Security Automation Engineer](https://blueteamjobs.com/job/security-automation-engineer-wpp-bga3ns/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | WPP | [Security Engineer](../../jobs/roles/security-engineer.md) | India | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-10 |
 | [Manager, Incident Response](https://blueteamjobs.com/job/manager-incident-response-sophos-mtncjb/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Sophos | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote (India) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-08-21 |
 | [Specialist, CSIRT](https://blueteamjobs.com/job/specialist-csirt-coinbase-5nmhqm/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Coinbase | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (India) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-11 |
-| [Security Engineer III -SOC](https://blueteamjobs.com/job/security-engineer-iii-soc-anaplan-1w60h9/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Anaplan | [SOC Analyst](../../jobs/roles/soc-analyst.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-08-04 |
 | [Vice President - Security Operations Center and Cyber Defense](https://blueteamjobs.com/job/vice-president-security-operations-center-and-cyber-defense-saviynt-acvztv/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Saviynt | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | India (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-07-07 |
 | [Security Analyst (Cyber Defense Analyst)](https://blueteamjobs.com/job/security-analyst-cyber-defense-analyst-ahead-n82jk6/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | AHEAD | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (India) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-06-11 |
 | [SOC Analyst](https://blueteamjobs.com/job/soc-analyst-bitgo-ras1yd/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | BitGo | [SOC Analyst](../../jobs/roles/soc-analyst.md) | India | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-05-01 |

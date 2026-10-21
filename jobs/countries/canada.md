@@ -3,12 +3,13 @@
 
 Defensive security roles based in Canada, including hybrid and remote roles tied to it.
 
-**7 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca)
+**8 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Junior Security Engineer](https://blueteamjobs.com/job/junior-security-engineer-1password-3cbkqd/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | 1Password | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote (Canada) | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-10-15 |
 | [Senior Incident Response Consultant, Rapid Response](https://blueteamjobs.com/job/senior-incident-response-consultant-rapid-response-sophos-3vzj2h/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | Sophos | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (Canada) | [Senior](../../jobs/levels/senior.md) | CA$109k–CA$181k/yr | 2026-10-01 |
 | [Senior MDR Analyst](https://blueteamjobs.com/job/senior-mdr-analyst-blackpoint-cyber-6ks6xk/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | Blackpoint Cyber | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (Canada) | [Senior](../../jobs/levels/senior.md) | CA$108k–CA$135k/yr | 2026-09-22 |
 | [Staff Security Engineer, Security Incident Response](https://blueteamjobs.com/job/staff-security-engineer-security-incident-response-1password-kjj7d4/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | 1Password | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (Canada) | [Senior](../../jobs/levels/senior.md) |  | 2026-09-14 |

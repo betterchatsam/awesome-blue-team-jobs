@@ -3,12 +3,13 @@
 
 Defensive security roles that mention AWS Security – Specialty.
 
-**18 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/aws-security-specialty/?utm_source=github&utm_medium=job_list&utm_campaign=cert-aws-security-specialty)
+**19 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/aws-security-specialty/?utm_source=github&utm_medium=job_list&utm_campaign=cert-aws-security-specialty)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Staff Engineer, Cloud Security](https://blueteamjobs.com/job/staff-engineer-cloud-security-toast-jsz3ws/?utm_source=github&utm_medium=job_list&utm_campaign=cert-aws-security-specialty) | Toast | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Remote | [Senior](../../jobs/levels/senior.md) | $193k–$309k/yr | 2026-10-20 |
 | [Cloud Identity and Security Engineer](https://blueteamjobs.com/job/cloud-identity-and-security-engineer-dark-wolf-solutions-dzejrp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-aws-security-specialty) | Dark Wolf Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Ogden, UT | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-19 |
 | [Cloud Security Engineer Mid](https://blueteamjobs.com/job/cloud-security-engineer-mid-accenture-federal-services-ry8mt2/?utm_source=github&utm_medium=job_list&utm_campaign=cert-aws-security-specialty) | Accenture Federal Services | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-14 |
 | [Cloud Security Engineer Senior](https://blueteamjobs.com/job/cloud-security-engineer-senior-accenture-federal-services-bh587s/?utm_source=github&utm_medium=job_list&utm_campaign=cert-aws-security-specialty) | Accenture Federal Services | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Leesburg, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-10-13 |

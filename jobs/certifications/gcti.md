@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GCTI.
 
-**5 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcti/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti)
+**5 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcti/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti)
 
 [← All categories](../../README.md)
 

@@ -3,12 +3,13 @@
 
 Open Cloud Security Engineer roles at defensive security teams.
 
-**20 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/cloud-security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer)
+**21 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/cloud-security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer)
 
 [← All categories](../../README.md)
 
 | Job | Company | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Staff Engineer, Cloud Security](https://blueteamjobs.com/job/staff-engineer-cloud-security-toast-jsz3ws/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer) | Toast | Remote | [Senior](../../jobs/levels/senior.md) | $193k–$309k/yr | 2026-10-20 |
 | [Cloud Security Engineer Mid](https://blueteamjobs.com/job/cloud-security-engineer-mid-accenture-federal-services-ry8mt2/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer) | Accenture Federal Services | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-14 |
 | [Cloud Security Engineer Senior](https://blueteamjobs.com/job/cloud-security-engineer-senior-accenture-federal-services-bh587s/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer) | Accenture Federal Services | Leesburg, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-10-13 |
 | [AWS Cloud Security Engineer (Top Secret)](https://blueteamjobs.com/job/aws-cloud-security-engineer-top-secret-ultraviolet-cyber-tv0e4h/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer) | UltraViolet Cyber | Springfield, VA (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $150k–$180k/yr | 2026-10-13 |

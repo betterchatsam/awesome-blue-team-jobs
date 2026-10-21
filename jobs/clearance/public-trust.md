@@ -3,7 +3,7 @@
 
 Defensive security roles that require a Public Trust clearance.
 
-**7 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/public-trust/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust)
+**6 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/public-trust/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust)
 
 [← All categories](../../README.md)
 
@@ -14,6 +14,5 @@ Defensive security roles that require a Public Trust clearance.
 | [Cyber Security Engineer (Job 1480)](https://blueteamjobs.com/job/cyber-security-engineer-job-1480-dlh-0ahn39/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | DLH | [Security Engineer](../../jobs/roles/security-engineer.md) | Bethesda, MD | [Mid level](../../jobs/levels/mid-level.md) | $150k–$170k/yr | 2026-10-01 |
 | [Network Security Engineer](https://blueteamjobs.com/job/network-security-engineer-agile-defense-h5e19a/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | Agile Defense | [Security Engineer](../../jobs/roles/security-engineer.md) | Suitland, MD | [Mid level](../../jobs/levels/mid-level.md) | $100k–$115k/yr | 2026-09-15 |
 | [Senior Information Security Analyst](https://blueteamjobs.com/job/senior-information-security-analyst-data-systems-analysts-inc-722f2z/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | Data Systems Analysts, Inc. | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Fairfax, VA | [Senior](../../jobs/levels/senior.md) | $105k–$115k/yr | 2026-07-14 |
-| [Cyber Security Analyst](https://blueteamjobs.com/job/cyber-security-analyst-lts-03w2g8/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | LTS | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote | [Mid level](../../jobs/levels/mid-level.md) | $80k–$93k/yr | 2026-07-03 |
 | [Cyber Security Engineer](https://blueteamjobs.com/job/cyber-security-engineer-lts-vas5kx/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | LTS | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote (Herndon, VA) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-06-30 |
 

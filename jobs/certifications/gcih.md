@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GCIH.
 
-**52 open jobs** · updated 2026-10-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcih/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih)
+**51 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcih/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih)
 
 [← All categories](../../README.md)
 
@@ -19,7 +19,6 @@ Defensive security roles that mention GCIH.
 | [Senior Microsoft Cloud Security Engineer](https://blueteamjobs.com/job/senior-microsoft-cloud-security-engineer-ultraviolet-cyber-pp8dya/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | UltraViolet Cyber | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Arlington, VA (Hybrid) | [Senior](../../jobs/levels/senior.md) | $110k–$130k/yr | 2026-10-06 |
 | [Principal Consultant: DFIR](https://blueteamjobs.com/job/principal-consultant-dfir-cyderes-5knrge/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | Cyderes | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Remote (United States) | [Lead / manager](../../jobs/levels/lead-manager.md) | $175k–$190k/yr | 2026-10-06 |
 | [Senior Security Analyst](https://blueteamjobs.com/job/senior-security-analyst-blacksky-k5g5kr/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | BlackSky | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (Herndon, VA) | [Senior](../../jobs/levels/senior.md) | $80k–$90k/yr | 2026-10-02 |
-| [Cyber Threat Hunt Analyst](https://blueteamjobs.com/job/cyber-threat-hunt-analyst-accenture-federal-services-vz16hm/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | Accenture Federal Services | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-01 |
 | [Manager, MDR & Threat Hunting](https://blueteamjobs.com/job/manager-mdr-and-threat-hunting-zscaler-x1fw4e/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | Zscaler | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote (Bellevue, WA) | [Lead / manager](../../jobs/levels/lead-manager.md) | $144k–$205k/yr | 2026-09-30 |
 | [Security Analyst II](https://blueteamjobs.com/job/security-analyst-ii-cyderes-ea1cnq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | Cyderes | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) | $70k–$75k/yr | 2026-09-30 |
 | [Senior Manager, Security Operations Center](https://blueteamjobs.com/job/senior-manager-security-operations-center-rubrik-2j7r8y/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | Rubrik | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Palo Alto, CA | [Lead / manager](../../jobs/levels/lead-manager.md) | $213k–$319k/yr | 2026-09-29 |
