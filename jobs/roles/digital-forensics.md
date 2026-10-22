@@ -3,14 +3,13 @@
 
 Open Digital Forensics (DFIR) roles at defensive security teams.
 
-**17 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/digital-forensics/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics)
+**16 open jobs** · updated 2026-10-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/digital-forensics/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics)
 
 [← All categories](../../README.md)
 
 | Job | Company | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [Cyber Defense Forensics Specialist](https://blueteamjobs.com/job/cyber-defense-forensics-specialist-accenture-federal-services-7a2vdf/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics) | Accenture Federal Services | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-07 |
-| [Principal Consultant: DFIR](https://blueteamjobs.com/job/principal-consultant-dfir-cyderes-5knrge/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics) | Cyderes | Remote (United States) | [Lead / manager](../../jobs/levels/lead-manager.md) | $175k–$190k/yr | 2026-10-06 |
 | [Principal DFIR Consultant - Remote (Anywhere in the U.S.)](https://blueteamjobs.com/job/principal-dfir-consultant-remote-anywhere-in-the-u-s-guidepoint-security-aesrnn/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics) | GuidePoint Security | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-09-14 |
 | [Principal DFIR Consultant](https://blueteamjobs.com/job/principal-dfir-consultant-moxfive-p7p0x1/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics) | MOXFIVE | Remote (United States) | [Lead / manager](../../jobs/levels/lead-manager.md) | $230k–$300k/yr | 2026-09-11 |
 | [Senior Consultant, DFIR (Wed-Sun)](https://blueteamjobs.com/job/senior-consultant-dfir-wed-sun-moxfive-2f6hk1/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics) | MOXFIVE | Remote (United States) | [Senior](../../jobs/levels/senior.md) | $100k–$120k/yr | 2026-09-10 |

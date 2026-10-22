@@ -3,7 +3,7 @@
 
 Defensive security roles based in Canada, including hybrid and remote roles tied to it.
 
-**8 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca)
+**9 open jobs** · updated 2026-10-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca)
 
 [← All categories](../../README.md)
 
@@ -15,6 +15,7 @@ Defensive security roles based in Canada, including hybrid and remote roles tied
 | [Staff Security Engineer, Security Incident Response](https://blueteamjobs.com/job/staff-security-engineer-security-incident-response-1password-kjj7d4/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | 1Password | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (Canada) | [Senior](../../jobs/levels/senior.md) |  | 2026-09-14 |
 | [Security Engineer (Threat Response), Sophos Security Team (IDR)](https://blueteamjobs.com/job/security-engineer-threat-response-sophos-security-team-idr-sophos-y4fb1d/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | Sophos | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (Canada) | [Mid level](../../jobs/levels/mid-level.md) | CA$86k–CA$143k/yr | 2026-09-04 |
 | [Manager, Security Incident Response](https://blueteamjobs.com/job/manager-security-incident-response-1password-tagp2x/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | 1Password | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote (Canada) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-09-01 |
+| [Security Infrastructure Engineer](https://blueteamjobs.com/job/security-infrastructure-engineer-tailscale-6mtbft/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | Tailscale | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote (Canada) | [Mid level](../../jobs/levels/mid-level.md) | $163k–$204k/yr | 2026-08-20 |
 | [Security Infrastructure Engineer](https://blueteamjobs.com/job/security-infrastructure-engineer-tailscale-ae4694/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | Tailscale | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote (Canada) | [Mid level](../../jobs/levels/mid-level.md) | CA$218k–CA$273k/yr | 2026-08-20 |
 | [Security Operations Engineer](https://blueteamjobs.com/job/security-operations-engineer-take-two-interactive-2hpr6p/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | Take-Two Interactive | [Security Engineer](../../jobs/roles/security-engineer.md) | Canada | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-20 |
 

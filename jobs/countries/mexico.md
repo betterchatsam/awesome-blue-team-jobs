@@ -3,7 +3,7 @@
 
 Defensive security roles based in Mexico, including hybrid and remote roles tied to it.
 
-**4 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-mx)
+**4 open jobs** · updated 2026-10-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-mx)
 
 [← All categories](../../README.md)
 

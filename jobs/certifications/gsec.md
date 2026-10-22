@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GSEC.
 
-**17 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gsec/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec)
+**15 open jobs** · updated 2026-10-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gsec/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec)
 
 [← All categories](../../README.md)
 
@@ -14,8 +14,6 @@ Defensive security roles that mention GSEC.
 | [Cyber Incident Response Analyst](https://blueteamjobs.com/job/cyber-incident-response-analyst-accenture-federal-services-ehjqhq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Accenture Federal Services | [Incident Responder](../../jobs/roles/incident-responder.md) | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-12 |
 | [Cybersecurity Engineer (Splunk)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-horizon-industries-mxwe7z/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-07 |
 | [Security Analyst II](https://blueteamjobs.com/job/security-analyst-ii-cyderes-ea1cnq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Cyderes | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) | $70k–$75k/yr | 2026-09-30 |
-| [Cybersecurity Incident Response & Threat Detection Analyst](https://blueteamjobs.com/job/cybersecurity-incident-response-and-threat-detection-analyst-age-solutions-mz76cz/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | AGE Solutions | [Incident Responder](../../jobs/roles/incident-responder.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-29 |
-| [Cybersecurity Threat Hunter](https://blueteamjobs.com/job/cybersecurity-threat-hunter-age-solutions-81p5g6/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | AGE Solutions | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-29 |
 | [EDAT- Senior Data Security Engineer - Fort Bragg, NC](https://blueteamjobs.com/job/edat-senior-data-security-engineer-fort-bragg-nc-barbaricum-ae05nw/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Barbaricum | [Security Engineer](../../jobs/roles/security-engineer.md) | Fort Bragg, NC | [Senior](../../jobs/levels/senior.md) |  | 2026-09-24 |
 | [Security Analyst - Tier 3 (West Coast)](https://blueteamjobs.com/job/security-analyst-tier-3-west-coast-seven-ai-t78nvk/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Seven AI | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (United States) | [Senior](../../jobs/levels/senior.md) | $140k–$152k/yr | 2026-09-24 |
 | [Cybersecurity Analyst (Cloud)](https://blueteamjobs.com/job/cybersecurity-analyst-cloud-dark-wolf-solutions-5e4xs5/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Dark Wolf Solutions | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Herndon, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-10 |

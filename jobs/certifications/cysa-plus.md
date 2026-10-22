@@ -3,7 +3,7 @@
 
 Defensive security roles that mention CySA+.
 
-**32 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cysa-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus)
+**30 open jobs** · updated 2026-10-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cysa-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus)
 
 [← All categories](../../README.md)
 
@@ -20,8 +20,6 @@ Defensive security roles that mention CySA+.
 | [Information System Security Engineer (ISSE) Senior - Top Secret Clearance Required](https://blueteamjobs.com/job/information-system-security-engineer-isse-senior-top-secret-clearance-required-e01xew/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | Agile Defense | [Security Engineer](../../jobs/roles/security-engineer.md) | Washington, DC | [Senior](../../jobs/levels/senior.md) | $140k–$155k/yr | 2026-10-06 |
 | [Cyber Security Engineer (Job 1480)](https://blueteamjobs.com/job/cyber-security-engineer-job-1480-dlh-0ahn39/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | DLH | [Security Engineer](../../jobs/roles/security-engineer.md) | Bethesda, MD | [Mid level](../../jobs/levels/mid-level.md) | $150k–$170k/yr | 2026-10-01 |
 | [Lead SOC Engineer](https://blueteamjobs.com/job/lead-soc-engineer-lyra-technology-group-9k0tcb/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | Lyra Technology Group | [Detection Engineer](../../jobs/roles/detection-engineer.md) | Brentwood, TN | [Lead / manager](../../jobs/levels/lead-manager.md) | $90k–$95k/yr | 2026-09-30 |
-| [Cybersecurity Incident Response & Threat Detection Analyst](https://blueteamjobs.com/job/cybersecurity-incident-response-and-threat-detection-analyst-age-solutions-mz76cz/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | AGE Solutions | [Incident Responder](../../jobs/roles/incident-responder.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-29 |
-| [Cybersecurity Threat Hunter](https://blueteamjobs.com/job/cybersecurity-threat-hunter-age-solutions-81p5g6/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | AGE Solutions | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-29 |
 | [Cyber Analyst](https://blueteamjobs.com/job/cyber-analyst-accenture-federal-services-kmab61/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | Accenture Federal Services | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Hill AFB, UT | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-29 |
 | [Forescout Cyber Security Engineer - Mid](https://blueteamjobs.com/job/forescout-cyber-security-engineer-mid-guidepoint-security-f0xfyc/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | GuidePoint Security | [Security Engineer](../../jobs/roles/security-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-28 |
 | [Security Analyst](https://blueteamjobs.com/job/security-analyst-litmos-bzdm1r/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | Litmos | [SOC Analyst](../../jobs/roles/soc-analyst.md) | India | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-22 |

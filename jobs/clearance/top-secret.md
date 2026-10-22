@@ -3,7 +3,7 @@
 
 Defensive security roles that require a Top Secret clearance.
 
-**27 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/top-secret/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret)
+**25 open jobs** · updated 2026-10-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/top-secret/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret)
 
 [← All categories](../../README.md)
 
@@ -19,8 +19,6 @@ Defensive security roles that require a Top Secret clearance.
 | [Cybersecurity Incident Response & Threat Detection Analyst](https://blueteamjobs.com/job/cybersecurity-incident-response-and-threat-detection-analyst-horizon-industries-8xhf4a/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | Horizon Industries | [Incident Responder](../../jobs/roles/incident-responder.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-05 |
 | [Cybersecurity Threat Hunter](https://blueteamjobs.com/job/cybersecurity-threat-hunter-horizon-industries-f0b68w/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | Horizon Industries | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-05 |
 | [Cybersecurity Engineer Jr. (Connection Approval Support)](https://blueteamjobs.com/job/cybersecurity-engineer-jr-connection-approval-support-age-solutions-q4n9x5/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | AGE Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Ft. Meade, MD | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-10-02 |
-| [Cybersecurity Incident Response & Threat Detection Analyst](https://blueteamjobs.com/job/cybersecurity-incident-response-and-threat-detection-analyst-age-solutions-mz76cz/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | AGE Solutions | [Incident Responder](../../jobs/roles/incident-responder.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-29 |
-| [Cybersecurity Threat Hunter](https://blueteamjobs.com/job/cybersecurity-threat-hunter-age-solutions-81p5g6/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | AGE Solutions | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-29 |
 | [Cyber Analyst](https://blueteamjobs.com/job/cyber-analyst-accenture-federal-services-kmab61/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | Accenture Federal Services | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Hill AFB, UT | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-29 |
 | [Cybersecurity Threat Hunter](https://blueteamjobs.com/job/cybersecurity-threat-hunter-electrosoft-psj0vc/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | Electrosoft | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $150k–$160k/yr | 2026-09-29 |
 | [Cybersecurity Incident Response & Threat Detection Analyst](https://blueteamjobs.com/job/cybersecurity-incident-response-and-threat-detection-analyst-electrosoft-hkf513/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret) | Electrosoft | [Incident Responder](../../jobs/roles/incident-responder.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $130k–$140k/yr | 2026-09-29 |

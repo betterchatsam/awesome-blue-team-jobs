@@ -3,7 +3,7 @@
 
 Open Detection Engineer roles at defensive security teams.
 
-**18 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/detection-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer)
+**19 open jobs** · updated 2026-10-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/detection-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer)
 
 [← All categories](../../README.md)
 
@@ -20,6 +20,7 @@ Open Detection Engineer roles at defensive security teams.
 | [Senior Threat Detection Engineer](https://blueteamjobs.com/job/senior-threat-detection-engineer-dragos-10bf63/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Dragos | United States | [Senior](../../jobs/levels/senior.md) |  | 2026-08-31 |
 | [Threat Detection Engineer (Cloud Security)](https://blueteamjobs.com/job/threat-detection-engineer-cloud-security-dark-wolf-solutions-786brs/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Dark Wolf Solutions | Ogden, UT | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-31 |
 | [Senior Detection Engineer II](https://blueteamjobs.com/job/senior-detection-engineer-ii-instacart-x4a38a/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Instacart | Remote | [Senior](../../jobs/levels/senior.md) | $196k–$207k/yr | 2026-08-24 |
+| [Senior Detection Engineer II](https://blueteamjobs.com/job/senior-detection-engineer-ii-instacart-dem419/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Instacart | Remote | [Senior](../../jobs/levels/senior.md) | $230k–$243k/yr | 2026-08-24 |
 | [Senior Detection Engineer](https://blueteamjobs.com/job/senior-detection-engineer-doordash-xn4r5c/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | DoorDash | Remote (San Francisco, CA) | [Senior](../../jobs/levels/senior.md) | $160k–$235k/yr | 2026-08-20 |
 | [Vectra Detection Engineer](https://blueteamjobs.com/job/vectra-detection-engineer-guidepoint-security-c4wbjr/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | GuidePoint Security | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-12 |
 | [Senior Detection and Response Engineer](https://blueteamjobs.com/job/senior-detection-and-response-engineer-roblox-e1s1ye/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Roblox | San Mateo, CA | [Senior](../../jobs/levels/senior.md) | $197k–$243k/yr | 2026-07-21 |

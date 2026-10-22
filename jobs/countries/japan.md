@@ -3,13 +3,12 @@
 
 Defensive security roles based in Japan, including hybrid and remote roles tied to it.
 
-**4 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-jp)
+**3 open jobs** · updated 2026-10-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-jp)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Infrastructure Security Engineer - Tokyo](https://blueteamjobs.com/job/infrastructure-security-engineer-tokyo-xai-xc1ndb/?utm_source=github&utm_medium=job_list&utm_campaign=country-jp) | xAI | [Security Engineer](../../jobs/roles/security-engineer.md) | Japan | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-05 |
 | [Threat Hunter](https://blueteamjobs.com/job/threat-hunter-tanium-qa9y31/?utm_source=github&utm_medium=job_list&utm_campaign=country-jp) | Tanium | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Japan (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-03-26 |
 | [Senior Manager, Incident Response](https://blueteamjobs.com/job/senior-manager-incident-response-sophos-xf450h/?utm_source=github&utm_medium=job_list&utm_campaign=country-jp) | Sophos | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote (Japan) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-01-27 |
 | [Incident Response Consultant](https://blueteamjobs.com/job/incident-response-consultant-sophos-tbsrfy/?utm_source=github&utm_medium=job_list&utm_campaign=country-jp) | Sophos | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (Japan) | [Mid level](../../jobs/levels/mid-level.md) |  | 2025-08-06 |

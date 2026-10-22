@@ -3,7 +3,7 @@
 
 Defensive security roles that mention CCSP.
 
-**21 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccsp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp)
+**19 open jobs** · updated 2026-10-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccsp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp)
 
 [← All categories](../../README.md)
 
@@ -13,7 +13,6 @@ Defensive security roles that mention CCSP.
 | [Security Engineer - Senior](https://blueteamjobs.com/job/security-engineer-senior-accenture-federal-services-wzt09q/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Chantilly, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-10-13 |
 | [Infrastructure Security Engineer (Bare Metal & Platform)](https://blueteamjobs.com/job/infrastructure-security-engineer-bare-metal-and-platform-xai-hc25pd/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | xAI | [Security Engineer](../../jobs/roles/security-engineer.md) | Palo Alto, CA | [Mid level](../../jobs/levels/mid-level.md) | $100k–$258k/yr | 2026-10-10 |
 | [Staff Enterprise Security Engineer](https://blueteamjobs.com/job/staff-enterprise-security-engineer-sofi-8ckkjf/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | SoFi | [Security Engineer](../../jobs/roles/security-engineer.md) |  | [Senior](../../jobs/levels/senior.md) |  | 2026-10-08 |
-| [Infrastructure Security Engineer - Tokyo](https://blueteamjobs.com/job/infrastructure-security-engineer-tokyo-xai-xc1ndb/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | xAI | [Security Engineer](../../jobs/roles/security-engineer.md) | Japan | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-05 |
 | [Forescout Cyber Security Engineer - Mid](https://blueteamjobs.com/job/forescout-cyber-security-engineer-mid-guidepoint-security-f0xfyc/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | GuidePoint Security | [Security Engineer](../../jobs/roles/security-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-28 |
 | [Infrastructure Security Engineer - London](https://blueteamjobs.com/job/infrastructure-security-engineer-london-xai-54f2gv/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | xAI | [Security Engineer](../../jobs/roles/security-engineer.md) | Ireland | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-28 |
 | [EDAT- Senior Data Security Engineer - Fort Bragg, NC](https://blueteamjobs.com/job/edat-senior-data-security-engineer-fort-bragg-nc-barbaricum-ae05nw/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | Barbaricum | [Security Engineer](../../jobs/roles/security-engineer.md) | Fort Bragg, NC | [Senior](../../jobs/levels/senior.md) |  | 2026-09-24 |
@@ -29,5 +28,4 @@ Defensive security roles that mention CCSP.
 | [Security Engineer](https://blueteamjobs.com/job/security-engineer-core-one-0vda34/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | Core One | [Security Engineer](../../jobs/roles/security-engineer.md) | McLean, VA | [Mid level](../../jobs/levels/mid-level.md) | $150k–$200k/yr | 2026-06-02 |
 | [Cloud Security Engineer - Assistant Vice President](https://blueteamjobs.com/job/cloud-security-engineer-assistant-vice-president-icapital-4ywep5/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | iCapital | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Portugal | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-03-31 |
 | [Security Analyst](https://blueteamjobs.com/job/security-analyst-core-one-qx0pcs/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | Core One | [SOC Analyst](../../jobs/roles/soc-analyst.md) | McLean, VA | [Mid level](../../jobs/levels/mid-level.md) | $150k–$200k/yr | 2026-03-27 |
-| [Infrastructure Security Engineer](https://blueteamjobs.com/job/infrastructure-security-engineer-xai-4jksg5/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | xAI | [Security Engineer](../../jobs/roles/security-engineer.md) | Palo Alto, CA | [Mid level](../../jobs/levels/mid-level.md) | $100k–$258k/yr | 2026-03-26 |
 

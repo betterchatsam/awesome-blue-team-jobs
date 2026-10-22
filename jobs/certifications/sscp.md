@@ -3,7 +3,7 @@
 
 Defensive security roles that mention SSCP.
 
-**11 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/sscp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp)
+**9 open jobs** · updated 2026-10-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/sscp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp)
 
 [← All categories](../../README.md)
 
@@ -11,8 +11,6 @@ Defensive security roles that mention SSCP.
 | --- | --- | --- | --- | --- | --- | --- |
 | [Cyber Incident Response Analyst](https://blueteamjobs.com/job/cyber-incident-response-analyst-accenture-federal-services-ehjqhq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Accenture Federal Services | [Incident Responder](../../jobs/roles/incident-responder.md) | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-12 |
 | [Cybersecurity Engineer (Splunk)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-horizon-industries-mxwe7z/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-07 |
-| [Cybersecurity Incident Response & Threat Detection Analyst](https://blueteamjobs.com/job/cybersecurity-incident-response-and-threat-detection-analyst-age-solutions-mz76cz/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | AGE Solutions | [Incident Responder](../../jobs/roles/incident-responder.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-29 |
-| [Cybersecurity Threat Hunter](https://blueteamjobs.com/job/cybersecurity-threat-hunter-age-solutions-81p5g6/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | AGE Solutions | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-29 |
 | [Forescout Cyber Security Engineer - Mid](https://blueteamjobs.com/job/forescout-cyber-security-engineer-mid-guidepoint-security-f0xfyc/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | GuidePoint Security | [Security Engineer](../../jobs/roles/security-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-28 |
 | [Cybersecurity Analyst (Cloud)](https://blueteamjobs.com/job/cybersecurity-analyst-cloud-dark-wolf-solutions-5e4xs5/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Dark Wolf Solutions | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Herndon, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-10 |
 | [Vectra Detection Engineer](https://blueteamjobs.com/job/vectra-detection-engineer-guidepoint-security-c4wbjr/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | GuidePoint Security | [Detection Engineer](../../jobs/roles/detection-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-12 |

@@ -3,7 +3,7 @@
 
 Defensive security roles that mention CISSP.
 
-**77 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cissp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp)
+**77 open jobs** · updated 2026-10-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cissp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp)
 
 [← All categories](../../README.md)
 
@@ -20,7 +20,7 @@ Defensive security roles that mention CISSP.
 | [Cyber Defense Forensics Specialist](https://blueteamjobs.com/job/cyber-defense-forensics-specialist-accenture-federal-services-7a2vdf/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | Accenture Federal Services | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-07 |
 | [Information System Security Engineer (ISSE) Senior - Top Secret Clearance Required](https://blueteamjobs.com/job/information-system-security-engineer-isse-senior-top-secret-clearance-required-e01xew/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | Agile Defense | [Security Engineer](../../jobs/roles/security-engineer.md) | Washington, DC | [Senior](../../jobs/levels/senior.md) | $140k–$155k/yr | 2026-10-06 |
 | [Senior Microsoft Cloud Security Engineer](https://blueteamjobs.com/job/senior-microsoft-cloud-security-engineer-ultraviolet-cyber-pp8dya/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | UltraViolet Cyber | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Arlington, VA (Hybrid) | [Senior](../../jobs/levels/senior.md) | $110k–$130k/yr | 2026-10-06 |
-| [Principal Consultant: DFIR](https://blueteamjobs.com/job/principal-consultant-dfir-cyderes-5knrge/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | Cyderes | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Remote (United States) | [Lead / manager](../../jobs/levels/lead-manager.md) | $175k–$190k/yr | 2026-10-06 |
+| [Information Systems Security Engineer (ISSE)](https://blueteamjobs.com/job/information-systems-security-engineer-isse-accenture-federal-services-5mcngp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-06 |
 | [Senior Security Analyst](https://blueteamjobs.com/job/senior-security-analyst-blacksky-k5g5kr/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | BlackSky | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (Herndon, VA) | [Senior](../../jobs/levels/senior.md) | $80k–$90k/yr | 2026-10-02 |
 | [Cyber Security Engineer (Job 1480)](https://blueteamjobs.com/job/cyber-security-engineer-job-1480-dlh-0ahn39/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | DLH | [Security Engineer](../../jobs/roles/security-engineer.md) | Bethesda, MD | [Mid level](../../jobs/levels/mid-level.md) | $150k–$170k/yr | 2026-10-01 |
 | [Senior Incident Response Consultant, Rapid Response](https://blueteamjobs.com/job/senior-incident-response-consultant-rapid-response-sophos-3vzj2h/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | Sophos | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (Canada) | [Senior](../../jobs/levels/senior.md) | CA$109k–CA$181k/yr | 2026-10-01 |

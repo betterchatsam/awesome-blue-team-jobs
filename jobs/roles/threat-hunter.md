@@ -3,7 +3,7 @@
 
 Open Threat Hunter roles at defensive security teams.
 
-**12 open jobs** · updated 2026-10-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-hunter/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter)
+**11 open jobs** · updated 2026-10-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-hunter/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter)
 
 [← All categories](../../README.md)
 
@@ -11,7 +11,6 @@ Open Threat Hunter roles at defensive security teams.
 | --- | --- | --- | --- | --- | --- |
 | [Cybersecurity Threat Hunter](https://blueteamjobs.com/job/cybersecurity-threat-hunter-horizon-industries-f0b68w/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Horizon Industries | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-05 |
 | [Principal Threat Hunter](https://blueteamjobs.com/job/principal-threat-hunter-vulncheck-0ydbfm/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | VulnCheck | Remote (United States) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-09-30 |
-| [Cybersecurity Threat Hunter](https://blueteamjobs.com/job/cybersecurity-threat-hunter-age-solutions-81p5g6/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | AGE Solutions | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-29 |
 | [Cybersecurity Threat Hunter](https://blueteamjobs.com/job/cybersecurity-threat-hunter-electrosoft-psj0vc/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Electrosoft | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $150k–$160k/yr | 2026-09-29 |
 | [Senior Detection Engineering & Threat Hunting Analyst](https://blueteamjobs.com/job/senior-detection-engineering-and-threat-hunting-analyst-huntress-00pj4y/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Huntress | Australia | [Senior](../../jobs/levels/senior.md) | A$150k–A$170k/yr | 2026-09-24 |
 | [Senior Detection Engineering & Threat Hunting Analyst](https://blueteamjobs.com/job/senior-detection-engineering-and-threat-hunting-analyst-huntress-fm2jhk/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Huntress | United States | [Senior](../../jobs/levels/senior.md) | $150k–$170k/yr | 2026-09-22 |
