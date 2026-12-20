@@ -3,19 +3,21 @@
 
 Open Threat Hunter roles at defensive security teams.
 
-**11 open jobs** · updated 2026-10-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-hunter/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter)
+**13 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-hunter/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter)
 
 [← All categories](../../README.md)
 
 | Job | Company | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Cybersecurity Threat Hunter](https://blueteamjobs.com/job/cybersecurity-threat-hunter-horizon-industries-f0b68w/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Horizon Industries | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-05 |
-| [Principal Threat Hunter](https://blueteamjobs.com/job/principal-threat-hunter-vulncheck-0ydbfm/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | VulnCheck | Remote (United States) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-09-30 |
+| [Senior Threat Hunter (R-00295)](https://blueteamjobs.com/job/senior-threat-hunter-r-00295-true-zero-technologies-amwf0a/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | True Zero Technologies | Washington, DC (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-12-17 |
+| [Sr. Staff Threat Hunter](https://blueteamjobs.com/job/sr-staff-threat-hunter-zscaler-hyfjsq/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Zscaler | Remote (California) | [Senior](../../jobs/levels/senior.md) | $164k–$205k/yr | 2026-12-16 |
+| [Threat Hunter](https://blueteamjobs.com/job/threat-hunter-tanium-6ybrxg/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Tanium | Reston, VA (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $135k–$207k/yr | 2026-12-08 |
+| [Threat Hunting Lead](https://blueteamjobs.com/job/threat-hunting-lead-dropzone-ai-ew97vj/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Dropzone AI | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $200k–$230k/yr | 2026-11-18 |
+| [Cyber Hunt Senior Analyst (R-00255)](https://blueteamjobs.com/job/cyber-hunt-senior-analyst-r-00255-true-zero-technologies-730y0y/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | True Zero Technologies | Remote (Washington, DC) | [Senior](../../jobs/levels/senior.md) |  | 2026-11-09 |
+| [Cyber Hunt Team Leader (R-00256)](https://blueteamjobs.com/job/cyber-hunt-team-leader-r-00256-true-zero-technologies-khngbr/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | True Zero Technologies | Remote (Washington, DC) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-09 |
+| [Cyber Hunt Analyst III](https://blueteamjobs.com/job/cyber-hunt-analyst-iii-agile-defense-n5nycs/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Agile Defense | Springfield, VA (Hybrid) | [Senior](../../jobs/levels/senior.md) | $160k–$175k/yr | 2026-11-03 |
 | [Cybersecurity Threat Hunter](https://blueteamjobs.com/job/cybersecurity-threat-hunter-electrosoft-psj0vc/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Electrosoft | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $150k–$160k/yr | 2026-09-29 |
-| [Senior Detection Engineering & Threat Hunting Analyst](https://blueteamjobs.com/job/senior-detection-engineering-and-threat-hunting-analyst-huntress-00pj4y/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Huntress | Australia | [Senior](../../jobs/levels/senior.md) | A$150k–A$170k/yr | 2026-09-24 |
-| [Senior Detection Engineering & Threat Hunting Analyst](https://blueteamjobs.com/job/senior-detection-engineering-and-threat-hunting-analyst-huntress-fm2jhk/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Huntress | United States | [Senior](../../jobs/levels/senior.md) | $150k–$170k/yr | 2026-09-22 |
 | [Security Threat Hunting Specialist](https://blueteamjobs.com/job/security-threat-hunting-specialist-wpp-k4cm6n/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | WPP | India | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-22 |
-| [Staff Security Engineer, Threat Hunting](https://blueteamjobs.com/job/staff-security-engineer-threat-hunting-twilio-jv525y/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Twilio | Remote | [Senior](../../jobs/levels/senior.md) |  | 2026-09-04 |
 | [Threat Hunt Lead (CBP)](https://blueteamjobs.com/job/threat-hunt-lead-cbp-agile-defense-2g26pv/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Agile Defense | Reston, VA (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $165k–$200k/yr | 2026-08-19 |
 | [MDR Security Analyst (Threat Hunting)](https://blueteamjobs.com/job/mdr-security-analyst-threat-hunting-cato-networks-18j126/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Cato Networks | Israel | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-04-20 |
 | [Threat Hunter](https://blueteamjobs.com/job/threat-hunter-tanium-qa9y31/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Tanium | Japan (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-03-26 |

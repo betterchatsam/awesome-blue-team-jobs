@@ -3,15 +3,18 @@
 
 Defensive security roles that mention GCTI.
 
-**5 open jobs** · updated 2026-10-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcti/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti)
+**8 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcti/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Security Detection Engineer](https://blueteamjobs.com/job/security-detection-engineer-wpp-srm4a3/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti) | WPP | [Detection Engineer](../../jobs/roles/detection-engineer.md) | India | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-25 |
+| [Senior SOC Engineer](https://blueteamjobs.com/job/senior-soc-engineer-take-two-interactive-0cx95e/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti) | Take-Two Interactive | [Detection Engineer](../../jobs/roles/detection-engineer.md) | Austin, TX | [Senior](../../jobs/levels/senior.md) |  | 2026-11-25 |
+| [Incident Response Expert III](https://blueteamjobs.com/job/incident-response-expert-iii-arsiem-8tmjmr/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti) | ARSIEM | [Incident Responder](../../jobs/roles/incident-responder.md) | Arlington, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-11-24 |
+| [Incident Response Expert IV](https://blueteamjobs.com/job/incident-response-expert-iv-arsiem-1rnd2y/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti) | ARSIEM | [Incident Responder](../../jobs/roles/incident-responder.md) | Arlington, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-11-19 |
 | [Security Threat Hunting Specialist](https://blueteamjobs.com/job/security-threat-hunting-specialist-wpp-k4cm6n/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti) | WPP | [Threat Hunter](../../jobs/roles/threat-hunter.md) | India | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-22 |
-| [Security Automation Engineer](https://blueteamjobs.com/job/security-automation-engineer-wpp-bga3ns/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti) | WPP | [Security Engineer](../../jobs/roles/security-engineer.md) | India | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-10 |
 | [Senior Threat Detection Engineer](https://blueteamjobs.com/job/senior-threat-detection-engineer-dragos-10bf63/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti) | Dragos | [Detection Engineer](../../jobs/roles/detection-engineer.md) | United States | [Senior](../../jobs/levels/senior.md) |  | 2026-08-31 |
+| [Threat Response Engineer IV](https://blueteamjobs.com/job/threat-response-engineer-iv-anaplan-c1sx68/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti) | Anaplan | [Incident Responder](../../jobs/roles/incident-responder.md) | United Kingdom | [Senior](../../jobs/levels/senior.md) |  | 2026-08-24 |
 | [AI Detection Engineer - SOC Analyst IV](https://blueteamjobs.com/job/ai-detection-engineer-soc-analyst-iv-saviynt-ww8rf3/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti) | Saviynt | [Detection Engineer](../../jobs/roles/detection-engineer.md) | India (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-03-20 |
+| [Cyber Threat Intelligence Lead (CBP)](https://blueteamjobs.com/job/cyber-threat-intelligence-lead-cbp-agile-defense-0gvgw0/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti) | Agile Defense | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Reston, VA (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $155k–$180k/yr | 2026-02-19 |
 

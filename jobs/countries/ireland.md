@@ -3,17 +3,14 @@
 
 Defensive security roles based in Ireland, including hybrid and remote roles tied to it.
 
-**7 open jobs** · updated 2026-10-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-ie)
+**4 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-ie)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Principal Security Operations Analyst](https://blueteamjobs.com/job/principal-security-operations-analyst-huntress-sdjm0z/?utm_source=github&utm_medium=job_list&utm_campaign=country-ie) | Huntress | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Ireland | [Lead / manager](../../jobs/levels/lead-manager.md) | €108k–€140k/yr | 2026-11-18 |
 | [Security Engineer, New Grad](https://blueteamjobs.com/job/security-engineer-new-grad-stripe-9h4ms0/?utm_source=github&utm_medium=job_list&utm_campaign=country-ie) | Stripe | [Security Engineer](../../jobs/roles/security-engineer.md) | Ireland | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-10-07 |
-| [Incident Response Manager](https://blueteamjobs.com/job/incident-response-manager-stripe-6z4zpk/?utm_source=github&utm_medium=job_list&utm_campaign=country-ie) | Stripe | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Ireland | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-09-29 |
-| [Infrastructure Security Engineer - London](https://blueteamjobs.com/job/infrastructure-security-engineer-london-xai-54f2gv/?utm_source=github&utm_medium=job_list&utm_campaign=country-ie) | xAI | [Security Engineer](../../jobs/roles/security-engineer.md) | Ireland | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-28 |
 | [Security Engineer, ACE](https://blueteamjobs.com/job/security-engineer-ace-stripe-j40nx7/?utm_source=github&utm_medium=job_list&utm_campaign=country-ie) | Stripe | [Security Engineer](../../jobs/roles/security-engineer.md) | Ireland | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-18 |
-| [Security Operations Analyst- Ireland](https://blueteamjobs.com/job/security-operations-analyst-ireland-huntress-qc5sts/?utm_source=github&utm_medium=job_list&utm_campaign=country-ie) | Huntress | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Ireland | [Mid level](../../jobs/levels/mid-level.md) | €70k–€90k/yr | 2026-08-07 |
-| [Cloud Security Engineer](https://blueteamjobs.com/job/cloud-security-engineer-intercom-58dx48/?utm_source=github&utm_medium=job_list&utm_campaign=country-ie) | Intercom | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Ireland | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-06-26 |
-| [Incident Response Manager - Security](https://blueteamjobs.com/job/incident-response-manager-security-stripe-tvrmh3/?utm_source=github&utm_medium=job_list&utm_campaign=country-ie) | Stripe | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Ireland | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-06-15 |
+| [Senior Cloud Security Engineer](https://blueteamjobs.com/job/senior-cloud-security-engineer-intercom-58dx48/?utm_source=github&utm_medium=job_list&utm_campaign=country-ie) | Intercom | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Ireland | [Senior](../../jobs/levels/senior.md) |  | 2026-06-26 |
 

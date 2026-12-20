@@ -3,7 +3,7 @@
 
 Defensive security roles based in Germany, including hybrid and remote roles tied to it.
 
-**4 open jobs** · updated 2026-10-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-de)
+**3 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-de)
 
 [← All categories](../../README.md)
 
@@ -11,6 +11,5 @@ Defensive security roles based in Germany, including hybrid and remote roles tie
 | --- | --- | --- | --- | --- | --- | --- |
 | [Associate Principal Incident Responder](https://blueteamjobs.com/job/associate-principal-incident-responder-dragos-z7cm7b/?utm_source=github&utm_medium=job_list&utm_campaign=country-de) | Dragos | [Incident Responder](../../jobs/roles/incident-responder.md) | Germany | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-10-16 |
 | [Staff Cybersecurity Specialist – Incident Response (DE)](https://blueteamjobs.com/job/staff-cybersecurity-specialist-incident-response-de-eye-security-19myty/?utm_source=github&utm_medium=job_list&utm_campaign=country-de) | Eye Security | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (Germany) | [Senior](../../jobs/levels/senior.md) |  | 2026-09-30 |
-| [Senior Security Analyst - Germany](https://blueteamjobs.com/job/senior-security-analyst-germany-coalition-2qnh7x/?utm_source=github&utm_medium=job_list&utm_campaign=country-de) | Coalition | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Germany | [Senior](../../jobs/levels/senior.md) |  | 2026-08-13 |
 | [Incident Response Lead, Germany (m/w/d)*](https://blueteamjobs.com/job/incident-response-lead-germany-m-w-d-coalition-rtdkq3/?utm_source=github&utm_medium=job_list&utm_campaign=country-de) | Coalition | [Incident Responder](../../jobs/roles/incident-responder.md) | Germany | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-07-31 |
 
