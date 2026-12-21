@@ -3,7 +3,7 @@
 
 Roles that list pay up front. See [salary data](https://blueteamjobs.com/salaries/?utm_source=github&utm_medium=job_list&utm_campaign=with-salary) by role.
 
-**248 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/salaries/?utm_source=github&utm_medium=job_list&utm_campaign=with-salary)
+**249 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/salaries/?utm_source=github&utm_medium=job_list&utm_campaign=with-salary)
 
 [← All categories](../README.md)
 
@@ -42,6 +42,7 @@ Roles that list pay up front. See [salary data](https://blueteamjobs.com/salarie
 | [Threat Hunter](https://blueteamjobs.com/job/threat-hunter-tanium-6ybrxg/?utm_source=github&utm_medium=job_list&utm_campaign=with-salary) | Tanium | [Threat Hunter](../jobs/roles/threat-hunter.md) | Reston, VA (Hybrid) | [Mid level](../jobs/levels/mid-level.md) | $135k–$207k/yr | 2026-12-08 |
 | [Senior SOC Analyst](https://blueteamjobs.com/job/senior-soc-analyst-ultraviolet-cyber-whf47z/?utm_source=github&utm_medium=job_list&utm_campaign=with-salary) | UltraViolet Cyber | [SOC Analyst](../jobs/roles/soc-analyst.md) | Remote | [Senior](../jobs/levels/senior.md) | $90k–$120k/yr | 2026-12-08 |
 | [Security Risk Management Operations Lead, Third Party Program](https://blueteamjobs.com/job/security-risk-management-operations-lead-third-party-program-affirm-6dgpx3/?utm_source=github&utm_medium=job_list&utm_campaign=with-salary) | Affirm | [Governance, Risk and Compliance (GRC)](../jobs/roles/grc.md) | Remote | [Lead / manager](../jobs/levels/lead-manager.md) | $165k–$225k/yr | 2026-12-08 |
+| [Security Risk Management Operations Lead, Third Party Program](https://blueteamjobs.com/job/security-risk-management-operations-lead-third-party-program-affirm-f6dcyg/?utm_source=github&utm_medium=job_list&utm_campaign=with-salary) | Affirm | [Governance, Risk and Compliance (GRC)](../jobs/roles/grc.md) | Remote | [Lead / manager](../jobs/levels/lead-manager.md) | $133k–$183k/yr | 2026-12-08 |
 | [Information System Security Engineer (ISSE) Senior - Top Secret Clearance Required](https://blueteamjobs.com/job/information-system-security-engineer-isse-senior-top-secret-clearance-required-v15wqq/?utm_source=github&utm_medium=job_list&utm_campaign=with-salary) | Agile Defense | [Security Engineer](../jobs/roles/security-engineer.md) | Washington, DC | [Senior](../jobs/levels/senior.md) | $140k–$155k/yr | 2026-12-08 |
 | [Security Operations Analyst](https://blueteamjobs.com/job/security-operations-analyst-huntress-4r0kqz/?utm_source=github&utm_medium=job_list&utm_campaign=with-salary) | Huntress | [SOC Analyst](../jobs/roles/soc-analyst.md) | Australia | [Mid level](../jobs/levels/mid-level.md) | A$110k–A$140k/yr | 2026-12-07 |
 | [Senior Security Automation Engineer, AI & Business Processes](https://blueteamjobs.com/job/senior-security-automation-engineer-ai-and-business-processes-zscaler-4tfdkp/?utm_source=github&utm_medium=job_list&utm_campaign=with-salary) | Zscaler | [Security Engineer](../jobs/roles/security-engineer.md) | Remote (Santa Clara, CA) | [Senior](../jobs/levels/senior.md) | $134k–$168k/yr | 2026-12-07 |

@@ -3,7 +3,7 @@
 
 Defensive security roles that mention CISSP.
 
-**145 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cissp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp)
+**144 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cissp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp)
 
 [← All categories](../../README.md)
 
@@ -79,7 +79,6 @@ Defensive security roles that mention CISSP.
 | [Security Engineer](https://blueteamjobs.com/job/security-engineer-m9-solutions-j9m4gp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | M9 Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) |  | [Mid level](../../jobs/levels/mid-level.md) | $125k–$140k/yr | 2026-11-02 |
 | [Senior Cybersecurity Engineer II -Secret Clearance](https://blueteamjobs.com/job/senior-cybersecurity-engineer-ii-secret-clearance-rocket-lab-47t8bm/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | Rocket Lab | [Security Engineer](../../jobs/roles/security-engineer.md) | Long Beach, CA | [Senior](../../jobs/levels/senior.md) | $151k–$227k/yr | 2026-10-30 |
 | [Senior Cybersecurity Engineer I -Secret Clearance](https://blueteamjobs.com/job/senior-cybersecurity-engineer-i-secret-clearance-rocket-lab-6bvnez/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | Rocket Lab | [Security Engineer](../../jobs/roles/security-engineer.md) | Long Beach, CA | [Senior](../../jobs/levels/senior.md) | $132k–$198k/yr | 2026-10-30 |
-| [Senior Corporate Security Engineer](https://blueteamjobs.com/job/senior-corporate-security-engineer-toast-m8p9tg/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | Toast | [Security Engineer](../../jobs/roles/security-engineer.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-10-29 |
 | [Senior Security Auditor](https://blueteamjobs.com/job/senior-security-auditor-roblox-8x604y/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | Roblox | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | San Mateo, CA | [Senior](../../jobs/levels/senior.md) | $174k–$209k/yr | 2026-10-28 |
 | [Active Directory / Identity Engineer (Senior)](https://blueteamjobs.com/job/active-directory-identity-engineer-senior-computer-world-services-402a3a/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | Computer World Services | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | Remote (North Chicago, IL) | [Senior](../../jobs/levels/senior.md) | $135k–$175k/yr | 2026-10-27 |
 | [Senior Information Assurance Analyst](https://blueteamjobs.com/job/senior-information-assurance-analyst-data-systems-analysts-inc-6hds96/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | Data Systems Analysts, Inc. | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Fairfax, VA | [Senior](../../jobs/levels/senior.md) | $105k–$115k/yr | 2026-10-27 |

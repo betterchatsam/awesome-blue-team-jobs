@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GCIH.
 
-**70 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcih/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih)
+**70 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcih/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih)
 
 [← All categories](../../README.md)
 

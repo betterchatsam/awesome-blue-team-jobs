@@ -3,13 +3,13 @@
 
 Open Threat Intelligence (CTI) Analyst roles at defensive security teams.
 
-**19 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-intelligence-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst)
+**19 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-intelligence-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst)
 
 [← All categories](../../README.md)
 
 | Job | Company | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Principal Threat Intel Incident Commander](https://blueteamjobs.com/job/principal-threat-intel-incident-commander-huntress-8hh0wh/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Huntress | United Kingdom | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-18 |
+| [Principal Threat Intel Incident Commander](https://blueteamjobs.com/job/principal-threat-intel-incident-commander-huntress-e4xagj/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Huntress | Remote (United Kingdom) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-18 |
 | [Security Engineer - Threat Intel](https://blueteamjobs.com/job/security-engineer-threat-intel-anthropic-k7hcx3/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Anthropic | San Francisco, CA | [Mid level](../../jobs/levels/mid-level.md) | $320k–$405k/yr | 2026-12-17 |
 | [Manager, Threat Intelligence Enablement](https://blueteamjobs.com/job/manager-threat-intelligence-enablement-dragos-w91rm3/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Dragos | United States | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-13 |
 | [Manager, Threat Intelligence Analysis](https://blueteamjobs.com/job/manager-threat-intelligence-analysis-dragos-b0rd3a/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Dragos | United States | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-09 |

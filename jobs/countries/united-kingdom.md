@@ -3,13 +3,13 @@
 
 Defensive security roles based in United Kingdom, including hybrid and remote roles tied to it.
 
-**19 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb)
+**19 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Principal Threat Intel Incident Commander](https://blueteamjobs.com/job/principal-threat-intel-incident-commander-huntress-8hh0wh/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Huntress | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | United Kingdom | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-18 |
+| [Principal Threat Intel Incident Commander](https://blueteamjobs.com/job/principal-threat-intel-incident-commander-huntress-e4xagj/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Huntress | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Remote (United Kingdom) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-18 |
 | [Senior Security Engineer, Custody & Identity](https://blueteamjobs.com/job/senior-security-engineer-custody-and-identity-ripple-hwp0hb/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Ripple | [Security Engineer](../../jobs/roles/security-engineer.md) | United Kingdom | [Senior](../../jobs/levels/senior.md) |  | 2026-12-14 |
 | [Senior Consultant: DFIR](https://blueteamjobs.com/job/senior-consultant-dfir-cyderes-g8wks9/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Cyderes | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Remote (United Kingdom) | [Senior](../../jobs/levels/senior.md) | £85k–£100k/yr | 2026-12-14 |
 | [Principal Security Operations Analyst](https://blueteamjobs.com/job/principal-security-operations-analyst-huntress-2jkmx6/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Huntress | [SOC Analyst](../../jobs/roles/soc-analyst.md) | United Kingdom | [Lead / manager](../../jobs/levels/lead-manager.md) | £96k–£120k/yr | 2026-11-18 |

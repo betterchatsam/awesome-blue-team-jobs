@@ -3,7 +3,7 @@
 
 Defensive security roles that mention CySA+.
 
-**40 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cysa-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus)
+**40 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cysa-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus)
 
 [← All categories](../../README.md)
 

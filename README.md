@@ -3,7 +3,7 @@
 
 > A daily-updated list of defensive cybersecurity jobs: SOC analysts, incident responders, threat hunters, detection engineers, DFIR, cloud security and more. Strictly blue team, no offensive or red team roles.
 
-![Open jobs](https://img.shields.io/badge/open%20jobs-508-1e40af) ![Updated](https://img.shields.io/badge/updated-2026--12--20-16a34a)
+![Open jobs](https://img.shields.io/badge/open%20jobs-508-1e40af) ![Updated](https://img.shields.io/badge/updated-2026--12--21-16a34a)
 
 Every listing links to its full posting on [BlueTeamJobs](https://blueteamjobs.com/?utm_source=github&utm_medium=job_list&utm_campaign=readme), where you can read the description and apply. Closed jobs drop off automatically.
 
@@ -20,30 +20,30 @@ Every listing links to its full posting on [BlueTeamJobs](https://blueteamjobs.c
 
 ## Browse by role
 
-- [Security Engineer](jobs/roles/security-engineer.md) (155) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
-- [Governance, Risk and Compliance (GRC)](jobs/roles/grc.md) (90) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/grc/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
+- [Security Engineer](jobs/roles/security-engineer.md) (154) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
+- [Governance, Risk and Compliance (GRC)](jobs/roles/grc.md) (91) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/grc/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [SOC Analyst](jobs/roles/soc-analyst.md) (58) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/soc-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Incident Responder](jobs/roles/incident-responder.md) (41) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/incident-responder/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Identity and Access Management (IAM)](jobs/roles/identity-access-management.md) (36) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/identity-access-management/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Digital Forensics (DFIR)](jobs/roles/digital-forensics.md) (22) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/digital-forensics/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
+- [Cloud Security Engineer](jobs/roles/cloud-security-engineer.md) (21) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/cloud-security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Security Operations Leadership](jobs/roles/security-operations-manager.md) (21) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/security-operations-manager/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
-- [Cloud Security Engineer](jobs/roles/cloud-security-engineer.md) (20) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/cloud-security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Threat Intelligence (CTI) Analyst](jobs/roles/threat-intelligence-analyst.md) (19) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-intelligence-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Detection Engineer](jobs/roles/detection-engineer.md) (17) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/detection-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Vulnerability Management](jobs/roles/vulnerability-management.md) (16) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/vulnerability-management/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
-- [Threat Hunter](jobs/roles/threat-hunter.md) (13) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-hunter/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
+- [Threat Hunter](jobs/roles/threat-hunter.md) (12) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-hunter/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 
 ## Browse by level
 
 - [Entry level](jobs/levels/entry-level.md) (23) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/entry-level/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Mid level](jobs/levels/mid-level.md) (211)
-- [Senior](jobs/levels/senior.md) (172)
-- [Lead / manager](jobs/levels/lead-manager.md) (102)
+- [Senior](jobs/levels/senior.md) (171)
+- [Lead / manager](jobs/levels/lead-manager.md) (103)
 
 ## Remote and salary
 
-- [Salary posted](jobs/with-salary.md) (248) · [on BlueTeamJobs](https://blueteamjobs.com/salaries/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
-- [Remote](jobs/remote.md) (149) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/remote/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
+- [Salary posted](jobs/with-salary.md) (249) · [on BlueTeamJobs](https://blueteamjobs.com/salaries/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
+- [Remote](jobs/remote.md) (151) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/remote/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 
 ## Browse by clearance
 
@@ -54,13 +54,13 @@ Every listing links to its full posting on [BlueTeamJobs](https://blueteamjobs.c
 
 ## Browse by certification
 
-- [CISSP](jobs/certifications/cissp.md) (145) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cissp/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
-- [Security+](jobs/certifications/security-plus.md) (72) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/security-plus/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
+- [CISSP](jobs/certifications/cissp.md) (144) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cissp/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
+- [Security+](jobs/certifications/security-plus.md) (71) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/security-plus/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [GCIH](jobs/certifications/gcih.md) (70) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcih/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
-- [CISM](jobs/certifications/cism.md) (65) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cism/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
+- [CISM](jobs/certifications/cism.md) (64) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cism/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [GCIA](jobs/certifications/gcia.md) (43) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcia/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [CySA+](jobs/certifications/cysa-plus.md) (40) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cysa-plus/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
-- [CCSP](jobs/certifications/ccsp.md) (37) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccsp/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
+- [CCSP](jobs/certifications/ccsp.md) (36) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccsp/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [GCFA](jobs/certifications/gcfa.md) (36) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcfa/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [SecurityX (CASP+)](jobs/certifications/securityx.md) (33) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/securityx/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [CEH](jobs/certifications/ceh.md) (32) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ceh/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
@@ -75,16 +75,16 @@ Every listing links to its full posting on [BlueTeamJobs](https://blueteamjobs.c
 - [CCNP Security](jobs/certifications/ccnp-security.md) (9) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccnp-security/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [GCTI](jobs/certifications/gcti.md) (8) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcti/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [GMON](jobs/certifications/gmon.md) (7) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gmon/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
-- [Network+](jobs/certifications/network-plus.md) (7) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/network-plus/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [AZ-500](jobs/certifications/az-500.md) (6) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/az-500/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
+- [Network+](jobs/certifications/network-plus.md) (6) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/network-plus/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [GCLD](jobs/certifications/gcld.md) (5) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcld/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Splunk ES Admin](jobs/certifications/splunk-es-admin.md) (3) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/splunk-es-admin/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 
 ## Browse by country
 
-- [United States](jobs/countries/united-states.md) (333)
+- [United States](jobs/countries/united-states.md) (334)
 - [United Kingdom](jobs/countries/united-kingdom.md) (19)
-- [India](jobs/countries/india.md) (17)
+- [India](jobs/countries/india.md) (16)
 - [Canada](jobs/countries/canada.md) (7)
 - [Ireland](jobs/countries/ireland.md) (4)
 - [Germany](jobs/countries/germany.md) (3)
@@ -101,7 +101,7 @@ Every listing links to its full posting on [BlueTeamJobs](https://blueteamjobs.c
 | [Staff+ Security Engineer, Public Sector](https://blueteamjobs.com/job/staff-plus-security-engineer-public-sector-anthropic-pqh4ss/?utm_source=github&utm_medium=job_list&utm_campaign=readme) | Anthropic | [Security Engineer](jobs/roles/security-engineer.md) | Washington, DC | [Senior](jobs/levels/senior.md) | $485k–$625k/yr | 2026-12-18 |
 | [Security Risk Management Lead (Security Risk & Compliance)](https://blueteamjobs.com/job/security-risk-management-lead-security-risk-and-compliance-affirm-xgen3j/?utm_source=github&utm_medium=job_list&utm_campaign=readme) | Affirm | [Governance, Risk and Compliance (GRC)](jobs/roles/grc.md) | Remote | [Lead / manager](jobs/levels/lead-manager.md) | $165k–$225k/yr | 2026-12-18 |
 | [Security Operations Engineering Lead](https://blueteamjobs.com/job/security-operations-engineering-lead-accenture-federal-services-cb82w1/?utm_source=github&utm_medium=job_list&utm_campaign=readme) | Accenture Federal Services | [Security Engineer](jobs/roles/security-engineer.md) | Bethesda, MD | [Lead / manager](jobs/levels/lead-manager.md) |  | 2026-12-18 |
-| [Principal Threat Intel Incident Commander](https://blueteamjobs.com/job/principal-threat-intel-incident-commander-huntress-8hh0wh/?utm_source=github&utm_medium=job_list&utm_campaign=readme) | Huntress | [Threat Intelligence (CTI) Analyst](jobs/roles/threat-intelligence-analyst.md) | United Kingdom | [Lead / manager](jobs/levels/lead-manager.md) |  | 2026-12-18 |
+| [Principal Threat Intel Incident Commander](https://blueteamjobs.com/job/principal-threat-intel-incident-commander-huntress-e4xagj/?utm_source=github&utm_medium=job_list&utm_campaign=readme) | Huntress | [Threat Intelligence (CTI) Analyst](jobs/roles/threat-intelligence-analyst.md) | Remote (United Kingdom) | [Lead / manager](jobs/levels/lead-manager.md) |  | 2026-12-18 |
 | [Senior Security Engineer - Incident Response](https://blueteamjobs.com/job/senior-security-engineer-incident-response-fastly-jf75hc/?utm_source=github&utm_medium=job_list&utm_campaign=readme) | Fastly | [Incident Responder](jobs/roles/incident-responder.md) | Denver, CO | [Senior](jobs/levels/senior.md) | $181k–$217k/yr | 2026-12-17 |
 | [Security Engineer - Threat Intel](https://blueteamjobs.com/job/security-engineer-threat-intel-anthropic-k7hcx3/?utm_source=github&utm_medium=job_list&utm_campaign=readme) | Anthropic | [Threat Intelligence (CTI) Analyst](jobs/roles/threat-intelligence-analyst.md) | San Francisco, CA | [Mid level](jobs/levels/mid-level.md) | $320k–$405k/yr | 2026-12-17 |
 | [Senior Security Engineer, Threat Response](https://blueteamjobs.com/job/senior-security-engineer-threat-response-asana-dzhjag/?utm_source=github&utm_medium=job_list&utm_campaign=readme) | Asana | [Incident Responder](jobs/roles/incident-responder.md) |  | [Senior](jobs/levels/senior.md) | CA$176k–CA$200k/yr | 2026-12-17 |

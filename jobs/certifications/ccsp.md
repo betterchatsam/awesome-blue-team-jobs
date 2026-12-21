@@ -3,7 +3,7 @@
 
 Defensive security roles that mention CCSP.
 
-**37 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccsp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp)
+**36 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccsp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp)
 
 [← All categories](../../README.md)
 
@@ -26,7 +26,6 @@ Defensive security roles that mention CCSP.
 | [Information System Security Engineer (ISSE)](https://blueteamjobs.com/job/information-system-security-engineer-isse-age-solutions-3efncs/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | AGE Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Fort Meade, MD | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-12 |
 | [Cloud Security Engineer - part-time (R-00250)](https://blueteamjobs.com/job/cloud-security-engineer-part-time-r-00250-true-zero-technologies-4ykahy/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | True Zero Technologies | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-03 |
 | [Security Engineer](https://blueteamjobs.com/job/security-engineer-m9-solutions-j9m4gp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | M9 Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) |  | [Mid level](../../jobs/levels/mid-level.md) | $125k–$140k/yr | 2026-11-02 |
-| [Senior Corporate Security Engineer](https://blueteamjobs.com/job/senior-corporate-security-engineer-toast-m8p9tg/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | Toast | [Security Engineer](../../jobs/roles/security-engineer.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-10-29 |
 | [AI/ML Security Engineer](https://blueteamjobs.com/job/ai-ml-security-engineer-age-solutions-0a9hbt/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | AGE Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Fort Meade, MD | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-27 |
 | [Cybersecurity Engineer (Splunk)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-horizon-industries-j233bq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-10-27 |
 | [Lead Security Engineer - SME (R-00242)](https://blueteamjobs.com/job/lead-security-engineer-sme-r-00242-true-zero-technologies-4399nd/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | True Zero Technologies | [Security Engineer](../../jobs/roles/security-engineer.md) | Washington, DC (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-10-22 |

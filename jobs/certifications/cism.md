@@ -3,7 +3,7 @@
 
 Defensive security roles that mention CISM.
 
-**65 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cism/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism)
+**64 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cism/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism)
 
 [← All categories](../../README.md)
 
@@ -38,7 +38,6 @@ Defensive security roles that mention CISM.
 | [Cyber Threat Intelligence Analyst](https://blueteamjobs.com/job/cyber-threat-intelligence-analyst-accenture-federal-services-2dqr8v/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism) | Accenture Federal Services | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Lorton, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-02 |
 | [Senior Cybersecurity Engineer II -Secret Clearance](https://blueteamjobs.com/job/senior-cybersecurity-engineer-ii-secret-clearance-rocket-lab-47t8bm/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism) | Rocket Lab | [Security Engineer](../../jobs/roles/security-engineer.md) | Long Beach, CA | [Senior](../../jobs/levels/senior.md) | $151k–$227k/yr | 2026-10-30 |
 | [Senior Cybersecurity Engineer I -Secret Clearance](https://blueteamjobs.com/job/senior-cybersecurity-engineer-i-secret-clearance-rocket-lab-6bvnez/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism) | Rocket Lab | [Security Engineer](../../jobs/roles/security-engineer.md) | Long Beach, CA | [Senior](../../jobs/levels/senior.md) | $132k–$198k/yr | 2026-10-30 |
-| [Senior Corporate Security Engineer](https://blueteamjobs.com/job/senior-corporate-security-engineer-toast-m8p9tg/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism) | Toast | [Security Engineer](../../jobs/roles/security-engineer.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-10-29 |
 | [Senior Security Auditor](https://blueteamjobs.com/job/senior-security-auditor-roblox-8x604y/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism) | Roblox | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | San Mateo, CA | [Senior](../../jobs/levels/senior.md) | $174k–$209k/yr | 2026-10-28 |
 | [Senior Information Assurance Analyst](https://blueteamjobs.com/job/senior-information-assurance-analyst-data-systems-analysts-inc-6hds96/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism) | Data Systems Analysts, Inc. | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Fairfax, VA | [Senior](../../jobs/levels/senior.md) | $105k–$115k/yr | 2026-10-27 |
 | [AI/ML Security Engineer](https://blueteamjobs.com/job/ai-ml-security-engineer-age-solutions-0a9hbt/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism) | AGE Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Fort Meade, MD | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-27 |

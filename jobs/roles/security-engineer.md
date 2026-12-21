@@ -3,7 +3,7 @@
 
 Open Security Engineer roles at defensive security teams.
 
-**155 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer)
+**154 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer)
 
 [← All categories](../../README.md)
 
@@ -73,7 +73,6 @@ Open Security Engineer roles at defensive security teams.
 | [Staff / Senior Data Center Security Engineer](https://blueteamjobs.com/job/staff-senior-data-center-security-engineer-anthropic-97evaz/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Anthropic | Remote (San Francisco, CA) | [Senior](../../jobs/levels/senior.md) | $320k–$405k/yr | 2026-10-29 |
 | [Senior Security Engineer](https://blueteamjobs.com/job/senior-security-engineer-securityscorecard-5gjg4e/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | SecurityScorecard | Remote | [Senior](../../jobs/levels/senior.md) | $200k–$250k/yr | 2026-10-29 |
 | [Senior Security Engineer – Data Pipeline & Observability - Mid-Atlantic region (Remote)](https://blueteamjobs.com/job/senior-security-engineer-data-pipeline-and-observability-mid-atlantic-region-qw1b04/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | GuidePoint Security | Remote | [Senior](../../jobs/levels/senior.md) |  | 2026-10-29 |
-| [Senior Corporate Security Engineer](https://blueteamjobs.com/job/senior-corporate-security-engineer-toast-m8p9tg/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Toast | India | [Senior](../../jobs/levels/senior.md) |  | 2026-10-29 |
 | [PhD Intern, Security Engineer (2027)](https://blueteamjobs.com/job/phd-intern-security-engineer-2027-figma-9n56dz/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Figma | CA • New York, NY | [Entry level](../../jobs/levels/entry-level.md) | $74/hr | 2026-10-29 |
 | [Cybersecurity Engineer, Sr. (Cloud SCA-R)](https://blueteamjobs.com/job/cybersecurity-engineer-sr-cloud-sca-r-age-solutions-td6ncx/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | AGE Solutions | Ft. Meade, MD | [Senior](../../jobs/levels/senior.md) |  | 2026-10-28 |
 | [Autonomous Systems Security Engineer](https://blueteamjobs.com/job/autonomous-systems-security-engineer-anthropic-3qxhs6/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Anthropic | Remote (San Francisco, CA) | [Mid level](../../jobs/levels/mid-level.md) | $320k–$405k/yr | 2026-10-27 |

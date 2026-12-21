@@ -3,13 +3,12 @@
 
 Defensive security roles that mention Network+.
 
-**7 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/network-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-network-plus)
+**6 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/network-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-network-plus)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Senior Corporate Security Engineer](https://blueteamjobs.com/job/senior-corporate-security-engineer-toast-m8p9tg/?utm_source=github&utm_medium=job_list&utm_campaign=cert-network-plus) | Toast | [Security Engineer](../../jobs/roles/security-engineer.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-10-29 |
 | [IT Operations & Incident Response Manager (Senior)](https://blueteamjobs.com/job/it-operations-and-incident-response-manager-senior-computer-world-services-7a4rze/?utm_source=github&utm_medium=job_list&utm_campaign=cert-network-plus) | Computer World Services | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | North Chicago, IL | [Lead / manager](../../jobs/levels/lead-manager.md) | $120k–$150k/yr | 2026-10-27 |
 | [Cyber Incident Response Analyst](https://blueteamjobs.com/job/cyber-incident-response-analyst-accenture-federal-services-ehjqhq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-network-plus) | Accenture Federal Services | [Incident Responder](../../jobs/roles/incident-responder.md) | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-12 |
 | [Cyber Threat Intelligence Analyst](https://blueteamjobs.com/job/cyber-threat-intelligence-analyst-accenture-federal-services-90rrq8/?utm_source=github&utm_medium=job_list&utm_campaign=cert-network-plus) | Accenture Federal Services | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-09 |

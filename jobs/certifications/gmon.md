@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GMON.
 
-**7 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gmon/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon)
+**7 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gmon/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon)
 
 [← All categories](../../README.md)
 

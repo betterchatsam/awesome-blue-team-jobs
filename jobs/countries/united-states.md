@@ -3,7 +3,7 @@
 
 Defensive security roles based in United States, including hybrid and remote roles tied to it.
 
-**333 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-us)
+**334 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-us)
 
 [← All categories](../../README.md)
 
@@ -51,6 +51,7 @@ Defensive security roles based in United States, including hybrid and remote rol
 | [Manager, Threat Intelligence Analysis](https://blueteamjobs.com/job/manager-threat-intelligence-analysis-dragos-b0rd3a/?utm_source=github&utm_medium=job_list&utm_campaign=country-us) | Dragos | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | United States | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-09 |
 | [Threat Hunter](https://blueteamjobs.com/job/threat-hunter-tanium-6ybrxg/?utm_source=github&utm_medium=job_list&utm_campaign=country-us) | Tanium | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Reston, VA (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $135k–$207k/yr | 2026-12-08 |
 | [Associate Incident Response Analyst](https://blueteamjobs.com/job/associate-incident-response-analyst-coalition-005pmg/?utm_source=github&utm_medium=job_list&utm_campaign=country-us) | Coalition | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (Denver, CO) | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-08 |
+| [Cloud Security Infrastructure Engineer](https://blueteamjobs.com/job/cloud-security-infrastructure-engineer-torq-92y2tv/?utm_source=github&utm_medium=job_list&utm_campaign=country-us) | Torq | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | United States | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-08 |
 | [Information System Security Engineer (ISSE) Senior - Top Secret Clearance Required](https://blueteamjobs.com/job/information-system-security-engineer-isse-senior-top-secret-clearance-required-v15wqq/?utm_source=github&utm_medium=job_list&utm_campaign=country-us) | Agile Defense | [Security Engineer](../../jobs/roles/security-engineer.md) | Washington, DC | [Senior](../../jobs/levels/senior.md) | $140k–$155k/yr | 2026-12-08 |
 | [Senior Security Automation Engineer, AI & Business Processes](https://blueteamjobs.com/job/senior-security-automation-engineer-ai-and-business-processes-zscaler-4tfdkp/?utm_source=github&utm_medium=job_list&utm_campaign=country-us) | Zscaler | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote (Santa Clara, CA) | [Senior](../../jobs/levels/senior.md) | $134k–$168k/yr | 2026-12-07 |
 | [Staff Security Engineer, IAM](https://blueteamjobs.com/job/staff-security-engineer-iam-gitlab-p1b86f/?utm_source=github&utm_medium=job_list&utm_campaign=country-us) | GitLab | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | Remote (United States) | [Senior](../../jobs/levels/senior.md) | $168k–$238k/yr | 2026-12-07 |

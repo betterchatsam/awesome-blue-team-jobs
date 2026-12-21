@@ -3,7 +3,7 @@
 
 Open Governance, Risk and Compliance (GRC) roles at defensive security teams.
 
-**90 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/grc/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc)
+**91 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/grc/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc)
 
 [← All categories](../../README.md)
 
@@ -24,6 +24,7 @@ Open Governance, Risk and Compliance (GRC) roles at defensive security teams.
 | [Lead ISSO](https://blueteamjobs.com/job/lead-isso-accenture-federal-services-btx9pr/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Accenture Federal Services | Colorado Springs, CO | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-11 |
 | [Security Engineer, Host Assurance](https://blueteamjobs.com/job/security-engineer-host-assurance-openai-f6xmr9/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | OpenAI | San Francisco, CA (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $347k–$445k/yr | 2026-12-10 |
 | [Security Risk Management Operations Lead, Third Party Program](https://blueteamjobs.com/job/security-risk-management-operations-lead-third-party-program-affirm-6dgpx3/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Affirm | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $165k–$225k/yr | 2026-12-08 |
+| [Security Risk Management Operations Lead, Third Party Program](https://blueteamjobs.com/job/security-risk-management-operations-lead-third-party-program-affirm-f6dcyg/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Affirm | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $133k–$183k/yr | 2026-12-08 |
 | [Information System Security Officer](https://blueteamjobs.com/job/information-system-security-officer-agile-defense-5kjatq/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Agile Defense | Ashburn, VA (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $80k–$95k/yr | 2026-12-07 |
 | [Junior Information System Security Officer (ISSO)](https://blueteamjobs.com/job/junior-information-system-security-officer-isso-anavation-k5dvbq/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | AnaVation | Washington, DC (Hybrid) | [Entry level](../../jobs/levels/entry-level.md) | $63k–$155k/yr | 2026-12-07 |
 | [Information System Security Officer (ISSO)](https://blueteamjobs.com/job/information-system-security-officer-isso-accenture-federal-services-ym3per/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Accenture Federal Services | Tampa, FL | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-07 |

@@ -3,7 +3,7 @@
 
 Open SOC Analyst roles at defensive security teams.
 
-**58 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/soc-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst)
+**58 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/soc-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst)
 
 [← All categories](../../README.md)
 
@@ -40,7 +40,6 @@ Open SOC Analyst roles at defensive security teams.
 | [Security Operations Specialist](https://blueteamjobs.com/job/security-operations-specialist-wiz-jhycwf/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Wiz |  | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-01 |
 | [Personnel Security Analyst](https://blueteamjobs.com/job/personnel-security-analyst-accenture-federal-services-385d6t/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Accenture Federal Services | San Antonio, TX | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-30 |
 | [SOC Team Lead](https://blueteamjobs.com/job/soc-team-lead-ahead-7y646n/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | AHEAD | Remote (United States) | [Lead / manager](../../jobs/levels/lead-manager.md) | $110k–$140k/yr | 2026-10-27 |
-| [Security Engineer III -SOC](https://blueteamjobs.com/job/security-engineer-iii-soc-anaplan-e6qd8q/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Anaplan | India | [Senior](../../jobs/levels/senior.md) |  | 2026-10-19 |
 | [Senior SOC Analyst](https://blueteamjobs.com/job/senior-soc-analyst-eye-security-s7q23p/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Eye Security | Netherlands (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-10-19 |
 | [Triage Analyst](https://blueteamjobs.com/job/triage-analyst-accenture-federal-services-0trc5w/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Accenture Federal Services | Lorton, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-02 |
 | [Security Analyst - Tier 3 (West Coast)](https://blueteamjobs.com/job/security-analyst-tier-3-west-coast-seven-ai-t78nvk/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Seven AI | Remote (United States) | [Senior](../../jobs/levels/senior.md) | $140k–$152k/yr | 2026-09-24 |
@@ -49,6 +48,7 @@ Open SOC Analyst roles at defensive security teams.
 | [Cybersecurity Specialist (DISA)](https://blueteamjobs.com/job/cybersecurity-specialist-disa-horizon-industries-fgk9b6/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Horizon Industries | Remote | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-11 |
 | [CyberSecurity Analyst](https://blueteamjobs.com/job/cybersecurity-analyst-avertium-52pv68/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Avertium | Remote (Mexico) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-03 |
 | [Security Analyst - Tier 2](https://blueteamjobs.com/job/security-analyst-tier-2-seven-ai-49w1e0/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Seven AI | Boston, MA (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $100k–$140k/yr | 2026-08-26 |
+| [Security Engineer III -SOC](https://blueteamjobs.com/job/security-engineer-iii-soc-anaplan-1w60h9/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Anaplan | India | [Senior](../../jobs/levels/senior.md) |  | 2026-08-04 |
 | [MDR Analyst Skillbridge Intern (Active Duty Military only)](https://blueteamjobs.com/job/mdr-analyst-skillbridge-intern-active-duty-military-only-blackpoint-cyber-pjerxs/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Blackpoint Cyber | Remote (United States) | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-07-29 |
 | [SOC Analyst](https://blueteamjobs.com/job/soc-analyst-volexity-zmxm2r/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Volexity | Remote | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-20 |
 | [Security Technical Lead - AI SOC](https://blueteamjobs.com/job/security-technical-lead-ai-soc-ahead-kdq23d/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | AHEAD | Remote (United States) | [Lead / manager](../../jobs/levels/lead-manager.md) | $160k–$200k/yr | 2026-07-14 |

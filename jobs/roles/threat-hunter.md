@@ -3,7 +3,7 @@
 
 Open Threat Hunter roles at defensive security teams.
 
-**13 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-hunter/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter)
+**12 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-hunter/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter)
 
 [← All categories](../../README.md)
 
@@ -20,6 +20,5 @@ Open Threat Hunter roles at defensive security teams.
 | [Security Threat Hunting Specialist](https://blueteamjobs.com/job/security-threat-hunting-specialist-wpp-k4cm6n/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | WPP | India | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-22 |
 | [Threat Hunt Lead (CBP)](https://blueteamjobs.com/job/threat-hunt-lead-cbp-agile-defense-2g26pv/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Agile Defense | Reston, VA (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $165k–$200k/yr | 2026-08-19 |
 | [MDR Security Analyst (Threat Hunting)](https://blueteamjobs.com/job/mdr-security-analyst-threat-hunting-cato-networks-18j126/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Cato Networks | Israel | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-04-20 |
-| [Threat Hunter](https://blueteamjobs.com/job/threat-hunter-tanium-qa9y31/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Tanium | Japan (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-03-26 |
 | [Threat Hunter / Security Analyst](https://blueteamjobs.com/job/threat-hunter-security-analyst-galvanick-jdd7td/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter) | Galvanick | Seattle, WA | [Mid level](../../jobs/levels/mid-level.md) |  | 2024-03-29 |
 

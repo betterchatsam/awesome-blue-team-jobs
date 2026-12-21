@@ -3,7 +3,7 @@
 
 Defensive security roles that mention Security+.
 
-**72 open jobs** · updated 2026-12-20 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/security-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus)
+**71 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/security-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus)
 
 [← All categories](../../README.md)
 
@@ -39,7 +39,6 @@ Defensive security roles that mention Security+.
 | [Senior Cybersecurity Engineer II -Secret Clearance](https://blueteamjobs.com/job/senior-cybersecurity-engineer-ii-secret-clearance-rocket-lab-47t8bm/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus) | Rocket Lab | [Security Engineer](../../jobs/roles/security-engineer.md) | Long Beach, CA | [Senior](../../jobs/levels/senior.md) | $151k–$227k/yr | 2026-10-30 |
 | [Senior Cybersecurity Engineer I -Secret Clearance](https://blueteamjobs.com/job/senior-cybersecurity-engineer-i-secret-clearance-rocket-lab-6bvnez/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus) | Rocket Lab | [Security Engineer](../../jobs/roles/security-engineer.md) | Long Beach, CA | [Senior](../../jobs/levels/senior.md) | $132k–$198k/yr | 2026-10-30 |
 | [Senior Security Engineer](https://blueteamjobs.com/job/senior-security-engineer-securityscorecard-5gjg4e/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus) | SecurityScorecard | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote | [Senior](../../jobs/levels/senior.md) | $200k–$250k/yr | 2026-10-29 |
-| [Senior Corporate Security Engineer](https://blueteamjobs.com/job/senior-corporate-security-engineer-toast-m8p9tg/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus) | Toast | [Security Engineer](../../jobs/roles/security-engineer.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-10-29 |
 | [Active Directory / Identity Engineer (Senior)](https://blueteamjobs.com/job/active-directory-identity-engineer-senior-computer-world-services-402a3a/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus) | Computer World Services | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | Remote (North Chicago, IL) | [Senior](../../jobs/levels/senior.md) | $135k–$175k/yr | 2026-10-27 |
 | [Active Directory / Identity Engineer (Journeyman)](https://blueteamjobs.com/job/active-directory-identity-engineer-journeyman-computer-world-services-1wnbsa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus) | Computer World Services | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | Remote (North Chicago, IL) | [Mid level](../../jobs/levels/mid-level.md) | $130k–$150k/yr | 2026-10-27 |
 | [Cybersecurity Engineer (Splunk)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-horizon-industries-j233bq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-10-27 |
