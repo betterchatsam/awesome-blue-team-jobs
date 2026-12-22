@@ -3,7 +3,7 @@
 
 Defensive security roles that mention SecurityX (CASP+).
 
-**33 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/securityx/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx)
+**33 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/securityx/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx)
 
 [← All categories](../../README.md)
 

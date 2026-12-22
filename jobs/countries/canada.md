@@ -3,13 +3,13 @@
 
 Defensive security roles based in Canada, including hybrid and remote roles tied to it.
 
-**7 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca)
+**7 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Security Operations Engineer](https://blueteamjobs.com/job/security-operations-engineer-tailscale-mbpnq0/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | Tailscale | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote (Canada) | [Mid level](../../jobs/levels/mid-level.md) | CA$218k–CA$273k/yr | 2026-12-14 |
+| [Security Operations Engineer](https://blueteamjobs.com/job/security-operations-engineer-tailscale-rs9j3j/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | Tailscale | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote (Canada) | [Mid level](../../jobs/levels/mid-level.md) | $163k–$204k/yr | 2026-12-14 |
 | [Security Engineer, Threat Intelligence](https://blueteamjobs.com/job/security-engineer-threat-intelligence-1password-jyz854/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | 1Password | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Remote (Canada) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-30 |
 | [Director of Engineering, Detection & Response](https://blueteamjobs.com/job/director-of-engineering-detection-and-response-blackpoint-cyber-7ysmre/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | Blackpoint Cyber | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote (Canada) | [Lead / manager](../../jobs/levels/lead-manager.md) | CA$187k–CA$237k/yr | 2026-11-17 |
 | [Senior Manager, Infrastructure Security](https://blueteamjobs.com/job/senior-manager-infrastructure-security-1password-k4mrby/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca) | 1Password | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote (Canada) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-11-10 |

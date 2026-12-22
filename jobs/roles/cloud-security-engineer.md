@@ -3,13 +3,12 @@
 
 Open Cloud Security Engineer roles at defensive security teams.
 
-**21 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/cloud-security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer)
+**20 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/cloud-security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer)
 
 [← All categories](../../README.md)
 
 | Job | Company | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- |
-| [Cloud Security Infrastructure Engineer](https://blueteamjobs.com/job/cloud-security-infrastructure-engineer-torq-92y2tv/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer) | Torq | United States | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-08 |
 | [Global Leader, Customer Engineering, Google Cloud Security](https://blueteamjobs.com/job/global-leader-customer-engineering-google-cloud-security-wiz-tkyw5f/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer) | Wiz | Remote (New York, NY) | [Mid level](../../jobs/levels/mid-level.md) | $259k–$265k/yr | 2026-12-02 |
 | [Cloud Security Engineer (Remote) - Northeast region](https://blueteamjobs.com/job/cloud-security-engineer-remote-northeast-region-guidepoint-security-60eme6/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer) | GuidePoint Security | Remote | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-30 |
 | [Cloud Security Engineer - Mid-Atlantic region (Remote)](https://blueteamjobs.com/job/cloud-security-engineer-mid-atlantic-region-remote-guidepoint-security-mgbfn7/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer) | GuidePoint Security | Remote | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-24 |

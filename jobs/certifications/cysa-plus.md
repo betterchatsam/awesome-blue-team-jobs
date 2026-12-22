@@ -3,7 +3,7 @@
 
 Defensive security roles that mention CySA+.
 
-**40 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cysa-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus)
+**39 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cysa-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus)
 
 [← All categories](../../README.md)
 
@@ -32,7 +32,6 @@ Defensive security roles that mention CySA+.
 | [Cybersecurity Analyst](https://blueteamjobs.com/job/cybersecurity-analyst-m9-solutions-3m48bt/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | M9 Solutions | [SOC Analyst](../../jobs/roles/soc-analyst.md) |  | [Mid level](../../jobs/levels/mid-level.md) | $90k–$105k/yr | 2026-11-05 |
 | [Senior Security Engineer](https://blueteamjobs.com/job/senior-security-engineer-securityscorecard-5gjg4e/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | SecurityScorecard | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote | [Senior](../../jobs/levels/senior.md) | $200k–$250k/yr | 2026-10-29 |
 | [Cybersecurity Engineer (Splunk)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-horizon-industries-j233bq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-10-27 |
-| [SOC Team Lead](https://blueteamjobs.com/job/soc-team-lead-ahead-7y646n/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | AHEAD | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (United States) | [Lead / manager](../../jobs/levels/lead-manager.md) | $110k–$140k/yr | 2026-10-27 |
 | [Incident Response Specialist](https://blueteamjobs.com/job/incident-response-specialist-anavation-7mc2vd/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | AnaVation | [Incident Responder](../../jobs/roles/incident-responder.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) | $89k–$196k/yr | 2026-10-14 |
 | [Information System Security Engineer (ISSE) Senior - Top Secret Clearance Required](https://blueteamjobs.com/job/information-system-security-engineer-isse-senior-top-secret-clearance-required-q3hkm7/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | Agile Defense | [Security Engineer](../../jobs/roles/security-engineer.md) | Quantico, VA | [Senior](../../jobs/levels/senior.md) | $140k–$155k/yr | 2026-10-08 |
 | [Information System Security Engineer (ISSE) Senior - Top Secret Clearance Required](https://blueteamjobs.com/job/information-system-security-engineer-isse-senior-top-secret-clearance-required-mnj790/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | Agile Defense | [Security Engineer](../../jobs/roles/security-engineer.md) | Huntsville, AL | [Senior](../../jobs/levels/senior.md) | $140k–$155k/yr | 2026-10-08 |

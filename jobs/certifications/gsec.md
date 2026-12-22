@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GSEC.
 
-**20 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gsec/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec)
+**20 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gsec/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec)
 
 [← All categories](../../README.md)
 

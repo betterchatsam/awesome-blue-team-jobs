@@ -3,12 +3,14 @@
 
 Defensive security roles based in United Kingdom, including hybrid and remote roles tied to it.
 
-**19 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb)
+**21 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Threat Intelligence Analyst (Vulnerability Analyst)](https://blueteamjobs.com/job/threat-intelligence-analyst-vulnerability-analyst-recorded-future-yjh0rg/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Recorded Future | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | United Kingdom | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-22 |
+| [Associate Threat Intelligence Analyst](https://blueteamjobs.com/job/associate-threat-intelligence-analyst-recorded-future-bm3h6g/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Recorded Future | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | United Kingdom | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-22 |
 | [Principal Threat Intel Incident Commander](https://blueteamjobs.com/job/principal-threat-intel-incident-commander-huntress-e4xagj/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Huntress | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Remote (United Kingdom) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-18 |
 | [Senior Security Engineer, Custody & Identity](https://blueteamjobs.com/job/senior-security-engineer-custody-and-identity-ripple-hwp0hb/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Ripple | [Security Engineer](../../jobs/roles/security-engineer.md) | United Kingdom | [Senior](../../jobs/levels/senior.md) |  | 2026-12-14 |
 | [Senior Consultant: DFIR](https://blueteamjobs.com/job/senior-consultant-dfir-cyderes-g8wks9/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Cyderes | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Remote (United Kingdom) | [Senior](../../jobs/levels/senior.md) | £85k–£100k/yr | 2026-12-14 |

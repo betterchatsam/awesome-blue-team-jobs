@@ -3,12 +3,13 @@
 
 Defensive security roles that mention GCFE.
 
-**14 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcfe/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe)
+**14 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcfe/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Senior Incident Response Analyst](https://blueteamjobs.com/job/senior-incident-response-analyst-coalition-0zm9mz/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe) | Coalition | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (United States) | [Senior](../../jobs/levels/senior.md) |  | 2026-12-21 |
 | [DFIR Manager - Remote (Anywhere in the U.S.)](https://blueteamjobs.com/job/dfir-manager-remote-anywhere-in-the-u-s-guidepoint-security-1659ps/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe) | GuidePoint Security | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-11 |
 | [Incident Manager, DFIR - Remote (Anywhere in the U.S.)](https://blueteamjobs.com/job/incident-manager-dfir-remote-anywhere-in-the-u-s-guidepoint-security-5hwyvt/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe) | GuidePoint Security | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-11 |
 | [Incident Response Lead](https://blueteamjobs.com/job/incident-response-lead-coalition-ea6bef/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe) | Coalition | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (United States) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-11 |
@@ -20,7 +21,6 @@ Defensive security roles that mention GCFE.
 | [Principal DFIR Consultant - Remote (Anywhere in the U.S.)](https://blueteamjobs.com/job/principal-dfir-consultant-remote-anywhere-in-the-u-s-guidepoint-security-aesrnn/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe) | GuidePoint Security | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-09-14 |
 | [Digital Forensics Lead (CBP)](https://blueteamjobs.com/job/digital-forensics-lead-cbp-agile-defense-jjtwt8/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe) | Agile Defense | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Reston, VA (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $155k–$175k/yr | 2026-08-19 |
 | [Senior DFIR Consultant - Remote (Anywhere in the U.S.)](https://blueteamjobs.com/job/senior-dfir-consultant-remote-anywhere-in-the-u-s-guidepoint-security-qv5pt4/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe) | GuidePoint Security | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Remote | [Senior](../../jobs/levels/senior.md) |  | 2026-08-12 |
-| [Incident Response Lead, Germany (m/w/d)*](https://blueteamjobs.com/job/incident-response-lead-germany-m-w-d-coalition-rtdkq3/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe) | Coalition | [Incident Responder](../../jobs/roles/incident-responder.md) | Germany | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-07-31 |
 | [Network Security Engineer](https://blueteamjobs.com/job/network-security-engineer-cloudflare-ddsn4b/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe) | Cloudflare | [Security Engineer](../../jobs/roles/security-engineer.md) | Singapore (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-24 |
 | [Cyber Forensic Specialist](https://blueteamjobs.com/job/cyber-forensic-specialist-accenture-federal-services-b92j5w/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe) | Accenture Federal Services | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-06-02 |
 

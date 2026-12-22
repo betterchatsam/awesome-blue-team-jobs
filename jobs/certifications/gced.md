@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GCED.
 
-**11 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gced/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced)
+**11 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gced/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced)
 
 [← All categories](../../README.md)
 

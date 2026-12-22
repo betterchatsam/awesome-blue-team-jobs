@@ -3,12 +3,14 @@
 
 Open Identity and Access Management (IAM) roles at defensive security teams.
 
-**36 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/identity-access-management/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management)
+**38 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/identity-access-management/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management)
 
 [← All categories](../../README.md)
 
 | Job | Company | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [SailPoint Engineer Mid](https://blueteamjobs.com/job/sailpoint-engineer-mid-9th-way-insignia-s36kcy/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | 9th Way Insignia | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-21 |
+| [CyberArk Engineer Mid](https://blueteamjobs.com/job/cyberark-engineer-mid-9th-way-insignia-c83811/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | 9th Way Insignia | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-21 |
 | [SAP BTP Identity & Access (IAS) Consultant](https://blueteamjobs.com/job/sap-btp-identity-and-access-ias-consultant-accenture-federal-services-vwyfts/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | Accenture Federal Services | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-16 |
 | [Associate IGA Engineer (Remote in the US)](https://blueteamjobs.com/job/associate-iga-engineer-remote-in-the-us-guidepoint-security-pzd67h/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | GuidePoint Security | Remote | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-16 |
 | [Consultant II, SailPoint](https://blueteamjobs.com/job/consultant-ii-sailpoint-cyderes-1rhcsd/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | Cyderes | (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-11 |

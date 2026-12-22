@@ -3,12 +3,17 @@
 
 Open Threat Intelligence (CTI) Analyst roles at defensive security teams.
 
-**19 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-intelligence-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst)
+**24 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-intelligence-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst)
 
 [← All categories](../../README.md)
 
 | Job | Company | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Threat Intelligence Analyst (Vulnerability Analyst)](https://blueteamjobs.com/job/threat-intelligence-analyst-vulnerability-analyst-recorded-future-yjh0rg/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Recorded Future | United Kingdom | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-22 |
+| [Associate Threat Intelligence Analyst](https://blueteamjobs.com/job/associate-threat-intelligence-analyst-recorded-future-9b7x6c/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Recorded Future | Japan | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-22 |
+| [Associate Threat Intelligence Analyst](https://blueteamjobs.com/job/associate-threat-intelligence-analyst-recorded-future-j7myqa/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Recorded Future | Singapore | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-22 |
+| [Associate Threat Intelligence Analyst](https://blueteamjobs.com/job/associate-threat-intelligence-analyst-recorded-future-bm3h6g/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Recorded Future | United Kingdom | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-22 |
+| [Senior Threat Intelligence Platform Engineer](https://blueteamjobs.com/job/senior-threat-intelligence-platform-engineer-coinbase-1ks64m/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Coinbase | Remote | [Senior](../../jobs/levels/senior.md) | $180k–$212k/yr | 2026-12-22 |
 | [Principal Threat Intel Incident Commander](https://blueteamjobs.com/job/principal-threat-intel-incident-commander-huntress-e4xagj/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Huntress | Remote (United Kingdom) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-18 |
 | [Security Engineer - Threat Intel](https://blueteamjobs.com/job/security-engineer-threat-intel-anthropic-k7hcx3/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Anthropic | San Francisco, CA | [Mid level](../../jobs/levels/mid-level.md) | $320k–$405k/yr | 2026-12-17 |
 | [Manager, Threat Intelligence Enablement](https://blueteamjobs.com/job/manager-threat-intelligence-enablement-dragos-w91rm3/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Dragos | United States | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-13 |

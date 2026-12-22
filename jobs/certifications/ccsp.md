@@ -3,13 +3,13 @@
 
 Defensive security roles that mention CCSP.
 
-**36 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccsp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp)
+**36 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccsp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Senior Threat Hunter (R-00295)](https://blueteamjobs.com/job/senior-threat-hunter-r-00295-true-zero-technologies-amwf0a/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | True Zero Technologies | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Washington, DC (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-12-17 |
+| [Senior Threat Hunter (R-00296)](https://blueteamjobs.com/job/senior-threat-hunter-r-00296-true-zero-technologies-amwf0a/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | True Zero Technologies | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Washington, DC (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-12-17 |
 | [Information Systems Security Engineer (ISSE)](https://blueteamjobs.com/job/information-systems-security-engineer-isse-anavation-2akf4f/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | AnaVation | [Security Engineer](../../jobs/roles/security-engineer.md) | San Antonio, TX | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-16 |
 | [Senior Cybersecurity Engineer](https://blueteamjobs.com/job/senior-cybersecurity-engineer-dark-wolf-solutions-vtxd5r/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | Dark Wolf Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Arlington, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-12-14 |
 | [Information System Security Engineer](https://blueteamjobs.com/job/information-system-security-engineer-accenture-federal-services-19hjk0/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Herndon, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-11 |

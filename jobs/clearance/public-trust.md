@@ -3,12 +3,15 @@
 
 Defensive security roles that require a Public Trust clearance.
 
-**14 open jobs** · updated 2026-12-21 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/public-trust/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust)
+**17 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/public-trust/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [SailPoint Engineer Mid](https://blueteamjobs.com/job/sailpoint-engineer-mid-9th-way-insignia-s36kcy/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | 9th Way Insignia | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-21 |
+| [CyberArk Engineer Mid](https://blueteamjobs.com/job/cyberark-engineer-mid-9th-way-insignia-c83811/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | 9th Way Insignia | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-21 |
+| [Security Engineer Senior](https://blueteamjobs.com/job/security-engineer-senior-9th-way-insignia-gzca87/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | 9th Way Insignia | [Security Engineer](../../jobs/roles/security-engineer.md) | Washington, DC | [Senior](../../jobs/levels/senior.md) |  | 2026-12-21 |
 | [SAP BTP Identity & Access (IAS) Consultant](https://blueteamjobs.com/job/sap-btp-identity-and-access-ias-consultant-accenture-federal-services-vwyfts/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | Accenture Federal Services | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-16 |
 | [Information System Security Officer](https://blueteamjobs.com/job/information-system-security-officer-agile-defense-5kjatq/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | Agile Defense | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Ashburn, VA (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $80k–$95k/yr | 2026-12-07 |
 | [Senior Manager, Governance, Risk & Compliance](https://blueteamjobs.com/job/senior-manager-governance-risk-and-compliance-huntress-zczjkx/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | Huntress | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | United States | [Lead / manager](../../jobs/levels/lead-manager.md) | $194k–$215k/yr | 2026-12-02 |
