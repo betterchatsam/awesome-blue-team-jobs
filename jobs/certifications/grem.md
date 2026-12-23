@@ -3,12 +3,14 @@
 
 Defensive security roles that mention GREM.
 
-**17 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/grem/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem)
+**19 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/grem/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Incident Response Engineer](https://blueteamjobs.com/job/incident-response-engineer-accenture-federal-services-7cwa3g/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem) | Accenture Federal Services | [Incident Responder](../../jobs/roles/incident-responder.md) | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-22 |
+| [Digital Forensics Engineer](https://blueteamjobs.com/job/digital-forensics-engineer-accenture-federal-services-gzbjsa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem) | Accenture Federal Services | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-22 |
 | [Incident Manager, DFIR - Remote (Anywhere in the U.S.)](https://blueteamjobs.com/job/incident-manager-dfir-remote-anywhere-in-the-u-s-guidepoint-security-5hwyvt/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem) | GuidePoint Security | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-11 |
 | [CIRT Tier 2 Analyst](https://blueteamjobs.com/job/cirt-tier-2-analyst-skyepoint-decisions-dejgnp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem) | SkyePoint Decisions | [Incident Responder](../../jobs/roles/incident-responder.md) | Laurel, MD | [Mid level](../../jobs/levels/mid-level.md) | $80k–$91k/yr | 2026-12-07 |
 | [Senior Director, Security Engineering (PSIRT)](https://blueteamjobs.com/job/senior-director-security-engineering-psirt-cloudflare-mppwr7/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem) | Cloudflare | [Security Engineer](../../jobs/roles/security-engineer.md) | Austin, TX (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $350k–$481k/yr | 2026-12-02 |

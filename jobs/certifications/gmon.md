@@ -3,14 +3,13 @@
 
 Defensive security roles that mention GMON.
 
-**7 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gmon/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon)
+**6 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gmon/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Cybersecurity Engineer (Splunk - Cybertool)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-cybertool-horizon-industries-8j1bqa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-12-07 |
-| [Information System Security Engineer (ISSE)](https://blueteamjobs.com/job/information-system-security-engineer-isse-age-solutions-3efncs/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon) | AGE Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Fort Meade, MD | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-12 |
 | [AI/ML Security Engineer](https://blueteamjobs.com/job/ai-ml-security-engineer-age-solutions-0a9hbt/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon) | AGE Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Fort Meade, MD | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-27 |
 | [Cybersecurity Engineer (Splunk)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-horizon-industries-j233bq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-10-27 |
 | [Cybersecurity Engineer ( Splunk SOAR, Axonius, or Archer)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-soar-axonius-or-archer-horizon-industries-sapc59/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon) | Horizon Industries | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-02 |

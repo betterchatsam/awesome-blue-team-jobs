@@ -3,12 +3,13 @@
 
 Defensive security roles based in Singapore, including hybrid and remote roles tied to it.
 
-**3 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-sg)
+**4 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-sg)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Associate Threat Intelligence Analyst (Global Response)](https://blueteamjobs.com/job/associate-threat-intelligence-analyst-global-response-recorded-future-txnckn/?utm_source=github&utm_medium=job_list&utm_campaign=country-sg) | Recorded Future | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Singapore | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-22 |
 | [Associate Threat Intelligence Analyst](https://blueteamjobs.com/job/associate-threat-intelligence-analyst-recorded-future-j7myqa/?utm_source=github&utm_medium=job_list&utm_campaign=country-sg) | Recorded Future | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Singapore | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-22 |
 | [Senior Response Engineer (SOC - Application & Network Security)](https://blueteamjobs.com/job/senior-response-engineer-soc-application-and-network-security-cloudflare-4w082e/?utm_source=github&utm_medium=job_list&utm_campaign=country-sg) | Cloudflare | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Singapore (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-11-13 |
 | [Network Security Engineer](https://blueteamjobs.com/job/network-security-engineer-cloudflare-ddsn4b/?utm_source=github&utm_medium=job_list&utm_campaign=country-sg) | Cloudflare | [Security Engineer](../../jobs/roles/security-engineer.md) | Singapore (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-24 |

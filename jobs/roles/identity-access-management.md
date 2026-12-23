@@ -3,7 +3,7 @@
 
 Open Identity and Access Management (IAM) roles at defensive security teams.
 
-**38 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/identity-access-management/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management)
+**37 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/identity-access-management/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management)
 
 [← All categories](../../README.md)
 
@@ -26,7 +26,6 @@ Open Identity and Access Management (IAM) roles at defensive security teams.
 | [Staff Security Engineer (Identity & Access Systems)](https://blueteamjobs.com/job/staff-security-engineer-identity-and-access-systems-zscaler-bg2tph/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | Zscaler | Santa Clara, CA | [Senior](../../jobs/levels/senior.md) | $157k–$196k/yr | 2026-11-16 |
 | [IAM Engineer](https://blueteamjobs.com/job/iam-engineer-xai-djnsbj/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | xAI | Austin, TX | [Mid level](../../jobs/levels/mid-level.md) | $100k–$198k/yr | 2026-11-07 |
 | [Delinea/PAM Engineer - Active TS/SCI](https://blueteamjobs.com/job/delinea-pam-engineer-active-ts-sci-guidepoint-security-8cbf8b/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | GuidePoint Security | MD, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-06 |
-| [Manager, Customer Identity, Security Engineering](https://blueteamjobs.com/job/manager-customer-identity-security-engineering-okta-gq58h1/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | Okta | India | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-11-02 |
 | [Senior IT Engineer, Identity and Access Management](https://blueteamjobs.com/job/senior-it-engineer-identity-and-access-management-1password-e6z8kk/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | 1Password | Remote (Canada) | [Senior](../../jobs/levels/senior.md) |  | 2026-10-29 |
 | [Active Directory / Identity Engineer (Senior)](https://blueteamjobs.com/job/active-directory-identity-engineer-senior-computer-world-services-402a3a/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | Computer World Services | Remote (North Chicago, IL) | [Senior](../../jobs/levels/senior.md) | $135k–$175k/yr | 2026-10-27 |
 | [Active Directory / Identity Engineer (Journeyman)](https://blueteamjobs.com/job/active-directory-identity-engineer-journeyman-computer-world-services-1wnbsa/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | Computer World Services | Remote (North Chicago, IL) | [Mid level](../../jobs/levels/mid-level.md) | $130k–$150k/yr | 2026-10-27 |

@@ -3,12 +3,13 @@
 
 Defensive security roles that mention SSCP.
 
-**18 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/sscp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp)
+**19 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/sscp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Security Analyst - Vulnerability Management](https://blueteamjobs.com/job/security-analyst-vulnerability-management-ahead-qpm10z/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | AHEAD | [Vulnerability Management](../../jobs/roles/vulnerability-management.md) | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) | $75k–$105k/yr | 2026-12-22 |
 | [Security Operations Engineering Lead](https://blueteamjobs.com/job/security-operations-engineering-lead-accenture-federal-services-cb82w1/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Bethesda, MD | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-18 |
 | [Senior Threat Hunter (R-00296)](https://blueteamjobs.com/job/senior-threat-hunter-r-00296-true-zero-technologies-amwf0a/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | True Zero Technologies | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Washington, DC (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-12-17 |
 | [Cybersecurity Engineer (Splunk - Cybertool)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-cybertool-horizon-industries-8j1bqa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-12-07 |

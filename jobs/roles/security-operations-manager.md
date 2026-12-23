@@ -3,7 +3,7 @@
 
 Open Security Operations Leadership roles at defensive security teams.
 
-**21 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/security-operations-manager/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-operations-manager)
+**22 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/security-operations-manager/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-operations-manager)
 
 [← All categories](../../README.md)
 
@@ -24,6 +24,7 @@ Open Security Operations Leadership roles at defensive security teams.
 | [SOC Manager (R-00253)](https://blueteamjobs.com/job/soc-manager-r-00253-true-zero-technologies-t9d29x/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-operations-manager) | True Zero Technologies | Remote (Washington, DC) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-11-09 |
 | [SOC Manager](https://blueteamjobs.com/job/soc-manager-accenture-federal-services-khzdt1/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-operations-manager) | Accenture Federal Services | Washington, DC | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-11-04 |
 | [Senior Manager, Security Incident Response](https://blueteamjobs.com/job/senior-manager-security-incident-response-affirm-7xrx13/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-operations-manager) | Affirm | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | CA$209k–CA$269k/yr | 2026-10-30 |
+| [Senior Manager, Security Incident Response](https://blueteamjobs.com/job/senior-manager-security-incident-response-affirm-fp7ve2/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-operations-manager) | Affirm | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $265k–$325k/yr | 2026-10-30 |
 | [Senior Director, Global Cyber Defense](https://blueteamjobs.com/job/senior-director-global-cyber-defense-doordash-2zgncj/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-operations-manager) | DoorDash | Remote (Washington, DC) | [Lead / manager](../../jobs/levels/lead-manager.md) | $350k–$437k/yr | 2026-10-29 |
 | [IT Operations & Incident Response Manager (Senior)](https://blueteamjobs.com/job/it-operations-and-incident-response-manager-senior-computer-world-services-7a4rze/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-operations-manager) | Computer World Services | North Chicago, IL | [Lead / manager](../../jobs/levels/lead-manager.md) | $120k–$150k/yr | 2026-10-27 |
 | [Manager, MDR & Threat Hunting](https://blueteamjobs.com/job/manager-mdr-and-threat-hunting-zscaler-x1fw4e/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-operations-manager) | Zscaler | Remote (Bellevue, WA) | [Lead / manager](../../jobs/levels/lead-manager.md) | $144k–$205k/yr | 2026-09-30 |

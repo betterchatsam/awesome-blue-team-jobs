@@ -3,12 +3,13 @@
 
 Defensive security roles that mention CySA+.
 
-**39 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cysa-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus)
+**40 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cysa-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Security Analyst - Vulnerability Management](https://blueteamjobs.com/job/security-analyst-vulnerability-management-ahead-qpm10z/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | AHEAD | [Vulnerability Management](../../jobs/roles/vulnerability-management.md) | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) | $75k–$105k/yr | 2026-12-22 |
 | [Security Operations Engineering Lead](https://blueteamjobs.com/job/security-operations-engineering-lead-accenture-federal-services-cb82w1/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Bethesda, MD | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-18 |
 | [Information Systems Security Engineer (ISSE)](https://blueteamjobs.com/job/information-systems-security-engineer-isse-anavation-2akf4f/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | AnaVation | [Security Engineer](../../jobs/roles/security-engineer.md) | San Antonio, TX | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-16 |
 | [Security Analyst](https://blueteamjobs.com/job/security-analyst-ultraviolet-cyber-er1yaa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | UltraViolet Cyber | [SOC Analyst](../../jobs/roles/soc-analyst.md) |  | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-16 |

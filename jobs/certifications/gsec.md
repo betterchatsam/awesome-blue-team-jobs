@@ -3,12 +3,13 @@
 
 Defensive security roles that mention GSEC.
 
-**20 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gsec/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec)
+**20 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gsec/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Security Analyst - Vulnerability Management](https://blueteamjobs.com/job/security-analyst-vulnerability-management-ahead-qpm10z/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | AHEAD | [Vulnerability Management](../../jobs/roles/vulnerability-management.md) | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) | $75k–$105k/yr | 2026-12-22 |
 | [Splunk Engineer - Heartland region (Remote)](https://blueteamjobs.com/job/splunk-engineer-heartland-region-remote-guidepoint-security-m5sc4e/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | GuidePoint Security | [Detection Engineer](../../jobs/roles/detection-engineer.md) | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-15 |
 | [Cybersecurity Engineer (Splunk - Cybertool)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-cybertool-horizon-industries-8j1bqa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-12-07 |
 | [CIRT Tier 2 Analyst](https://blueteamjobs.com/job/cirt-tier-2-analyst-skyepoint-decisions-dejgnp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | SkyePoint Decisions | [Incident Responder](../../jobs/roles/incident-responder.md) | Laurel, MD | [Mid level](../../jobs/levels/mid-level.md) | $80k–$91k/yr | 2026-12-07 |
@@ -16,7 +17,6 @@ Defensive security roles that mention GSEC.
 | [Staff IT Security Engineer](https://blueteamjobs.com/job/staff-it-security-engineer-tanium-215w66/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Tanium | [Security Engineer](../../jobs/roles/security-engineer.md) | Addison, TX (Hybrid) | [Senior](../../jobs/levels/senior.md) | $180k–$276k/yr | 2026-11-23 |
 | [Security Analyst](https://blueteamjobs.com/job/security-analyst-accenture-federal-services-ez6nh2/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Accenture Federal Services | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Herndon, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-20 |
 | [Information System Security Manager](https://blueteamjobs.com/job/information-system-security-manager-dark-wolf-solutions-p7j5ne/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Dark Wolf Solutions | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Herndon, VA | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-11-16 |
-| [Information System Security Engineer (ISSE)](https://blueteamjobs.com/job/information-system-security-engineer-isse-age-solutions-3efncs/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | AGE Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Fort Meade, MD | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-12 |
 | [Information Systems Security Officer](https://blueteamjobs.com/job/information-systems-security-officer-two-six-technologies-v09tcp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Two Six Technologies | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) | $80k–$110k/yr | 2026-11-03 |
 | [AI/ML Security Engineer](https://blueteamjobs.com/job/ai-ml-security-engineer-age-solutions-0a9hbt/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | AGE Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Fort Meade, MD | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-27 |
 | [Cybersecurity Engineer (Splunk)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-horizon-industries-j233bq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-10-27 |

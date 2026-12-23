@@ -3,12 +3,13 @@
 
 Defensive security roles that mention GCED.
 
-**11 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gced/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced)
+**12 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gced/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Incident Response Engineer](https://blueteamjobs.com/job/incident-response-engineer-accenture-federal-services-7cwa3g/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | Accenture Federal Services | [Incident Responder](../../jobs/roles/incident-responder.md) | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-22 |
 | [Security Operations Engineering Lead](https://blueteamjobs.com/job/security-operations-engineering-lead-accenture-federal-services-cb82w1/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Bethesda, MD | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-18 |
 | [Cyber Threat Analyst (I&W) with Splunk and Analyst](https://blueteamjobs.com/job/cyber-threat-analyst-i-and-w-with-splunk-and-analyst-skyepoint-decisions-7ssmd4/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | SkyePoint Decisions | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Rosslyn, VA | [Entry level](../../jobs/levels/entry-level.md) | $100k–$124k/yr | 2026-12-07 |
 | [Forescout Cyber Security Engineer - Mid](https://blueteamjobs.com/job/forescout-cyber-security-engineer-mid-guidepoint-security-f0xfyc/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | GuidePoint Security | [Security Engineer](../../jobs/roles/security-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-28 |

@@ -3,12 +3,14 @@
 
 Defensive security roles that mention GCFA.
 
-**35 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcfa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfa)
+**37 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcfa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfa)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Incident Response Engineer](https://blueteamjobs.com/job/incident-response-engineer-accenture-federal-services-7cwa3g/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfa) | Accenture Federal Services | [Incident Responder](../../jobs/roles/incident-responder.md) | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-22 |
+| [Digital Forensics Engineer](https://blueteamjobs.com/job/digital-forensics-engineer-accenture-federal-services-gzbjsa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfa) | Accenture Federal Services | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-22 |
 | [Senior Incident Response Analyst](https://blueteamjobs.com/job/senior-incident-response-analyst-coalition-0zm9mz/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfa) | Coalition | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (United States) | [Senior](../../jobs/levels/senior.md) |  | 2026-12-21 |
 | [Incident Response Analyst](https://blueteamjobs.com/job/incident-response-analyst-ultraviolet-cyber-t4banq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfa) | UltraViolet Cyber | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote | [Mid level](../../jobs/levels/mid-level.md) | $120k–$140k/yr | 2026-12-21 |
 | [SME Information System Security Engineer](https://blueteamjobs.com/job/sme-information-system-security-engineer-m9-solutions-etjkb2/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfa) | M9 Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) |  | [Mid level](../../jobs/levels/mid-level.md) | $195k–$210k/yr | 2026-12-14 |

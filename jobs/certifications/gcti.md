@@ -3,12 +3,13 @@
 
 Defensive security roles that mention GCTI.
 
-**8 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcti/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti)
+**9 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcti/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Incident Response Engineer](https://blueteamjobs.com/job/incident-response-engineer-accenture-federal-services-7cwa3g/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti) | Accenture Federal Services | [Incident Responder](../../jobs/roles/incident-responder.md) | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-22 |
 | [Senior SOC Engineer](https://blueteamjobs.com/job/senior-soc-engineer-take-two-interactive-0cx95e/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti) | Take-Two Interactive | [Detection Engineer](../../jobs/roles/detection-engineer.md) | Austin, TX | [Senior](../../jobs/levels/senior.md) |  | 2026-11-25 |
 | [Incident Response Expert III](https://blueteamjobs.com/job/incident-response-expert-iii-arsiem-8tmjmr/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti) | ARSIEM | [Incident Responder](../../jobs/roles/incident-responder.md) | Arlington, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-11-24 |
 | [Incident Response Expert IV](https://blueteamjobs.com/job/incident-response-expert-iv-arsiem-1rnd2y/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcti) | ARSIEM | [Incident Responder](../../jobs/roles/incident-responder.md) | Arlington, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-11-19 |

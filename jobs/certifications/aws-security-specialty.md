@@ -3,14 +3,13 @@
 
 Defensive security roles that mention AWS Security – Specialty.
 
-**20 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/aws-security-specialty/?utm_source=github&utm_medium=job_list&utm_campaign=cert-aws-security-specialty)
+**19 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/aws-security-specialty/?utm_source=github&utm_medium=job_list&utm_campaign=cert-aws-security-specialty)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Information Systems Security Engineer (ISSE)](https://blueteamjobs.com/job/information-systems-security-engineer-isse-anavation-2akf4f/?utm_source=github&utm_medium=job_list&utm_campaign=cert-aws-security-specialty) | AnaVation | [Security Engineer](../../jobs/roles/security-engineer.md) | San Antonio, TX | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-16 |
-| [Information System Security Engineer (ISSE)](https://blueteamjobs.com/job/information-system-security-engineer-isse-accenture-federal-services-a1gjkw/?utm_source=github&utm_medium=job_list&utm_campaign=cert-aws-security-specialty) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Eglin AFB, FL | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-15 |
 | [Information System Security Engineer](https://blueteamjobs.com/job/information-system-security-engineer-accenture-federal-services-19hjk0/?utm_source=github&utm_medium=job_list&utm_campaign=cert-aws-security-specialty) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Herndon, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-11 |
 | [Security Engineer, Infrastructure](https://blueteamjobs.com/job/security-engineer-infrastructure-coinbase-0p9mqc/?utm_source=github&utm_medium=job_list&utm_campaign=cert-aws-security-specialty) | Coinbase | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote | [Mid level](../../jobs/levels/mid-level.md) | $152k–$179k/yr | 2026-12-11 |
 | [Principal Engineer, Cloud Security](https://blueteamjobs.com/job/principal-engineer-cloud-security-twilio-nmhep1/?utm_source=github&utm_medium=job_list&utm_campaign=cert-aws-security-specialty) | Twilio | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $193k–$241k/yr | 2026-11-20 |

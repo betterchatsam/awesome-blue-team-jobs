@@ -3,12 +3,13 @@
 
 Defensive security roles that mention CCSP.
 
-**36 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccsp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp)
+**36 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccsp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Security Analyst - Vulnerability Management](https://blueteamjobs.com/job/security-analyst-vulnerability-management-ahead-qpm10z/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | AHEAD | [Vulnerability Management](../../jobs/roles/vulnerability-management.md) | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) | $75k–$105k/yr | 2026-12-22 |
 | [Senior Threat Hunter (R-00296)](https://blueteamjobs.com/job/senior-threat-hunter-r-00296-true-zero-technologies-amwf0a/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | True Zero Technologies | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Washington, DC (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-12-17 |
 | [Information Systems Security Engineer (ISSE)](https://blueteamjobs.com/job/information-systems-security-engineer-isse-anavation-2akf4f/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | AnaVation | [Security Engineer](../../jobs/roles/security-engineer.md) | San Antonio, TX | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-16 |
 | [Senior Cybersecurity Engineer](https://blueteamjobs.com/job/senior-cybersecurity-engineer-dark-wolf-solutions-vtxd5r/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | Dark Wolf Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Arlington, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-12-14 |
@@ -23,7 +24,6 @@ Defensive security roles that mention CCSP.
 | [Senior Information Security Engineer](https://blueteamjobs.com/job/senior-information-security-engineer-nozomi-networks-e5a2wh/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | Nozomi Networks | [Security Engineer](../../jobs/roles/security-engineer.md) | Switzerland | [Senior](../../jobs/levels/senior.md) |  | 2026-11-26 |
 | [Principal Engineer, Cloud Security](https://blueteamjobs.com/job/principal-engineer-cloud-security-twilio-nmhep1/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | Twilio | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $193k–$241k/yr | 2026-11-20 |
 | [Government Cloud Security Engineer](https://blueteamjobs.com/job/government-cloud-security-engineer-xai-fk1wht/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | xAI | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Austin, TX | [Mid level](../../jobs/levels/mid-level.md) | $100k–$198k/yr | 2026-11-13 |
-| [Information System Security Engineer (ISSE)](https://blueteamjobs.com/job/information-system-security-engineer-isse-age-solutions-3efncs/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | AGE Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Fort Meade, MD | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-12 |
 | [Cloud Security Engineer - part-time (R-00250)](https://blueteamjobs.com/job/cloud-security-engineer-part-time-r-00250-true-zero-technologies-4ykahy/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | True Zero Technologies | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-03 |
 | [Security Engineer](https://blueteamjobs.com/job/security-engineer-m9-solutions-j9m4gp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | M9 Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) |  | [Mid level](../../jobs/levels/mid-level.md) | $125k–$140k/yr | 2026-11-02 |
 | [AI/ML Security Engineer](https://blueteamjobs.com/job/ai-ml-security-engineer-age-solutions-0a9hbt/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | AGE Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Fort Meade, MD | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-27 |

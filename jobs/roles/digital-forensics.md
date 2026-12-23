@@ -3,12 +3,13 @@
 
 Open Digital Forensics (DFIR) roles at defensive security teams.
 
-**22 open jobs** · updated 2026-12-22 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/digital-forensics/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics)
+**23 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/digital-forensics/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics)
 
 [← All categories](../../README.md)
 
 | Job | Company | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Digital Forensics Engineer](https://blueteamjobs.com/job/digital-forensics-engineer-accenture-federal-services-gzbjsa/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics) | Accenture Federal Services | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-22 |
 | [Consultant-DFIR](https://blueteamjobs.com/job/consultant-dfir-cyderes-qpxmd4/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics) | Cyderes | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) | $90k–$120k/yr | 2026-12-17 |
 | [Senior Consultant-DFIR](https://blueteamjobs.com/job/senior-consultant-dfir-cyderes-8r2ea6/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics) | Cyderes | Remote (United States) | [Senior](../../jobs/levels/senior.md) | $130k–$160k/yr | 2026-12-17 |
 | [Digital Forensics and Incident Analyst (Active Top Secret Required)](https://blueteamjobs.com/job/digital-forensics-and-incident-analyst-active-top-secret-required-agile-defense-4b77st/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics) | Agile Defense | Washington, DC (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $120k–$130k/yr | 2026-12-14 |
