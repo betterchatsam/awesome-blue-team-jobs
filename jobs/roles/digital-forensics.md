@@ -3,7 +3,7 @@
 
 Open Digital Forensics (DFIR) roles at defensive security teams.
 
-**23 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/digital-forensics/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics)
+**23 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/digital-forensics/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics)
 
 [← All categories](../../README.md)
 

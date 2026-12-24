@@ -3,16 +3,19 @@
 
 Open SOC Analyst roles at defensive security teams.
 
-**54 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/soc-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst)
+**57 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/soc-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst)
 
 [← All categories](../../README.md)
 
 | Job | Company | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Cyber Security Analyst](https://blueteamjobs.com/job/cyber-security-analyst-lts-9zd8qg/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | LTS | Remote | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-23 |
 | [Sr. Security Operations Center (SOC) Team Lead, MDR](https://blueteamjobs.com/job/sr-security-operations-center-soc-team-lead-mdr-at-bay-0rhd8t/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | At-Bay | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-22 |
+| [Security Analyst](https://blueteamjobs.com/job/security-analyst-ahead-qpm10z/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | AHEAD | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) | $75k–$105k/yr | 2026-12-22 |
 | [Security Analyst](https://blueteamjobs.com/job/security-analyst-ultraviolet-cyber-er1yaa/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | UltraViolet Cyber |  | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-16 |
 | [Senior Security Analyst](https://blueteamjobs.com/job/senior-security-analyst-ultraviolet-cyber-rv7pbp/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | UltraViolet Cyber |  | [Senior](../../jobs/levels/senior.md) |  | 2026-12-16 |
 | [Security (SOC) Analyst, Secret Clearance Required](https://blueteamjobs.com/job/security-soc-analyst-secret-clearance-required-ultraviolet-cyber-gee4k2/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | UltraViolet Cyber | Herndon, VA | [Mid level](../../jobs/levels/mid-level.md) | $70k–$82k/yr | 2026-12-11 |
+| [Senior Security Analyst](https://blueteamjobs.com/job/senior-security-analyst-cyderes-jxhv7q/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Cyderes | (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-12-11 |
 | [Head of GSOC](https://blueteamjobs.com/job/head-of-gsoc-anthropic-71mhk6/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Anthropic | Remote (New York, NY) | [Lead / manager](../../jobs/levels/lead-manager.md) | $280k–$340k/yr | 2026-12-10 |
 | [Senior SOC Analyst](https://blueteamjobs.com/job/senior-soc-analyst-ultraviolet-cyber-whf47z/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | UltraViolet Cyber | Remote | [Senior](../../jobs/levels/senior.md) | $90k–$120k/yr | 2026-12-08 |
 | [Security Operations Analyst](https://blueteamjobs.com/job/security-operations-analyst-huntress-4r0kqz/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Huntress | Australia | [Mid level](../../jobs/levels/mid-level.md) | A$110k–A$140k/yr | 2026-12-07 |

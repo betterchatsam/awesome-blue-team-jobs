@@ -3,16 +3,17 @@
 
 Defensive security roles that mention SSCP.
 
-**19 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/sscp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp)
+**20 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/sscp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Security Analyst - Vulnerability Management](https://blueteamjobs.com/job/security-analyst-vulnerability-management-ahead-qpm10z/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | AHEAD | [Vulnerability Management](../../jobs/roles/vulnerability-management.md) | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) | $75k–$105k/yr | 2026-12-22 |
+| [Senior Security Engineer](https://blueteamjobs.com/job/senior-security-engineer-ahead-9qwdz6/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | AHEAD | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote (United States) | [Senior](../../jobs/levels/senior.md) | $135k–$165k/yr | 2026-12-23 |
+| [Security Analyst](https://blueteamjobs.com/job/security-analyst-ahead-qpm10z/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | AHEAD | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) | $75k–$105k/yr | 2026-12-22 |
 | [Security Operations Engineering Lead](https://blueteamjobs.com/job/security-operations-engineering-lead-accenture-federal-services-cb82w1/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Bethesda, MD | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-18 |
 | [Senior Threat Hunter (R-00296)](https://blueteamjobs.com/job/senior-threat-hunter-r-00296-true-zero-technologies-amwf0a/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | True Zero Technologies | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Washington, DC (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-12-17 |
-| [Cybersecurity Engineer (Splunk - Cybertool)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-cybertool-horizon-industries-8j1bqa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-12-07 |
+| [Cybersecurity Engineer (UAM)](https://blueteamjobs.com/job/cybersecurity-engineer-uam-horizon-industries-8j1bqa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-12-07 |
 | [Cyber Threat Analyst (I&W) with Splunk and Analyst](https://blueteamjobs.com/job/cyber-threat-analyst-i-and-w-with-splunk-and-analyst-skyepoint-decisions-7ssmd4/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | SkyePoint Decisions | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Rosslyn, VA | [Entry level](../../jobs/levels/entry-level.md) | $100k–$124k/yr | 2026-12-07 |
 | [CIRT Tier 2 Analyst](https://blueteamjobs.com/job/cirt-tier-2-analyst-skyepoint-decisions-dejgnp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | SkyePoint Decisions | [Incident Responder](../../jobs/roles/incident-responder.md) | Laurel, MD | [Mid level](../../jobs/levels/mid-level.md) | $80k–$91k/yr | 2026-12-07 |
 | [Security Engineer - Mid (R-00277)](https://blueteamjobs.com/job/security-engineer-mid-r-00277-true-zero-technologies-vc0ysf/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | True Zero Technologies | [Security Engineer](../../jobs/roles/security-engineer.md) | Washington, DC (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-25 |

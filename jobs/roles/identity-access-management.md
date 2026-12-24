@@ -3,7 +3,7 @@
 
 Open Identity and Access Management (IAM) roles at defensive security teams.
 
-**37 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/identity-access-management/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management)
+**36 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/identity-access-management/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management)
 
 [← All categories](../../README.md)
 
@@ -14,7 +14,6 @@ Open Identity and Access Management (IAM) roles at defensive security teams.
 | [SAP BTP Identity & Access (IAS) Consultant](https://blueteamjobs.com/job/sap-btp-identity-and-access-ias-consultant-accenture-federal-services-vwyfts/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | Accenture Federal Services | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-16 |
 | [Associate IGA Engineer (Remote in the US)](https://blueteamjobs.com/job/associate-iga-engineer-remote-in-the-us-guidepoint-security-pzd67h/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | GuidePoint Security | Remote | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-16 |
 | [Consultant II, SailPoint](https://blueteamjobs.com/job/consultant-ii-sailpoint-cyderes-1rhcsd/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | Cyderes | (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-11 |
-| [Consultant I, SailPoint](https://blueteamjobs.com/job/consultant-i-sailpoint-cyderes-trs5gw/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | Cyderes | (Hybrid) | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-11 |
 | [Staff Security Engineer, IAM](https://blueteamjobs.com/job/staff-security-engineer-iam-gitlab-p1b86f/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | GitLab | Remote (United States) | [Senior](../../jobs/levels/senior.md) | $168k–$238k/yr | 2026-12-07 |
 | [IAM Security Engineer](https://blueteamjobs.com/job/iam-security-engineer-ultraviolet-cyber-4phnt0/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | UltraViolet Cyber | Los Angeles, CA | [Mid level](../../jobs/levels/mid-level.md) | $130k–$150k/yr | 2026-11-30 |
 | [Consultant I, CyberArk](https://blueteamjobs.com/job/consultant-i-cyberark-cyderes-39dn37/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | Cyderes | (Hybrid) | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-11-26 |

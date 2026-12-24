@@ -3,17 +3,17 @@
 
 Defensive security roles that mention CEH.
 
-**32 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ceh/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh)
+**32 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ceh/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Junior Information System Security Officer (ISSO)](https://blueteamjobs.com/job/junior-information-system-security-officer-isso-anavation-qdpp7a/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | AnaVation | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Washington, DC (Hybrid) | [Entry level](../../jobs/levels/entry-level.md) | $63k–$155k/yr | 2026-12-21 |
 | [Senior Security Analyst](https://blueteamjobs.com/job/senior-security-analyst-ultraviolet-cyber-rv7pbp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | UltraViolet Cyber | [SOC Analyst](../../jobs/roles/soc-analyst.md) |  | [Senior](../../jobs/levels/senior.md) |  | 2026-12-16 |
 | [Security (SOC) Analyst, Secret Clearance Required](https://blueteamjobs.com/job/security-soc-analyst-secret-clearance-required-ultraviolet-cyber-gee4k2/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | UltraViolet Cyber | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Herndon, VA | [Mid level](../../jobs/levels/mid-level.md) | $70k–$82k/yr | 2026-12-11 |
 | [Security Engineer](https://blueteamjobs.com/job/security-engineer-accenture-federal-services-j4pb0m/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Colorado Springs, CO | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-11 |
-| [Cybersecurity Engineer (Splunk - Cybertool)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-cybertool-horizon-industries-8j1bqa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-12-07 |
+| [Senior Security Analyst](https://blueteamjobs.com/job/senior-security-analyst-cyderes-jxhv7q/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | Cyderes | [SOC Analyst](../../jobs/roles/soc-analyst.md) | (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-12-11 |
+| [Cybersecurity Engineer (UAM)](https://blueteamjobs.com/job/cybersecurity-engineer-uam-horizon-industries-8j1bqa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-12-07 |
 | [Cyber Threat Analyst (I&W) with Splunk and Analyst](https://blueteamjobs.com/job/cyber-threat-analyst-i-and-w-with-splunk-and-analyst-skyepoint-decisions-7ssmd4/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | SkyePoint Decisions | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Rosslyn, VA | [Entry level](../../jobs/levels/entry-level.md) | $100k–$124k/yr | 2026-12-07 |
 | [Principal Cybersecurity Engineer](https://blueteamjobs.com/job/principal-cybersecurity-engineer-rocket-lab-b7dtqy/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | Rocket Lab | [Security Engineer](../../jobs/roles/security-engineer.md) | Long Beach, CA | [Lead / manager](../../jobs/levels/lead-manager.md) | $170k–$255k/yr | 2026-12-02 |
 | [Senior Manager, Vulnerability Management](https://blueteamjobs.com/job/senior-manager-vulnerability-management-cloudflare-c7d02f/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | Cloudflare | [Vulnerability Management](../../jobs/roles/vulnerability-management.md) | Austin, TX (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-02 |

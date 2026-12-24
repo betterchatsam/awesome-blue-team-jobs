@@ -3,7 +3,7 @@
 
 Defensive security roles that mention Network+.
 
-**6 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/network-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-network-plus)
+**6 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/network-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-network-plus)
 
 [← All categories](../../README.md)
 

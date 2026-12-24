@@ -3,12 +3,13 @@
 
 Defensive security roles that mention GREM.
 
-**19 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/grem/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem)
+**20 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/grem/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Staff Security Engineer, Incident Response](https://blueteamjobs.com/job/staff-security-engineer-incident-response-ripple-0fa6ez/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem) | Ripple | [Incident Responder](../../jobs/roles/incident-responder.md) | San Francisco, CA | [Senior](../../jobs/levels/senior.md) | $220k–$285k/yr | 2026-12-23 |
 | [Incident Response Engineer](https://blueteamjobs.com/job/incident-response-engineer-accenture-federal-services-7cwa3g/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem) | Accenture Federal Services | [Incident Responder](../../jobs/roles/incident-responder.md) | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-22 |
 | [Digital Forensics Engineer](https://blueteamjobs.com/job/digital-forensics-engineer-accenture-federal-services-gzbjsa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem) | Accenture Federal Services | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-22 |
 | [Incident Manager, DFIR - Remote (Anywhere in the U.S.)](https://blueteamjobs.com/job/incident-manager-dfir-remote-anywhere-in-the-u-s-guidepoint-security-5hwyvt/?utm_source=github&utm_medium=job_list&utm_campaign=cert-grem) | GuidePoint Security | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-11 |

@@ -3,7 +3,7 @@
 
 Defensive security roles that mention SecurityX (CASP+).
 
-**31 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/securityx/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx)
+**31 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/securityx/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx)
 
 [← All categories](../../README.md)
 
@@ -15,7 +15,7 @@ Defensive security roles that mention SecurityX (CASP+).
 | [Information System Security Engineer](https://blueteamjobs.com/job/information-system-security-engineer-accenture-federal-services-19hjk0/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Herndon, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-11 |
 | [Security Engineer](https://blueteamjobs.com/job/security-engineer-accenture-federal-services-j4pb0m/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Colorado Springs, CO | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-11 |
 | [Security Engineer Lead](https://blueteamjobs.com/job/security-engineer-lead-accenture-federal-services-s4j8ts/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Colorado Springs, CO | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-11 |
-| [Cybersecurity Engineer (Splunk - Cybertool)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-cybertool-horizon-industries-8j1bqa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-12-07 |
+| [Cybersecurity Engineer (UAM)](https://blueteamjobs.com/job/cybersecurity-engineer-uam-horizon-industries-8j1bqa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-12-07 |
 | [Information System Security Officer (ISSO)](https://blueteamjobs.com/job/information-system-security-officer-isso-accenture-federal-services-ym3per/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx) | Accenture Federal Services | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Tampa, FL | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-07 |
 | [Cyber Threat Analyst (I&W) with Splunk and Analyst](https://blueteamjobs.com/job/cyber-threat-analyst-i-and-w-with-splunk-and-analyst-skyepoint-decisions-7ssmd4/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx) | SkyePoint Decisions | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Rosslyn, VA | [Entry level](../../jobs/levels/entry-level.md) | $100k–$124k/yr | 2026-12-07 |
 | [CIRT Tier 2 Analyst](https://blueteamjobs.com/job/cirt-tier-2-analyst-skyepoint-decisions-dejgnp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-securityx) | SkyePoint Decisions | [Incident Responder](../../jobs/roles/incident-responder.md) | Laurel, MD | [Mid level](../../jobs/levels/mid-level.md) | $80k–$91k/yr | 2026-12-07 |

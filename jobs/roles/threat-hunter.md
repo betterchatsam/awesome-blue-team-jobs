@@ -3,7 +3,7 @@
 
 Open Threat Hunter roles at defensive security teams.
 
-**12 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-hunter/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter)
+**12 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-hunter/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-hunter)
 
 [← All categories](../../README.md)
 

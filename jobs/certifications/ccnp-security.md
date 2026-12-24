@@ -3,14 +3,14 @@
 
 Defensive security roles that mention CCNP Security.
 
-**9 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccnp-security/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccnp-security)
+**9 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccnp-security/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccnp-security)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Senior Cybersecurity Engineer](https://blueteamjobs.com/job/senior-cybersecurity-engineer-dark-wolf-solutions-vtxd5r/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccnp-security) | Dark Wolf Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Arlington, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-12-14 |
-| [Cybersecurity Engineer (Splunk - Cybertool)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-cybertool-horizon-industries-8j1bqa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccnp-security) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-12-07 |
+| [Cybersecurity Engineer (UAM)](https://blueteamjobs.com/job/cybersecurity-engineer-uam-horizon-industries-8j1bqa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccnp-security) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-12-07 |
 | [Cyber Threat Analyst (I&W) with Splunk and Analyst](https://blueteamjobs.com/job/cyber-threat-analyst-i-and-w-with-splunk-and-analyst-skyepoint-decisions-7ssmd4/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccnp-security) | SkyePoint Decisions | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Rosslyn, VA | [Entry level](../../jobs/levels/entry-level.md) | $100k–$124k/yr | 2026-12-07 |
 | [Cybersecurity Engineer (Splunk)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-horizon-industries-j233bq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccnp-security) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-10-27 |
 | [Forescout Cyber Security Engineer - Mid](https://blueteamjobs.com/job/forescout-cyber-security-engineer-mid-guidepoint-security-f0xfyc/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccnp-security) | GuidePoint Security | [Security Engineer](../../jobs/roles/security-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-28 |

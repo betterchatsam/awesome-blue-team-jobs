@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GCLD.
 
-**5 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcld/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcld)
+**5 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcld/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcld)
 
 [← All categories](../../README.md)
 

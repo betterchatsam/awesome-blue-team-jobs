@@ -3,7 +3,7 @@
 
 Defensive security roles that mention OSCP.
 
-**17 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/oscp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-oscp)
+**17 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/oscp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-oscp)
 
 [← All categories](../../README.md)
 

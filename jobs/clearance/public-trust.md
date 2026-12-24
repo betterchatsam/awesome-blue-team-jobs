@@ -3,7 +3,7 @@
 
 Defensive security roles that require a Public Trust clearance.
 
-**15 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/public-trust/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust)
+**14 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/public-trust/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust)
 
 [← All categories](../../README.md)
 
@@ -13,7 +13,6 @@ Defensive security roles that require a Public Trust clearance.
 | [CyberArk Engineer Mid](https://blueteamjobs.com/job/cyberark-engineer-mid-9th-way-insignia-c83811/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | 9th Way Insignia | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-21 |
 | [Security Engineer Senior](https://blueteamjobs.com/job/security-engineer-senior-9th-way-insignia-gzca87/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | 9th Way Insignia | [Security Engineer](../../jobs/roles/security-engineer.md) | Washington, DC | [Senior](../../jobs/levels/senior.md) |  | 2026-12-21 |
 | [SAP BTP Identity & Access (IAS) Consultant](https://blueteamjobs.com/job/sap-btp-identity-and-access-ias-consultant-accenture-federal-services-vwyfts/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | Accenture Federal Services | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-16 |
-| [Information System Security Officer](https://blueteamjobs.com/job/information-system-security-officer-agile-defense-5kjatq/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | Agile Defense | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Ashburn, VA (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $80k–$95k/yr | 2026-12-07 |
 | [Security and Firewall Engineer](https://blueteamjobs.com/job/security-and-firewall-engineer-agile-defense-h2g3q1/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | Agile Defense | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote | [Mid level](../../jobs/levels/mid-level.md) | $120k–$150k/yr | 2026-11-30 |
 | [SOC Analyst IV (R-00252)](https://blueteamjobs.com/job/soc-analyst-iv-r-00252-true-zero-technologies-029hqb/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | True Zero Technologies | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (Washington, DC) | [Senior](../../jobs/levels/senior.md) |  | 2026-11-09 |
 | [SOC Manager (R-00253)](https://blueteamjobs.com/job/soc-manager-r-00253-true-zero-technologies-t9d29x/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | True Zero Technologies | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote (Washington, DC) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-11-09 |

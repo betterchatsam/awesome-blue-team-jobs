@@ -3,12 +3,13 @@
 
 Open Threat Intelligence (CTI) Analyst roles at defensive security teams.
 
-**28 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-intelligence-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst)
+**29 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-intelligence-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst)
 
 [← All categories](../../README.md)
 
 | Job | Company | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Public Relations Director, Cybersecurity & Threat Intel](https://blueteamjobs.com/job/public-relations-director-cybersecurity-and-threat-intel-cloudflare-pq7dje/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Cloudflare | Austin, TX (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $186k–$256k/yr | 2026-12-23 |
 | [Associate Threat Intelligence Analyst (Global Response)](https://blueteamjobs.com/job/associate-threat-intelligence-analyst-global-response-recorded-future-pwwe9h/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Recorded Future | Japan | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-22 |
 | [Associate Threat Intelligence Analyst (Global Response)](https://blueteamjobs.com/job/associate-threat-intelligence-analyst-global-response-recorded-future-txnckn/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Recorded Future | Singapore | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-22 |
 | [Associate Threat Intelligence Analyst (Global Response)](https://blueteamjobs.com/job/associate-threat-intelligence-analyst-global-response-recorded-future-nn83jh/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Recorded Future | United Kingdom | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-22 |
@@ -19,7 +20,7 @@ Open Threat Intelligence (CTI) Analyst roles at defensive security teams.
 | [Associate Threat Intelligence Analyst](https://blueteamjobs.com/job/associate-threat-intelligence-analyst-recorded-future-j7myqa/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Recorded Future | Singapore | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-22 |
 | [Associate Threat Intelligence Analyst](https://blueteamjobs.com/job/associate-threat-intelligence-analyst-recorded-future-bm3h6g/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Recorded Future | United Kingdom | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-22 |
 | [Senior Threat Intelligence Platform Engineer](https://blueteamjobs.com/job/senior-threat-intelligence-platform-engineer-coinbase-1ks64m/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Coinbase | Remote | [Senior](../../jobs/levels/senior.md) | $180k–$212k/yr | 2026-12-22 |
-| [Principal Threat Intel Incident Commander](https://blueteamjobs.com/job/principal-threat-intel-incident-commander-huntress-e4xagj/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Huntress | Remote (United Kingdom) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-18 |
+| [Principal Threat Intel Incident Commander](https://blueteamjobs.com/job/principal-threat-intel-incident-commander-huntress-8hh0wh/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Huntress | United Kingdom | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-18 |
 | [Security Engineer - Threat Intel](https://blueteamjobs.com/job/security-engineer-threat-intel-anthropic-k7hcx3/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Anthropic | San Francisco, CA | [Mid level](../../jobs/levels/mid-level.md) | $320k–$405k/yr | 2026-12-17 |
 | [Manager, Threat Intelligence Enablement](https://blueteamjobs.com/job/manager-threat-intelligence-enablement-dragos-w91rm3/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Dragos | United States | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-13 |
 | [Manager, Threat Intelligence Analysis](https://blueteamjobs.com/job/manager-threat-intelligence-analysis-dragos-b0rd3a/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Dragos | United States | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-09 |

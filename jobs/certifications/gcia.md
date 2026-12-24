@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GCIA.
 
-**43 open jobs** · updated 2026-12-23 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcia/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia)
+**43 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcia/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia)
 
 [← All categories](../../README.md)
 
@@ -21,7 +21,7 @@ Defensive security roles that mention GCIA.
 | [Incident Manager, DFIR - Remote (Anywhere in the U.S.)](https://blueteamjobs.com/job/incident-manager-dfir-remote-anywhere-in-the-u-s-guidepoint-security-5hwyvt/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia) | GuidePoint Security | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-11 |
 | [Incident Response Lead](https://blueteamjobs.com/job/incident-response-lead-coalition-ea6bef/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia) | Coalition | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (United States) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-11 |
 | [Senior SOC Analyst](https://blueteamjobs.com/job/senior-soc-analyst-ultraviolet-cyber-whf47z/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia) | UltraViolet Cyber | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote | [Senior](../../jobs/levels/senior.md) | $90k–$120k/yr | 2026-12-08 |
-| [Cybersecurity Engineer (Splunk - Cybertool)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-cybertool-horizon-industries-8j1bqa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-12-07 |
+| [Cybersecurity Engineer (UAM)](https://blueteamjobs.com/job/cybersecurity-engineer-uam-horizon-industries-8j1bqa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-12-07 |
 | [CIRT Tier 2 Analyst](https://blueteamjobs.com/job/cirt-tier-2-analyst-skyepoint-decisions-dejgnp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia) | SkyePoint Decisions | [Incident Responder](../../jobs/roles/incident-responder.md) | Laurel, MD | [Mid level](../../jobs/levels/mid-level.md) | $80k–$91k/yr | 2026-12-07 |
 | [Cyber Defense Incident Responders - Jr. (R-00269)](https://blueteamjobs.com/job/cyber-defense-incident-responders-jr-r-00269-true-zero-technologies-qj4kx3/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia) | True Zero Technologies | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Washington, DC (Hybrid) | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-11-25 |
 | [Cyber Defense Incident Responders - Mid (R-00267)](https://blueteamjobs.com/job/cyber-defense-incident-responders-mid-r-00267-true-zero-technologies-40gesm/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcia) | True Zero Technologies | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Washington, DC (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-25 |
