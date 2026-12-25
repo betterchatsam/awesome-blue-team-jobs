@@ -3,7 +3,7 @@
 
 Defensive security roles that require a Top Secret clearance.
 
-**38 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/top-secret/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret)
+**38 open jobs** · updated 2026-12-25 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/top-secret/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-top-secret)
 
 [← All categories](../../README.md)
 

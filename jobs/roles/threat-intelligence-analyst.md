@@ -3,7 +3,7 @@
 
 Open Threat Intelligence (CTI) Analyst roles at defensive security teams.
 
-**29 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-intelligence-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst)
+**29 open jobs** · updated 2026-12-25 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-intelligence-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst)
 
 [← All categories](../../README.md)
 

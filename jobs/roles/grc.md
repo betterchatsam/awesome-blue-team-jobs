@@ -3,7 +3,7 @@
 
 Open Governance, Risk and Compliance (GRC) roles at defensive security teams.
 
-**88 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/grc/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc)
+**87 open jobs** · updated 2026-12-25 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/grc/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc)
 
 [← All categories](../../README.md)
 
@@ -94,7 +94,6 @@ Open Governance, Risk and Compliance (GRC) roles at defensive security teams.
 | [Information Security Engineer - Insider Risk](https://blueteamjobs.com/job/information-security-engineer-insider-risk-palantir-technologies-c6rd2n/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Palantir Technologies | New York, NY (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $145k–$200k/yr | 2026-04-14 |
 | [RMF Analyst and Information Consultant (R-00114)](https://blueteamjobs.com/job/rmf-analyst-and-information-consultant-r-00114-true-zero-technologies-d6f4w1/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | True Zero Technologies | Remote | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-01-27 |
 | [Security Engineer, GRC Frameworks & AI Governance](https://blueteamjobs.com/job/security-engineer-grc-frameworks-and-ai-governance-xai-b23c33/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | xAI | New York, NY | [Mid level](../../jobs/levels/mid-level.md) | $100k–$198k/yr | 2026-01-13 |
-| [Information System Security Officer (ISSO)](https://blueteamjobs.com/job/information-system-security-officer-isso-computer-world-services-ndnkrr/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Computer World Services | Ashburn, VA (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $135k–$185k/yr | 2025-11-26 |
 | [Information System Security Officer (ISSO)](https://blueteamjobs.com/job/information-system-security-officer-isso-accenture-federal-services-20c3n9/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Accenture Federal Services | Cincinnati, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2025-11-04 |
 | [Information Systems Security Manager (ISSM), TS/SCI](https://blueteamjobs.com/job/information-systems-security-manager-issm-ts-sci-blue-sky-innovators-ghfsqh/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Blue Sky Innovators | Arlington, VA | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2025-08-29 |
 

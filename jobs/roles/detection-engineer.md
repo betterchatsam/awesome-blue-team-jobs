@@ -3,7 +3,7 @@
 
 Open Detection Engineer roles at defensive security teams.
 
-**17 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/detection-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer)
+**17 open jobs** · updated 2026-12-25 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/detection-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer)
 
 [← All categories](../../README.md)
 

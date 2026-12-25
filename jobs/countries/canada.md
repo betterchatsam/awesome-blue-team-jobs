@@ -3,7 +3,7 @@
 
 Defensive security roles based in Canada, including hybrid and remote roles tied to it.
 
-**7 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca)
+**7 open jobs** · updated 2026-12-25 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-ca)
 
 [← All categories](../../README.md)
 

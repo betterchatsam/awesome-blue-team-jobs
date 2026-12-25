@@ -3,7 +3,7 @@
 
 Open Incident Responder roles at defensive security teams.
 
-**43 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/incident-responder/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder)
+**43 open jobs** · updated 2026-12-25 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/incident-responder/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder)
 
 [← All categories](../../README.md)
 

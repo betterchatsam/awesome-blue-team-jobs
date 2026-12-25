@@ -3,7 +3,7 @@
 
 Lead / manager defensive security roles.
 
-**97 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager)
+**97 open jobs** · updated 2026-12-25 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager)
 
 [← All categories](../../README.md)
 
@@ -42,7 +42,7 @@ Lead / manager defensive security roles.
 | [Cyber Defense Forensics Analysts - Lead (R-00265)](https://blueteamjobs.com/job/cyber-defense-forensics-analysts-lead-r-00265-true-zero-technologies-qrv308/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | True Zero Technologies | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Washington, DC (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-11-25 |
 | [GSOC Manager](https://blueteamjobs.com/job/gsoc-manager-roblox-0xtwzx/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Roblox | [SOC Analyst](../../jobs/roles/soc-analyst.md) | San Mateo, CA | [Lead / manager](../../jobs/levels/lead-manager.md) | $160k–$197k/yr | 2026-11-24 |
 | [Manager, Security Operations](https://blueteamjobs.com/job/manager-security-operations-recorded-future-qw6fc2/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Recorded Future | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote (United States) | [Lead / manager](../../jobs/levels/lead-manager.md) | $152k–$229k/yr | 2026-11-24 |
-| [Senior Engineering Manager, Exposure Management](https://blueteamjobs.com/job/senior-engineering-manager-exposure-management-censys-k09m94/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Censys | [Vulnerability Management](../../jobs/roles/vulnerability-management.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-11-24 |
+| [Senior Engineering Manager, Exposure Management](https://blueteamjobs.com/job/senior-engineering-manager-exposure-management-censys-k09m94/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Censys | [Vulnerability Management](../../jobs/roles/vulnerability-management.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $215k–$254k/yr | 2026-11-24 |
 | [Principal Network Security Engineer - (TS/SCI)](https://blueteamjobs.com/job/principal-network-security-engineer-ts-sci-age-solutions-ydn8at/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | AGE Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Arlington, VA | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-11-23 |
 | [Principal Engineer, Cloud Security](https://blueteamjobs.com/job/principal-engineer-cloud-security-twilio-nmhep1/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Twilio | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $193k–$241k/yr | 2026-11-20 |
 | [Senior Third Party Risk Manager](https://blueteamjobs.com/job/senior-third-party-risk-manager-monzo-kvcxpz/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Monzo | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-11-20 |

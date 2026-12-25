@@ -3,7 +3,7 @@
 
 Defensive security roles that mention Splunk ES Admin.
 
-**3 open jobs** · updated 2026-12-24 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/splunk-es-admin/?utm_source=github&utm_medium=job_list&utm_campaign=cert-splunk-es-admin)
+**3 open jobs** · updated 2026-12-25 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/splunk-es-admin/?utm_source=github&utm_medium=job_list&utm_campaign=cert-splunk-es-admin)
 
 [← All categories](../../README.md)
 
