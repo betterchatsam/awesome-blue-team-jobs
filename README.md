@@ -3,7 +3,7 @@
 
 > A daily-updated list of defensive cybersecurity jobs: SOC analysts, incident responders, threat hunters, detection engineers, DFIR, cloud security and more. Strictly blue team, no offensive or red team roles.
 
-![Open jobs](https://img.shields.io/badge/open%20jobs-513-1e40af) ![Updated](https://img.shields.io/badge/updated-2026--12--25-16a34a)
+![Open jobs](https://img.shields.io/badge/open%20jobs-513-1e40af) ![Updated](https://img.shields.io/badge/updated-2026--12--26-16a34a)
 
 Every listing links to its full posting on [BlueTeamJobs](https://blueteamjobs.com/?utm_source=github&utm_medium=job_list&utm_campaign=readme), where you can read the description and apply. Closed jobs drop off automatically.
 

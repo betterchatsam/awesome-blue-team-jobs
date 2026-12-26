@@ -3,7 +3,7 @@
 
 Defensive security roles that mention CISSP.
 
-**141 open jobs** · updated 2026-12-25 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cissp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp)
+**141 open jobs** · updated 2026-12-26 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cissp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp)
 
 [← All categories](../../README.md)
 
