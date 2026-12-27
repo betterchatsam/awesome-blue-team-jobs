@@ -3,7 +3,7 @@
 
 Open Governance, Risk and Compliance (GRC) roles at defensive security teams.
 
-**87 open jobs** · updated 2026-12-26 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/grc/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc)
+**87 open jobs** · updated 2026-12-27 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/grc/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc)
 
 [← All categories](../../README.md)
 

@@ -3,7 +3,7 @@
 
 Defensive security roles based in United States, including hybrid and remote roles tied to it.
 
-**332 open jobs** · updated 2026-12-26 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-us)
+**332 open jobs** · updated 2026-12-27 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-us)
 
 [← All categories](../../README.md)
 

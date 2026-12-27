@@ -3,7 +3,7 @@
 
 Open Security Engineer roles at defensive security teams.
 
-**154 open jobs** · updated 2026-12-26 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer)
+**154 open jobs** · updated 2026-12-27 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer)
 
 [← All categories](../../README.md)
 
