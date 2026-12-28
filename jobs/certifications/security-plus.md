@@ -3,7 +3,7 @@
 
 Defensive security roles that mention Security+.
 
-**70 open jobs** · updated 2026-12-27 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/security-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus)
+**70 open jobs** · updated 2026-12-28 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/security-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus)
 
 [← All categories](../../README.md)
 

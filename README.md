@@ -3,7 +3,7 @@
 
 > A daily-updated list of defensive cybersecurity jobs: SOC analysts, incident responders, threat hunters, detection engineers, DFIR, cloud security and more. Strictly blue team, no offensive or red team roles.
 
-![Open jobs](https://img.shields.io/badge/open%20jobs-513-1e40af) ![Updated](https://img.shields.io/badge/updated-2026--12--27-16a34a)
+![Open jobs](https://img.shields.io/badge/open%20jobs-513-1e40af) ![Updated](https://img.shields.io/badge/updated-2026--12--28-16a34a)
 
 Every listing links to its full posting on [BlueTeamJobs](https://blueteamjobs.com/?utm_source=github&utm_medium=job_list&utm_campaign=readme), where you can read the description and apply. Closed jobs drop off automatically.
 
@@ -22,13 +22,13 @@ Every listing links to its full posting on [BlueTeamJobs](https://blueteamjobs.c
 
 - [Security Engineer](jobs/roles/security-engineer.md) (154) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Governance, Risk and Compliance (GRC)](jobs/roles/grc.md) (87) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/grc/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
-- [SOC Analyst](jobs/roles/soc-analyst.md) (56) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/soc-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
+- [SOC Analyst](jobs/roles/soc-analyst.md) (57) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/soc-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Incident Responder](jobs/roles/incident-responder.md) (43) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/incident-responder/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Identity and Access Management (IAM)](jobs/roles/identity-access-management.md) (35) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/identity-access-management/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Threat Intelligence (CTI) Analyst](jobs/roles/threat-intelligence-analyst.md) (29) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-intelligence-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Digital Forensics (DFIR)](jobs/roles/digital-forensics.md) (23) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/digital-forensics/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Security Operations Leadership](jobs/roles/security-operations-manager.md) (21) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/security-operations-manager/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
-- [Cloud Security Engineer](jobs/roles/cloud-security-engineer.md) (19) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/cloud-security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
+- [Cloud Security Engineer](jobs/roles/cloud-security-engineer.md) (18) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/cloud-security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Detection Engineer](jobs/roles/detection-engineer.md) (17) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/detection-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Vulnerability Management](jobs/roles/vulnerability-management.md) (17) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/vulnerability-management/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Threat Hunter](jobs/roles/threat-hunter.md) (12) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-hunter/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
@@ -36,21 +36,21 @@ Every listing links to its full posting on [BlueTeamJobs](https://blueteamjobs.c
 ## Browse by level
 
 - [Entry level](jobs/levels/entry-level.md) (26) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/entry-level/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
-- [Mid level](jobs/levels/mid-level.md) (212)
-- [Senior](jobs/levels/senior.md) (178)
+- [Mid level](jobs/levels/mid-level.md) (210)
+- [Senior](jobs/levels/senior.md) (180)
 - [Lead / manager](jobs/levels/lead-manager.md) (97)
 
 ## Remote and salary
 
-- [Salary posted](jobs/with-salary.md) (249) · [on BlueTeamJobs](https://blueteamjobs.com/salaries/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
-- [Remote](jobs/remote.md) (147) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/remote/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
+- [Salary posted](jobs/with-salary.md) (250) · [on BlueTeamJobs](https://blueteamjobs.com/salaries/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
+- [Remote](jobs/remote.md) (148) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/remote/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 
 ## Browse by clearance
 
 - [Public Trust](jobs/clearance/public-trust.md) (14) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/public-trust/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Secret](jobs/clearance/secret.md) (33) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/secret/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 - [Top Secret](jobs/clearance/top-secret.md) (38) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/top-secret/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
-- [TS/SCI](jobs/clearance/ts-sci.md) (69) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/ts-sci/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
+- [TS/SCI](jobs/clearance/ts-sci.md) (68) · [on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/ts-sci/?utm_source=github&utm_medium=job_list&utm_campaign=readme)
 
 ## Browse by certification
 
@@ -82,7 +82,7 @@ Every listing links to its full posting on [BlueTeamJobs](https://blueteamjobs.c
 
 ## Browse by country
 
-- [United States](jobs/countries/united-states.md) (332)
+- [United States](jobs/countries/united-states.md) (333)
 - [United Kingdom](jobs/countries/united-kingdom.md) (22)
 - [India](jobs/countries/india.md) (15)
 - [Canada](jobs/countries/canada.md) (7)

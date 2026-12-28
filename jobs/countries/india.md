@@ -3,7 +3,7 @@
 
 Defensive security roles based in India, including hybrid and remote roles tied to it.
 
-**15 open jobs** · updated 2026-12-27 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-in)
+**15 open jobs** · updated 2026-12-28 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-in)
 
 [← All categories](../../README.md)
 
@@ -14,7 +14,7 @@ Defensive security roles based in India, including hybrid and remote roles tied 
 | [Senior Technical Consultant - Identity Operations and IGA Support](https://blueteamjobs.com/job/senior-technical-consultant-identity-operations-and-iga-support-ahead-t6p3ja/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | AHEAD | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | Remote (India) | [Senior](../../jobs/levels/senior.md) |  | 2026-11-20 |
 | [Senior Technical Consultant- IGA and RBAC](https://blueteamjobs.com/job/senior-technical-consultant-iga-and-rbac-ahead-rvfa8y/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | AHEAD | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | Remote (India) | [Senior](../../jobs/levels/senior.md) |  | 2026-11-20 |
 | [Senior Technical Consultant – Access Management and IAM](https://blueteamjobs.com/job/senior-technical-consultant-access-management-and-iam-ahead-myqbjd/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | AHEAD | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | Remote (India) | [Senior](../../jobs/levels/senior.md) |  | 2026-11-20 |
-| [SOC II Analyst - AWS/Azure Cloud Security](https://blueteamjobs.com/job/soc-ii-analyst-aws-azure-cloud-security-saviynt-8gzgab/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Saviynt | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | India (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-19 |
+| [SOC Analyst II](https://blueteamjobs.com/job/soc-analyst-ii-saviynt-8gzgab/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Saviynt | [SOC Analyst](../../jobs/roles/soc-analyst.md) | India (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-19 |
 | [Senior Security Auditor](https://blueteamjobs.com/job/senior-security-auditor-roblox-yha6dk/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Roblox | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-11-17 |
 | [Senior Information Security Analyst - Customer Trust](https://blueteamjobs.com/job/senior-information-security-analyst-customer-trust-rubrik-ry4fgn/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Rubrik | [SOC Analyst](../../jobs/roles/soc-analyst.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-11-11 |
 | [Security Engineer III -SOC](https://blueteamjobs.com/job/security-engineer-iii-soc-anaplan-e6qd8q/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Anaplan | [SOC Analyst](../../jobs/roles/soc-analyst.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-10-19 |

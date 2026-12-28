@@ -3,7 +3,7 @@
 
 Open Governance, Risk and Compliance (GRC) roles at defensive security teams.
 
-**87 open jobs** · updated 2026-12-27 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/grc/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc)
+**87 open jobs** · updated 2026-12-28 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/grc/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc)
 
 [← All categories](../../README.md)
 
@@ -26,7 +26,7 @@ Open Governance, Risk and Compliance (GRC) roles at defensive security teams.
 | [Information Systems Security Officer (ISSO)](https://blueteamjobs.com/job/information-systems-security-officer-isso-accenture-federal-services-1p8n8v/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Accenture Federal Services | Colorado Springs, CO | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-11 |
 | [Lead ISSO](https://blueteamjobs.com/job/lead-isso-accenture-federal-services-btx9pr/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Accenture Federal Services | Colorado Springs, CO | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-11 |
 | [Security Engineer, Host Assurance](https://blueteamjobs.com/job/security-engineer-host-assurance-openai-f6xmr9/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | OpenAI | San Francisco, CA (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $347k–$445k/yr | 2026-12-10 |
-| [Security Risk Management Operations Lead, Third Party Program](https://blueteamjobs.com/job/security-risk-management-operations-lead-third-party-program-affirm-f6dcyg/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Affirm | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $133k–$183k/yr | 2026-12-08 |
+| [Security Risk Management Operations Lead, Third Party Program](https://blueteamjobs.com/job/security-risk-management-operations-lead-third-party-program-affirm-6dgpx3/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Affirm | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $165k–$225k/yr | 2026-12-08 |
 | [Information System Security Officer (ISSO)](https://blueteamjobs.com/job/information-system-security-officer-isso-accenture-federal-services-ym3per/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Accenture Federal Services | Tampa, FL | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-07 |
 | [ISSO - Information System Security Officers - Senior (R-00284)](https://blueteamjobs.com/job/isso-information-system-security-officers-senior-r-00284-true-zero-technologies-sr2jpz/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | True Zero Technologies | Washington, DC (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-12-06 |
 | [Technology Risk Senior Analyst](https://blueteamjobs.com/job/technology-risk-senior-analyst-wpp-pg0t4a/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | WPP | India | [Senior](../../jobs/levels/senior.md) |  | 2026-12-03 |

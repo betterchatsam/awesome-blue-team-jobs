@@ -3,7 +3,7 @@
 
 Open Cloud Security Engineer roles at defensive security teams.
 
-**19 open jobs** · updated 2026-12-27 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/cloud-security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer)
+**18 open jobs** · updated 2026-12-28 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/cloud-security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer)
 
 [← All categories](../../README.md)
 
@@ -12,7 +12,6 @@ Open Cloud Security Engineer roles at defensive security teams.
 | [Cloud Security Engineer (Remote) - Northeast region](https://blueteamjobs.com/job/cloud-security-engineer-remote-northeast-region-guidepoint-security-60eme6/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer) | GuidePoint Security | Remote | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-30 |
 | [Cloud Security Engineer - Mid-Atlantic region (Remote)](https://blueteamjobs.com/job/cloud-security-engineer-mid-atlantic-region-remote-guidepoint-security-mgbfn7/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer) | GuidePoint Security | Remote | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-24 |
 | [Principal Engineer, Cloud Security](https://blueteamjobs.com/job/principal-engineer-cloud-security-twilio-nmhep1/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer) | Twilio | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $193k–$241k/yr | 2026-11-20 |
-| [SOC II Analyst - AWS/Azure Cloud Security](https://blueteamjobs.com/job/soc-ii-analyst-aws-azure-cloud-security-saviynt-8gzgab/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer) | Saviynt | India (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-19 |
 | [Government Cloud Security Engineer](https://blueteamjobs.com/job/government-cloud-security-engineer-xai-fk1wht/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer) | xAI | Austin, TX | [Mid level](../../jobs/levels/mid-level.md) | $100k–$198k/yr | 2026-11-13 |
 | [Cloud Security Engineer](https://blueteamjobs.com/job/cloud-security-engineer-accenture-federal-services-txa6sz/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer) | Accenture Federal Services | Chantilly, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-10 |
 | [Cloud Security Specialist](https://blueteamjobs.com/job/cloud-security-specialist-accenture-federal-services-xfkvth/?utm_source=github&utm_medium=job_list&utm_campaign=role-cloud-security-engineer) | Accenture Federal Services | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-04 |

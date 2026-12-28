@@ -3,7 +3,7 @@
 
 Open Security Engineer roles at defensive security teams.
 
-**154 open jobs** · updated 2026-12-27 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer)
+**154 open jobs** · updated 2026-12-28 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/security-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer)
 
 [← All categories](../../README.md)
 
@@ -115,6 +115,7 @@ Open Security Engineer roles at defensive security teams.
 | [Senior Security Engineer, Detection & Response](https://blueteamjobs.com/job/senior-security-engineer-detection-and-response-robinhood-fw3cns/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Robinhood | Bellevue, WA | [Senior](../../jobs/levels/senior.md) | $187k–$220k/yr | 2026-09-21 |
 | [Security Engineer, ACE](https://blueteamjobs.com/job/security-engineer-ace-stripe-j40nx7/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Stripe | Ireland | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-18 |
 | [Senior Cybersecurity Engineer, Cloud Automation & Security Controls](https://blueteamjobs.com/job/senior-cybersecurity-engineer-cloud-automation-and-security-controls-dark-wolf-n3hez1/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Dark Wolf Solutions | Arlington, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-09-17 |
+| [Staff Security Engineer, Enterprise AI](https://blueteamjobs.com/job/staff-security-engineer-enterprise-ai-affirm-a016kg/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Affirm | Remote | [Senior](../../jobs/levels/senior.md) | $173k–$233k/yr | 2026-09-15 |
 | [Staff Security Engineer, Enterprise AI](https://blueteamjobs.com/job/staff-security-engineer-enterprise-ai-affirm-vayk30/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Affirm | Remote | [Senior](../../jobs/levels/senior.md) | $220k–$280k/yr | 2026-09-15 |
 | [Information System Security Engineer](https://blueteamjobs.com/job/information-system-security-engineer-accenture-federal-services-8n0dqj/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Accenture Federal Services | Colorado Springs, CO | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-02 |
 | [Network Security Engineer](https://blueteamjobs.com/job/network-security-engineer-cloudflare-6s86jy/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Cloudflare | Portugal (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | €38k–€52k/yr | 2026-09-02 |
@@ -156,7 +157,6 @@ Open Security Engineer roles at defensive security teams.
 | [Senior Security Engineer, AI](https://blueteamjobs.com/job/senior-security-engineer-ai-justworks-zpepv9/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Justworks | New York, NY | [Senior](../../jobs/levels/senior.md) |  | 2025-06-13 |
 | [Information Systems Security Engineer 501](https://blueteamjobs.com/job/information-systems-security-engineer-501-freedom-technology-solutions-group-6jeqpv/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Freedom Technology Solutions Group | Springfield, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2025-05-20 |
 | [Information Systems Security Engineer Level 2 (ISSE 2)](https://blueteamjobs.com/job/information-systems-security-engineer-level-2-isse-2-arsiem-w2y3nh/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | ARSIEM | Columbia, MD | [Mid level](../../jobs/levels/mid-level.md) | $175k–$196k/yr | 2025-01-14 |
-| [Security Engineer](https://blueteamjobs.com/job/security-engineer-wiz-b617pn/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Wiz |  | [Mid level](../../jobs/levels/mid-level.md) |  | 2024-12-08 |
 | [Information Security Engineer, Internship](https://blueteamjobs.com/job/information-security-engineer-internship-palantir-technologies-n05cn6/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Palantir Technologies | New York, NY (Hybrid) | [Entry level](../../jobs/levels/entry-level.md) |  | 2022-08-03 |
 | [System Security Engineer](https://blueteamjobs.com/job/system-security-engineer-black-canyon-consulting-bv2pt6/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | Black Canyon Consulting | Bethesda, MD | [Mid level](../../jobs/levels/mid-level.md) |  | 2022-05-12 |
 | [Information Systems Security Engineer Level 3 (ISSE 3)](https://blueteamjobs.com/job/information-systems-security-engineer-level-3-isse-3-arsiem-dn6rvx/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-engineer) | ARSIEM | Columbia, MD | [Senior](../../jobs/levels/senior.md) | $193k–$216k/yr | 2021-05-13 |

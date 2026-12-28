@@ -3,7 +3,7 @@
 
 Open Incident Responder roles at defensive security teams.
 
-**43 open jobs** · updated 2026-12-27 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/incident-responder/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder)
+**43 open jobs** · updated 2026-12-28 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/incident-responder/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder)
 
 [← All categories](../../README.md)
 
@@ -32,6 +32,7 @@ Open Incident Responder roles at defensive security teams.
 | [Senior Cyber Security Incident Response Analyst](https://blueteamjobs.com/job/senior-cyber-security-incident-response-analyst-agile-defense-j1f4ff/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Agile Defense | Fort Huachuca, AZ | [Senior](../../jobs/levels/senior.md) | $89k–$91k/yr | 2026-11-09 |
 | [Associate Principal Incident Responder](https://blueteamjobs.com/job/associate-principal-incident-responder-dragos-z7cm7b/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Dragos | Germany | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-10-16 |
 | [Incident Response Specialist](https://blueteamjobs.com/job/incident-response-specialist-anavation-7mc2vd/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | AnaVation | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) | $89k–$196k/yr | 2026-10-14 |
+| [Incident Response Analyst Senior](https://blueteamjobs.com/job/incident-response-analyst-senior-accenture-federal-services-pb24cp/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Accenture Federal Services | Leesburg, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-10-12 |
 | [Cyber Incident Response Analyst](https://blueteamjobs.com/job/cyber-incident-response-analyst-accenture-federal-services-ehjqhq/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Accenture Federal Services | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-12 |
 | [Incident Response Analyst Senior](https://blueteamjobs.com/job/incident-response-analyst-senior-accenture-federal-services-eqn32k/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Accenture Federal Services | Leesburg, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-10-09 |
 | [Technical Escalation & Incident Response Engineer](https://blueteamjobs.com/job/technical-escalation-and-incident-response-engineer-wiz-bj51gy/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Wiz | New York, NY | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-30 |
@@ -45,7 +46,6 @@ Open Incident Responder roles at defensive security teams.
 | [Threat Response Engineer IV](https://blueteamjobs.com/job/threat-response-engineer-iv-anaplan-c1sx68/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Anaplan | United Kingdom | [Senior](../../jobs/levels/senior.md) |  | 2026-08-24 |
 | [Cybersecurity Incident Response Triage Analyst](https://blueteamjobs.com/job/cybersecurity-incident-response-triage-analyst-accenture-federal-services-vjvjh2/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Accenture Federal Services | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-11 |
 | [Senior Security Engineer, Incident Response](https://blueteamjobs.com/job/senior-security-engineer-incident-response-twilio-ywys40/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Twilio | Remote | [Senior](../../jobs/levels/senior.md) | $145k–$181k/yr | 2026-07-17 |
-| [Incident Responder](https://blueteamjobs.com/job/incident-responder-wiz-jv9tga/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Wiz |  | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-06-30 |
 | [Incident Responder](https://blueteamjobs.com/job/incident-responder-wiz-msr3t1/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Wiz | United Kingdom | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-06-30 |
 | [Staff Security Engineer, Threat Response](https://blueteamjobs.com/job/staff-security-engineer-threat-response-asana-a402a0/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Asana |  | [Senior](../../jobs/levels/senior.md) | CA$200k–CA$240k/yr | 2026-06-09 |
 | [Staff Cybersecurity Specialist – Incident Response (NL)](https://blueteamjobs.com/job/staff-cybersecurity-specialist-incident-response-nl-eye-security-2d1pg6/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Eye Security | Remote (Netherlands) | [Senior](../../jobs/levels/senior.md) |  | 2026-06-04 |

@@ -3,7 +3,7 @@
 
 Defensive security roles that require a TS/SCI clearance.
 
-**69 open jobs** · updated 2026-12-27 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/ts-sci/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci)
+**68 open jobs** · updated 2026-12-28 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/ts-sci/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci)
 
 [← All categories](../../README.md)
 
@@ -35,7 +35,6 @@ Defensive security roles that require a TS/SCI clearance.
 | [Information Systems Security Officer](https://blueteamjobs.com/job/information-systems-security-officer-two-six-technologies-v09tcp/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci) | Two Six Technologies | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) | $80k–$110k/yr | 2026-11-03 |
 | [Cyber Hunt Analyst III](https://blueteamjobs.com/job/cyber-hunt-analyst-iii-agile-defense-n5nycs/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci) | Agile Defense | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Springfield, VA (Hybrid) | [Senior](../../jobs/levels/senior.md) | $160k–$175k/yr | 2026-11-03 |
 | [Forensic Analyst 2](https://blueteamjobs.com/job/forensic-analyst-2-grvty-ksx3g5/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci) | GRVTY | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Fort Meade, MD | [Mid level](../../jobs/levels/mid-level.md) | $101k–$131k/yr | 2026-11-03 |
-| [System Vulnerability Analyst 3](https://blueteamjobs.com/job/system-vulnerability-analyst-3-grvty-jsnsr3/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci) | GRVTY | [Vulnerability Management](../../jobs/roles/vulnerability-management.md) | Fort Meade, MD | [Mid level](../../jobs/levels/mid-level.md) | $131k–$161k/yr | 2026-11-03 |
 | [Cyber Threat Analyst](https://blueteamjobs.com/job/cyber-threat-analyst-anavation-bwh936/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci) | AnaVation | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Fort Meade, MD | [Mid level](../../jobs/levels/mid-level.md) | $89k–$196k/yr | 2026-11-03 |
 | [Cyber Threat Intelligence Analyst](https://blueteamjobs.com/job/cyber-threat-intelligence-analyst-accenture-federal-services-2dqr8v/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci) | Accenture Federal Services | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Lorton, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-02 |
 | [Security Engineer](https://blueteamjobs.com/job/security-engineer-m9-solutions-j9m4gp/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci) | M9 Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) |  | [Mid level](../../jobs/levels/mid-level.md) | $125k–$140k/yr | 2026-11-02 |
