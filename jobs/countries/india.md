@@ -3,7 +3,7 @@
 
 Defensive security roles based in India, including hybrid and remote roles tied to it.
 
-**15 open jobs** · updated 2026-12-28 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-in)
+**16 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-in)
 
 [← All categories](../../README.md)
 
@@ -21,6 +21,7 @@ Defensive security roles based in India, including hybrid and remote roles tied 
 | [Security Engineer III (~Senior Identity Security Engineer)](https://blueteamjobs.com/job/security-engineer-iii-senior-identity-security-engineer-anaplan-xjnkpx/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Anaplan | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-10-19 |
 | [Senior Security Incident Responder](https://blueteamjobs.com/job/senior-security-incident-responder-wpp-3za7qs/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | WPP | [Incident Responder](../../jobs/roles/incident-responder.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-09-25 |
 | [Security Threat Hunting Specialist](https://blueteamjobs.com/job/security-threat-hunting-specialist-wpp-k4cm6n/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | WPP | [Threat Hunter](../../jobs/roles/threat-hunter.md) | India | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-22 |
+| [Security Engineer III -SOC](https://blueteamjobs.com/job/security-engineer-iii-soc-anaplan-1w60h9/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Anaplan | [SOC Analyst](../../jobs/roles/soc-analyst.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-08-04 |
 | [Technology Risk & Controls Senior Analyst, ET & Corporate](https://blueteamjobs.com/job/technology-risk-and-controls-senior-analyst-et-and-corporate-wpp-1rnmhe/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | WPP | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-07-21 |
 | [Vice President - Security Operations Center and Cyber Defense](https://blueteamjobs.com/job/vice-president-security-operations-center-and-cyber-defense-saviynt-acvztv/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Saviynt | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | India (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-07-07 |
 | [AI Detection Engineer - SOC Analyst IV](https://blueteamjobs.com/job/ai-detection-engineer-soc-analyst-iv-saviynt-ww8rf3/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Saviynt | [Detection Engineer](../../jobs/roles/detection-engineer.md) | India (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-03-20 |

@@ -3,14 +3,13 @@
 
 Defensive security roles that mention GCLD.
 
-**5 open jobs** · updated 2026-12-28 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcld/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcld)
+**4 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcld/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcld)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
 | [CIRT Tier 2 Analyst](https://blueteamjobs.com/job/cirt-tier-2-analyst-skyepoint-decisions-dejgnp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcld) | SkyePoint Decisions | [Incident Responder](../../jobs/roles/incident-responder.md) | Laurel, MD | [Mid level](../../jobs/levels/mid-level.md) | $80k–$91k/yr | 2026-12-07 |
-| [Zero Trust Cybersecurity Engineer](https://blueteamjobs.com/job/zero-trust-cybersecurity-engineer-electrosoft-bqac6t/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcld) | Electrosoft | [Security Engineer](../../jobs/roles/security-engineer.md) | Belleville, IL | [Mid level](../../jobs/levels/mid-level.md) | $120k–$130k/yr | 2026-11-20 |
 | [Government Cloud Security Engineer](https://blueteamjobs.com/job/government-cloud-security-engineer-xai-fk1wht/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcld) | xAI | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Austin, TX | [Mid level](../../jobs/levels/mid-level.md) | $100k–$198k/yr | 2026-11-13 |
 | [Cybersecurity Incident Response Triage Analyst](https://blueteamjobs.com/job/cybersecurity-incident-response-triage-analyst-accenture-federal-services-vjvjh2/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcld) | Accenture Federal Services | [Incident Responder](../../jobs/roles/incident-responder.md) | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-11 |
 | [Cyber Forensic Specialist](https://blueteamjobs.com/job/cyber-forensic-specialist-accenture-federal-services-b92j5w/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcld) | Accenture Federal Services | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-06-02 |

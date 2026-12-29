@@ -3,12 +3,13 @@
 
 Defensive security roles based in Japan, including hybrid and remote roles tied to it.
 
-**3 open jobs** · updated 2026-12-28 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-jp)
+**4 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-jp)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Associate Principal Incident Responder - Japan](https://blueteamjobs.com/job/associate-principal-incident-responder-japan-dragos-kzmv27/?utm_source=github&utm_medium=job_list&utm_campaign=country-jp) | Dragos | [Incident Responder](../../jobs/roles/incident-responder.md) | Japan | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-29 |
 | [Associate Threat Intelligence Analyst (Global Response)](https://blueteamjobs.com/job/associate-threat-intelligence-analyst-global-response-recorded-future-pwwe9h/?utm_source=github&utm_medium=job_list&utm_campaign=country-jp) | Recorded Future | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Japan | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-22 |
 | [Associate Threat Intelligence Analyst](https://blueteamjobs.com/job/associate-threat-intelligence-analyst-recorded-future-9b7x6c/?utm_source=github&utm_medium=job_list&utm_campaign=country-jp) | Recorded Future | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Japan | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-22 |
 | [Sr. Security Engineer, GRC APAC Fintech & Financial Services](https://blueteamjobs.com/job/sr-security-engineer-grc-apac-fintech-and-financial-services-xai-2rxynm/?utm_source=github&utm_medium=job_list&utm_campaign=country-jp) | xAI | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Japan | [Senior](../../jobs/levels/senior.md) |  | 2026-10-09 |

@@ -3,7 +3,7 @@
 
 Open Identity and Access Management (IAM) roles at defensive security teams.
 
-**35 open jobs** · updated 2026-12-28 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/identity-access-management/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management)
+**34 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/identity-access-management/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management)
 
 [← All categories](../../README.md)
 
@@ -31,7 +31,6 @@ Open Identity and Access Management (IAM) roles at defensive security teams.
 | [Practice Lead, Privilege Access Management (PAM)](https://blueteamjobs.com/job/practice-lead-privilege-access-management-pam-guidepoint-security-ezhb4c/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | GuidePoint Security | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-10-12 |
 | [SailPoint Engineer (IIQ/ISC) - (Remote in the US)](https://blueteamjobs.com/job/sailpoint-engineer-iiq-isc-remote-in-the-us-guidepoint-security-2mdh9s/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | GuidePoint Security | Remote | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-29 |
 | [IAM Security Engineer](https://blueteamjobs.com/job/iam-security-engineer-cloudflare-djpqz7/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | Cloudflare | Austin, TX (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-11 |
-| [Senior Access Management Engineer - Duo / MFA Specialist (Remote in the U.S.)](https://blueteamjobs.com/job/senior-access-management-engineer-duo-mfa-specialist-remote-in-the-u-s-fn73xb/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | GuidePoint Security | Remote | [Senior](../../jobs/levels/senior.md) |  | 2026-09-09 |
 | [Senior Security Engineer, AM/CIAM (Remote in the US)](https://blueteamjobs.com/job/senior-security-engineer-am-ciam-remote-in-the-us-guidepoint-security-7tf7rj/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | GuidePoint Security | Remote | [Senior](../../jobs/levels/senior.md) |  | 2026-08-21 |
 | [Engineering Manager, Okta Identity Governance](https://blueteamjobs.com/job/engineering-manager-okta-identity-governance-okta-c29wng/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | Okta | San Francisco, CA | [Lead / manager](../../jobs/levels/lead-manager.md) | $210k–$288k/yr | 2026-08-06 |
 | [Senior Systems Engineer, Identity & Access Management](https://blueteamjobs.com/job/senior-systems-engineer-identity-and-access-management-cloudflare-5agtr3/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | Cloudflare | Austin, TX (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-08-06 |

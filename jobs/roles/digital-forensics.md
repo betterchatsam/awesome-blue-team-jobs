@@ -3,7 +3,7 @@
 
 Open Digital Forensics (DFIR) roles at defensive security teams.
 
-**23 open jobs** · updated 2026-12-28 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/digital-forensics/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics)
+**22 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/digital-forensics/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics)
 
 [← All categories](../../README.md)
 
@@ -12,7 +12,6 @@ Open Digital Forensics (DFIR) roles at defensive security teams.
 | [Digital Forensics Engineer](https://blueteamjobs.com/job/digital-forensics-engineer-accenture-federal-services-gzbjsa/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics) | Accenture Federal Services | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-22 |
 | [Consultant-DFIR](https://blueteamjobs.com/job/consultant-dfir-cyderes-qpxmd4/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics) | Cyderes | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) | $90k–$120k/yr | 2026-12-17 |
 | [Senior Consultant-DFIR](https://blueteamjobs.com/job/senior-consultant-dfir-cyderes-8r2ea6/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics) | Cyderes | Remote (United States) | [Senior](../../jobs/levels/senior.md) | $130k–$160k/yr | 2026-12-17 |
-| [Digital Forensics and Incident Analyst (Active Top Secret Required)](https://blueteamjobs.com/job/digital-forensics-and-incident-analyst-active-top-secret-required-agile-defense-4b77st/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics) | Agile Defense | Washington, DC (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $120k–$130k/yr | 2026-12-14 |
 | [Senior Consultant: DFIR](https://blueteamjobs.com/job/senior-consultant-dfir-cyderes-g8wks9/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics) | Cyderes | Remote (United Kingdom) | [Senior](../../jobs/levels/senior.md) | £85k–£100k/yr | 2026-12-14 |
 | [Cyber Defense Forensics Analyst - Senior (R-00292)](https://blueteamjobs.com/job/cyber-defense-forensics-analyst-senior-r-00292-true-zero-technologies-kx9j8c/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics) | True Zero Technologies | Washington, DC (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-12-06 |
 | [eDiscovery & Forensics Analyst](https://blueteamjobs.com/job/ediscovery-and-forensics-analyst-wpp-5fc4f2/?utm_source=github&utm_medium=job_list&utm_campaign=role-digital-forensics) | WPP |  | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-17 |

@@ -3,12 +3,13 @@
 
 Defensive security roles based in Singapore, including hybrid and remote roles tied to it.
 
-**4 open jobs** · updated 2026-12-28 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-sg)
+**5 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-sg)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Associate Principal Incident Responder - Singapore](https://blueteamjobs.com/job/associate-principal-incident-responder-singapore-dragos-h5cb8m/?utm_source=github&utm_medium=job_list&utm_campaign=country-sg) | Dragos | [Incident Responder](../../jobs/roles/incident-responder.md) | Singapore | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-29 |
 | [Associate Threat Intelligence Analyst (Global Response)](https://blueteamjobs.com/job/associate-threat-intelligence-analyst-global-response-recorded-future-txnckn/?utm_source=github&utm_medium=job_list&utm_campaign=country-sg) | Recorded Future | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Singapore | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-22 |
 | [Associate Threat Intelligence Analyst](https://blueteamjobs.com/job/associate-threat-intelligence-analyst-recorded-future-j7myqa/?utm_source=github&utm_medium=job_list&utm_campaign=country-sg) | Recorded Future | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Singapore | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-22 |
 | [Senior Response Engineer (SOC - Application & Network Security)](https://blueteamjobs.com/job/senior-response-engineer-soc-application-and-network-security-cloudflare-4w082e/?utm_source=github&utm_medium=job_list&utm_campaign=country-sg) | Cloudflare | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Singapore (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-11-13 |

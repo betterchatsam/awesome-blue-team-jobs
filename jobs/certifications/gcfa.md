@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GCFA.
 
-**38 open jobs** · updated 2026-12-28 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcfa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfa)
+**37 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcfa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfa)
 
 [← All categories](../../README.md)
 
@@ -14,7 +14,6 @@ Defensive security roles that mention GCFA.
 | [Digital Forensics Engineer](https://blueteamjobs.com/job/digital-forensics-engineer-accenture-federal-services-gzbjsa/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfa) | Accenture Federal Services | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-22 |
 | [Senior Incident Response Analyst](https://blueteamjobs.com/job/senior-incident-response-analyst-coalition-0zm9mz/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfa) | Coalition | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (United States) | [Senior](../../jobs/levels/senior.md) |  | 2026-12-21 |
 | [Incident Response Analyst](https://blueteamjobs.com/job/incident-response-analyst-ultraviolet-cyber-t4banq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfa) | UltraViolet Cyber | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote | [Mid level](../../jobs/levels/mid-level.md) | $120k–$140k/yr | 2026-12-21 |
-| [SME Information System Security Engineer](https://blueteamjobs.com/job/sme-information-system-security-engineer-m9-solutions-etjkb2/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfa) | M9 Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) |  | [Mid level](../../jobs/levels/mid-level.md) | $195k–$210k/yr | 2026-12-14 |
 | [DFIR Manager - Remote (Anywhere in the U.S.)](https://blueteamjobs.com/job/dfir-manager-remote-anywhere-in-the-u-s-guidepoint-security-1659ps/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfa) | GuidePoint Security | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-11 |
 | [Incident Manager, DFIR - Remote (Anywhere in the U.S.)](https://blueteamjobs.com/job/incident-manager-dfir-remote-anywhere-in-the-u-s-guidepoint-security-5hwyvt/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfa) | GuidePoint Security | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-11 |
 | [Incident Response Lead](https://blueteamjobs.com/job/incident-response-lead-coalition-ea6bef/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfa) | Coalition | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (United States) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-11 |
