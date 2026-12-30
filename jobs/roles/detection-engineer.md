@@ -3,12 +3,13 @@
 
 Open Detection Engineer roles at defensive security teams.
 
-**17 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/detection-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer)
+**17 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/detection-engineer/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer)
 
 [← All categories](../../README.md)
 
 | Job | Company | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Splunk Engineer](https://blueteamjobs.com/job/splunk-engineer-ultraviolet-cyber-77j7jd/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | UltraViolet Cyber | Remote (Washington, DC) | [Mid level](../../jobs/levels/mid-level.md) | $80k–$900k/yr | 2026-12-29 |
 | [Splunk Engineer - Heartland region (Remote)](https://blueteamjobs.com/job/splunk-engineer-heartland-region-remote-guidepoint-security-m5sc4e/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | GuidePoint Security | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-15 |
 | [Staff Detection Engineer](https://blueteamjobs.com/job/staff-detection-engineer-zscaler-n7vvt7/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Zscaler | Santa Clara, CA | [Senior](../../jobs/levels/senior.md) | $140k–$175k/yr | 2026-12-15 |
 | [SIEM Engineer - Senior (R-00285)](https://blueteamjobs.com/job/siem-engineer-senior-r-00285-true-zero-technologies-bt7rb6/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | True Zero Technologies | Washington, DC (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-12-06 |
@@ -23,7 +24,6 @@ Open Detection Engineer roles at defensive security teams.
 | [Vectra Detection Engineer](https://blueteamjobs.com/job/vectra-detection-engineer-guidepoint-security-c4wbjr/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | GuidePoint Security | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-12 |
 | [Senior Detection and Response Engineer](https://blueteamjobs.com/job/senior-detection-and-response-engineer-roblox-e1s1ye/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Roblox | San Mateo, CA | [Senior](../../jobs/levels/senior.md) | $201k–$248k/yr | 2026-07-21 |
 | [AI Detection Engineer - SOC Analyst IV](https://blueteamjobs.com/job/ai-detection-engineer-soc-analyst-iv-saviynt-ww8rf3/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Saviynt | India (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-03-20 |
-| [Detection Engineer](https://blueteamjobs.com/job/detection-engineer-accenture-federal-services-9h4j8s/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Accenture Federal Services | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-02-27 |
 | [Staff Detection Engineer](https://blueteamjobs.com/job/staff-detection-engineer-asana-91bcy9/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Asana | Poland | [Senior](../../jobs/levels/senior.md) |  | 2025-10-23 |
 | [Senior Detections Engineer](https://blueteamjobs.com/job/senior-detections-engineer-galvanick-a0nnjt/?utm_source=github&utm_medium=job_list&utm_campaign=role-detection-engineer) | Galvanick | Seattle, WA | [Senior](../../jobs/levels/senior.md) |  | 2022-11-29 |
 

@@ -3,7 +3,7 @@
 
 Open Governance, Risk and Compliance (GRC) roles at defensive security teams.
 
-**84 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/grc/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc)
+**83 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/grc/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc)
 
 [← All categories](../../README.md)
 
@@ -68,7 +68,6 @@ Open Governance, Risk and Compliance (GRC) roles at defensive security teams.
 | [Cloud Security GRC Consultant](https://blueteamjobs.com/job/cloud-security-grc-consultant-dark-wolf-solutions-6ayqxs/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Dark Wolf Solutions | Herndon, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-01 |
 | [Information System Security Officer (ISSO)](https://blueteamjobs.com/job/information-system-security-officer-isso-accenture-federal-services-h5xxph/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Accenture Federal Services | Hill AFB, UT | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-30 |
 | [Controls Specialist, Security GRC](https://blueteamjobs.com/job/controls-specialist-security-grc-anthropic-nt3401/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Anthropic | San Francisco, CA | [Mid level](../../jobs/levels/mid-level.md) | $270k–$345k/yr | 2026-09-29 |
-| [Senior Security Risk Management Framework Engineer](https://blueteamjobs.com/job/senior-security-risk-management-framework-engineer-lts-n230ka/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | LTS | Remote | [Senior](../../jobs/levels/senior.md) | $110k–$125k/yr | 2026-09-23 |
 | [Security Risk & Compliance, Data Centers & Compute](https://blueteamjobs.com/job/security-risk-and-compliance-data-centers-and-compute-anthropic-ea5f8v/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Anthropic | San Francisco, CA | [Mid level](../../jobs/levels/mid-level.md) | $270k–$345k/yr | 2026-09-22 |
 | [Head of Technology Risk Management](https://blueteamjobs.com/job/head-of-technology-risk-management-wpp-vs2nt3/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | WPP |  | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-09-21 |
 | [Insider Risk Security Engineer](https://blueteamjobs.com/job/insider-risk-security-engineer-zscaler-a7drfc/?utm_source=github&utm_medium=job_list&utm_campaign=role-grc) | Zscaler | Remote (Santa Clara, CA) | [Mid level](../../jobs/levels/mid-level.md) | $134k–$168k/yr | 2026-09-21 |

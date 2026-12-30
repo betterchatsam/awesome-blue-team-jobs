@@ -3,7 +3,7 @@
 
 Defensive security roles that mention SSCP.
 
-**20 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/sscp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp)
+**19 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/sscp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp)
 
 [← All categories](../../README.md)
 
@@ -20,7 +20,6 @@ Defensive security roles that mention SSCP.
 | [Security Engineer - Mid (R-00277)](https://blueteamjobs.com/job/security-engineer-mid-r-00277-true-zero-technologies-vc0ysf/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | True Zero Technologies | [Security Engineer](../../jobs/roles/security-engineer.md) | Washington, DC (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-25 |
 | [Information System Security Manager](https://blueteamjobs.com/job/information-system-security-manager-dark-wolf-solutions-p7j5ne/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Dark Wolf Solutions | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Herndon, VA | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-11-16 |
 | [Information Systems Security Officer](https://blueteamjobs.com/job/information-systems-security-officer-two-six-technologies-v09tcp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Two Six Technologies | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) | $80k–$110k/yr | 2026-11-03 |
-| [Cybersecurity Engineer (Splunk)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-horizon-industries-j233bq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-10-27 |
 | [Cyber Incident Response Analyst](https://blueteamjobs.com/job/cyber-incident-response-analyst-accenture-federal-services-ehjqhq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Accenture Federal Services | [Incident Responder](../../jobs/roles/incident-responder.md) | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-12 |
 | [Cyber Threat Intelligence Analyst](https://blueteamjobs.com/job/cyber-threat-intelligence-analyst-accenture-federal-services-90rrq8/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Accenture Federal Services | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-09 |
 | [Forescout Cyber Security Engineer - Mid](https://blueteamjobs.com/job/forescout-cyber-security-engineer-mid-guidepoint-security-f0xfyc/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | GuidePoint Security | [Security Engineer](../../jobs/roles/security-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-28 |

@@ -3,14 +3,13 @@
 
 Defensive security roles that mention OSCP.
 
-**17 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/oscp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-oscp)
+**16 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/oscp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-oscp)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Threat Intelligence Analyst (Vulnerability Analyst)](https://blueteamjobs.com/job/threat-intelligence-analyst-vulnerability-analyst-recorded-future-yjh0rg/?utm_source=github&utm_medium=job_list&utm_campaign=cert-oscp) | Recorded Future | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | United Kingdom | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-22 |
-| [Incident Response Analyst](https://blueteamjobs.com/job/incident-response-analyst-ultraviolet-cyber-t4banq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-oscp) | UltraViolet Cyber | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote | [Mid level](../../jobs/levels/mid-level.md) | $120k–$140k/yr | 2026-12-21 |
 | [Security Risk Management Lead (Security Risk & Compliance)](https://blueteamjobs.com/job/security-risk-management-lead-security-risk-and-compliance-affirm-xgen3j/?utm_source=github&utm_medium=job_list&utm_campaign=cert-oscp) | Affirm | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $165k–$225k/yr | 2026-12-18 |
 | [SOC Watch Technical Manager, Day Shift - Weekends](https://blueteamjobs.com/job/soc-watch-technical-manager-day-shift-weekends-agile-defense-1wye02/?utm_source=github&utm_medium=job_list&utm_campaign=cert-oscp) | Agile Defense | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $135k–$165k/yr | 2026-12-04 |
 | [SOC Watch Technical Manager, Night Shift - Weekends](https://blueteamjobs.com/job/soc-watch-technical-manager-night-shift-weekends-agile-defense-yc1mnn/?utm_source=github&utm_medium=job_list&utm_campaign=cert-oscp) | Agile Defense | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $135k–$165k/yr | 2026-12-04 |

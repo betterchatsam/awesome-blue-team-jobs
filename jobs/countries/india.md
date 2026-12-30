@@ -3,7 +3,7 @@
 
 Defensive security roles based in India, including hybrid and remote roles tied to it.
 
-**16 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-in)
+**15 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-in)
 
 [← All categories](../../README.md)
 
@@ -17,7 +17,6 @@ Defensive security roles based in India, including hybrid and remote roles tied 
 | [SOC Analyst II](https://blueteamjobs.com/job/soc-analyst-ii-saviynt-8gzgab/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Saviynt | [SOC Analyst](../../jobs/roles/soc-analyst.md) | India (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-19 |
 | [Senior Security Auditor](https://blueteamjobs.com/job/senior-security-auditor-roblox-yha6dk/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Roblox | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-11-17 |
 | [Senior Information Security Analyst - Customer Trust](https://blueteamjobs.com/job/senior-information-security-analyst-customer-trust-rubrik-ry4fgn/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Rubrik | [SOC Analyst](../../jobs/roles/soc-analyst.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-11-11 |
-| [Security Engineer III -SOC](https://blueteamjobs.com/job/security-engineer-iii-soc-anaplan-e6qd8q/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Anaplan | [SOC Analyst](../../jobs/roles/soc-analyst.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-10-19 |
 | [Security Engineer III (~Senior Identity Security Engineer)](https://blueteamjobs.com/job/security-engineer-iii-senior-identity-security-engineer-anaplan-xjnkpx/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | Anaplan | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-10-19 |
 | [Senior Security Incident Responder](https://blueteamjobs.com/job/senior-security-incident-responder-wpp-3za7qs/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | WPP | [Incident Responder](../../jobs/roles/incident-responder.md) | India | [Senior](../../jobs/levels/senior.md) |  | 2026-09-25 |
 | [Security Threat Hunting Specialist](https://blueteamjobs.com/job/security-threat-hunting-specialist-wpp-k4cm6n/?utm_source=github&utm_medium=job_list&utm_campaign=country-in) | WPP | [Threat Hunter](../../jobs/roles/threat-hunter.md) | India | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-22 |

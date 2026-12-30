@@ -3,7 +3,7 @@
 
 Open Identity and Access Management (IAM) roles at defensive security teams.
 
-**34 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/identity-access-management/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management)
+**34 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/identity-access-management/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management)
 
 [← All categories](../../README.md)
 

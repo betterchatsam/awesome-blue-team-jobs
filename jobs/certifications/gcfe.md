@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GCFE.
 
-**15 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcfe/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe)
+**15 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcfe/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcfe)
 
 [← All categories](../../README.md)
 

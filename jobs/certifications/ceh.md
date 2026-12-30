@@ -3,7 +3,7 @@
 
 Defensive security roles that mention CEH.
 
-**30 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ceh/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh)
+**29 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ceh/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh)
 
 [← All categories](../../README.md)
 
@@ -25,7 +25,6 @@ Defensive security roles that mention CEH.
 | [Senior Cybersecurity Engineer II -Secret Clearance](https://blueteamjobs.com/job/senior-cybersecurity-engineer-ii-secret-clearance-rocket-lab-47t8bm/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | Rocket Lab | [Security Engineer](../../jobs/roles/security-engineer.md) | Long Beach, CA | [Senior](../../jobs/levels/senior.md) | $151k–$227k/yr | 2026-10-30 |
 | [Senior Cybersecurity Engineer I -Secret Clearance](https://blueteamjobs.com/job/senior-cybersecurity-engineer-i-secret-clearance-rocket-lab-6bvnez/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | Rocket Lab | [Security Engineer](../../jobs/roles/security-engineer.md) | Long Beach, CA | [Senior](../../jobs/levels/senior.md) | $132k–$198k/yr | 2026-10-30 |
 | [Senior Security Engineer](https://blueteamjobs.com/job/senior-security-engineer-securityscorecard-5gjg4e/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | SecurityScorecard | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote | [Senior](../../jobs/levels/senior.md) | $200k–$250k/yr | 2026-10-29 |
-| [Cybersecurity Engineer (Splunk)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-horizon-industries-j233bq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-10-27 |
 | [Incident Response Specialist](https://blueteamjobs.com/job/incident-response-specialist-anavation-7mc2vd/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | AnaVation | [Incident Responder](../../jobs/roles/incident-responder.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) | $89k–$196k/yr | 2026-10-14 |
 | [Security Compliance Operations Specialist](https://blueteamjobs.com/job/security-compliance-operations-specialist-accenture-federal-services-hk0zyn/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | Accenture Federal Services | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-12 |
 | [Forescout Cyber Security Engineer - Mid](https://blueteamjobs.com/job/forescout-cyber-security-engineer-mid-guidepoint-security-f0xfyc/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | GuidePoint Security | [Security Engineer](../../jobs/roles/security-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-28 |

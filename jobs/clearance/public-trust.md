@@ -3,7 +3,7 @@
 
 Defensive security roles that require a Public Trust clearance.
 
-**14 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/public-trust/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust)
+**13 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/public-trust/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust)
 
 [← All categories](../../README.md)
 
@@ -21,6 +21,5 @@ Defensive security roles that require a Public Trust clearance.
 | [Cyber Hunt Team Leader (R-00256)](https://blueteamjobs.com/job/cyber-hunt-team-leader-r-00256-true-zero-technologies-khngbr/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | True Zero Technologies | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Remote (Washington, DC) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-09 |
 | [Senior Information Assurance Analyst](https://blueteamjobs.com/job/senior-information-assurance-analyst-data-systems-analysts-inc-6hds96/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | Data Systems Analysts, Inc. | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Fairfax, VA | [Senior](../../jobs/levels/senior.md) | $105k–$115k/yr | 2026-10-27 |
 | [Senior Cyber Security Engineer](https://blueteamjobs.com/job/senior-cyber-security-engineer-dlh-0ahn39/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | DLH | [Security Engineer](../../jobs/roles/security-engineer.md) | Bethesda, MD | [Senior](../../jobs/levels/senior.md) | $150k–$170k/yr | 2026-10-01 |
-| [Senior Security Risk Management Framework Engineer](https://blueteamjobs.com/job/senior-security-risk-management-framework-engineer-lts-n230ka/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | LTS | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Remote | [Senior](../../jobs/levels/senior.md) | $110k–$125k/yr | 2026-09-23 |
 | [M365 Security and Compliance Analyst (Job 1455)](https://blueteamjobs.com/job/m365-security-and-compliance-analyst-job-1455-dlh-sjm5r2/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-public-trust) | DLH | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Bethesda, MD | [Mid level](../../jobs/levels/mid-level.md) | $125k–$135k/yr | 2026-09-11 |
 

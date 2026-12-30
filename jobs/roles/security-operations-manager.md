@@ -3,7 +3,7 @@
 
 Open Security Operations Leadership roles at defensive security teams.
 
-**22 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/security-operations-manager/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-operations-manager)
+**22 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/security-operations-manager/?utm_source=github&utm_medium=job_list&utm_campaign=role-security-operations-manager)
 
 [← All categories](../../README.md)
 

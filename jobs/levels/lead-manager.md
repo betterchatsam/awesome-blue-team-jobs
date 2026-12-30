@@ -3,7 +3,7 @@
 
 Lead / manager defensive security roles.
 
-**99 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager)
+**99 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager)
 
 [← All categories](../../README.md)
 
@@ -94,7 +94,7 @@ Lead / manager defensive security roles.
 | [Lead Cybersecurity Engineer/ISSO](https://blueteamjobs.com/job/lead-cybersecurity-engineer-isso-data-systems-analysts-inc-1t9kgt/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Data Systems Analysts, Inc. | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Bridgeport, WV | [Lead / manager](../../jobs/levels/lead-manager.md) | $120k–$150k/yr | 2026-08-08 |
 | [Engineering Manager, Okta Identity Governance](https://blueteamjobs.com/job/engineering-manager-okta-identity-governance-okta-c29wng/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Okta | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | San Francisco, CA | [Lead / manager](../../jobs/levels/lead-manager.md) | $210k–$288k/yr | 2026-08-06 |
 | [Principal Security GRC Analyst](https://blueteamjobs.com/job/principal-security-grc-analyst-roblox-ypnyns/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Roblox | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | San Mateo, CA | [Lead / manager](../../jobs/levels/lead-manager.md) | $277k–$327k/yr | 2026-07-15 |
-| [Manager, Exposure & Vulnerability Management](https://blueteamjobs.com/job/manager-exposure-and-vulnerability-management-anaplan-ev1ymt/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Anaplan | [Vulnerability Management](../../jobs/roles/vulnerability-management.md) | United Kingdom | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-07-13 |
+| [Manager, Exposure & Vulnerability Management](https://blueteamjobs.com/job/manager-exposure-and-vulnerability-management-anaplan-rmfz3y/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Anaplan | [Vulnerability Management](../../jobs/roles/vulnerability-management.md) | United Kingdom | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-07-13 |
 | [Vice President - Security Operations Center and Cyber Defense](https://blueteamjobs.com/job/vice-president-security-operations-center-and-cyber-defense-saviynt-acvztv/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Saviynt | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | India (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-07-07 |
 | [Principal Security Engineer - AI](https://blueteamjobs.com/job/principal-security-engineer-ai-seven-ai-phg8st/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Seven AI | [Security Engineer](../../jobs/roles/security-engineer.md) | Boston, MA (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $200k–$220k/yr | 2026-05-28 |
 | [SCI Cleared SOC Chief (R-00159)](https://blueteamjobs.com/job/sci-cleared-soc-chief-r-00159-true-zero-technologies-m70b21/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | True Zero Technologies | [SOC Analyst](../../jobs/roles/soc-analyst.md) |  | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-05-14 |

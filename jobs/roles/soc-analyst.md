@@ -3,12 +3,13 @@
 
 Open SOC Analyst roles at defensive security teams.
 
-**58 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/soc-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst)
+**59 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/soc-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst)
 
 [← All categories](../../README.md)
 
 | Job | Company | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Security Analyst](https://blueteamjobs.com/job/security-analyst-anavation-z5prjk/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | AnaVation | Quantico, VA | [Mid level](../../jobs/levels/mid-level.md) | $72k–$181k/yr | 2026-12-29 |
 | [Senior Auditor, SOC & Internal Audit](https://blueteamjobs.com/job/senior-auditor-soc-and-internal-audit-bitgo-pvexk8/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | BitGo | Sioux Falls, SD | [Senior](../../jobs/levels/senior.md) |  | 2026-12-28 |
 | [Cyber Security Analyst](https://blueteamjobs.com/job/cyber-security-analyst-lts-9zd8qg/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | LTS | Remote | [Mid level](../../jobs/levels/mid-level.md) | $105k–$115k/yr | 2026-12-23 |
 | [Sr. Security Operations Center (SOC) Team Lead, MDR](https://blueteamjobs.com/job/sr-security-operations-center-soc-team-lead-mdr-at-bay-0rhd8t/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | At-Bay | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-22 |
@@ -43,7 +44,6 @@ Open SOC Analyst roles at defensive security teams.
 | [Cyber Security Analyst](https://blueteamjobs.com/job/cyber-security-analyst-datadome-bngkr5/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | DataDome | Remote | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-02 |
 | [Security Operations Specialist](https://blueteamjobs.com/job/security-operations-specialist-wiz-jhycwf/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Wiz |  | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-01 |
 | [Personnel Security Analyst](https://blueteamjobs.com/job/personnel-security-analyst-accenture-federal-services-385d6t/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Accenture Federal Services | San Antonio, TX | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-30 |
-| [Security Engineer III -SOC](https://blueteamjobs.com/job/security-engineer-iii-soc-anaplan-e6qd8q/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Anaplan | India | [Senior](../../jobs/levels/senior.md) |  | 2026-10-19 |
 | [Senior SOC Analyst](https://blueteamjobs.com/job/senior-soc-analyst-eye-security-s7q23p/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Eye Security | Netherlands (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-10-19 |
 | [Triage Analyst](https://blueteamjobs.com/job/triage-analyst-accenture-federal-services-0trc5w/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Accenture Federal Services | Lorton, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-02 |
 | [Security Analyst - Tier 3 (West Coast)](https://blueteamjobs.com/job/security-analyst-tier-3-west-coast-seven-ai-t78nvk/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Seven AI | Remote (United States) | [Senior](../../jobs/levels/senior.md) | $140k–$152k/yr | 2026-09-24 |
@@ -56,6 +56,7 @@ Open SOC Analyst roles at defensive security teams.
 | [Cyber Security Analyst-Senior Level (R-00172)](https://blueteamjobs.com/job/cyber-security-analyst-senior-level-r-00172-true-zero-technologies-64jh0n/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | True Zero Technologies |  | [Senior](../../jobs/levels/senior.md) |  | 2026-07-01 |
 | [Junior Cyber Security Analyst (R-00168)](https://blueteamjobs.com/job/junior-cyber-security-analyst-r-00168-true-zero-technologies-dgc6ta/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | True Zero Technologies | (Hybrid) | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-06-25 |
 | [SCI Cleared SOC Chief (R-00159)](https://blueteamjobs.com/job/sci-cleared-soc-chief-r-00159-true-zero-technologies-m70b21/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | True Zero Technologies |  | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-05-14 |
+| [Security Analyst](https://blueteamjobs.com/job/security-analyst-agile-defense-4ak306/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Agile Defense | China Lake, CA | [Mid level](../../jobs/levels/mid-level.md) | $90k–$115k/yr | 2026-04-29 |
 | [Cyber Security Operations Specialist Tier 3](https://blueteamjobs.com/job/cyber-security-operations-specialist-tier-3-d2-consulting-59p2wq/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | D2 Consulting | Springfield, VA | [Senior](../../jobs/levels/senior.md) | $110k–$115k/yr | 2026-04-02 |
 | [Cyber Security Operations Specialist - Tier 2](https://blueteamjobs.com/job/cyber-security-operations-specialist-tier-2-d2-consulting-bv9nw5/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | D2 Consulting | Springfield, VA | [Mid level](../../jobs/levels/mid-level.md) | $90k–$95k/yr | 2026-04-02 |
 | [IT Security Analyst (Tier 1)](https://blueteamjobs.com/job/it-security-analyst-tier-1-digital-hands-ehdvxy/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Digital Hands | Tampa, FL | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-03-31 |

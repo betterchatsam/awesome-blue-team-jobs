@@ -3,7 +3,7 @@
 
 Defensive security roles that mention CCSP.
 
-**35 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccsp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp)
+**34 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccsp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp)
 
 [← All categories](../../README.md)
 
@@ -27,7 +27,6 @@ Defensive security roles that mention CCSP.
 | [Government Cloud Security Engineer](https://blueteamjobs.com/job/government-cloud-security-engineer-xai-fk1wht/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | xAI | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Austin, TX | [Mid level](../../jobs/levels/mid-level.md) | $100k–$198k/yr | 2026-11-13 |
 | [Cloud Security Engineer - part-time (R-00250)](https://blueteamjobs.com/job/cloud-security-engineer-part-time-r-00250-true-zero-technologies-4ykahy/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | True Zero Technologies | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-03 |
 | [AI/ML Security Engineer](https://blueteamjobs.com/job/ai-ml-security-engineer-age-solutions-0a9hbt/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | AGE Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Fort Meade, MD | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-27 |
-| [Cybersecurity Engineer (Splunk)](https://blueteamjobs.com/job/cybersecurity-engineer-splunk-horizon-industries-j233bq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-10-27 |
 | [Lead Security Engineer - SME (R-00242)](https://blueteamjobs.com/job/lead-security-engineer-sme-r-00242-true-zero-technologies-4399nd/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | True Zero Technologies | [Security Engineer](../../jobs/roles/security-engineer.md) | Washington, DC (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-10-22 |
 | [Information Security Specialist (A-ISSM)](https://blueteamjobs.com/job/information-security-specialist-a-issm-data-systems-analysts-inc-ar3qxn/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | Data Systems Analysts, Inc. | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Fort Gordon, GA | [Mid level](../../jobs/levels/mid-level.md) | $115k–$130k/yr | 2026-10-19 |
 | [Security Engineer - Senior](https://blueteamjobs.com/job/security-engineer-senior-accenture-federal-services-wzt09q/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Chantilly, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-10-13 |

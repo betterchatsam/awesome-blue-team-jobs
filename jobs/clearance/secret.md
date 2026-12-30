@@ -3,7 +3,7 @@
 
 Defensive security roles that require a Secret clearance.
 
-**32 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/secret/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret)
+**33 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/secret/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret)
 
 [← All categories](../../README.md)
 
@@ -37,6 +37,7 @@ Defensive security roles that require a Secret clearance.
 | [Cloud Security GRC Consultant](https://blueteamjobs.com/job/cloud-security-grc-consultant-dark-wolf-solutions-6ayqxs/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret) | Dark Wolf Solutions | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Herndon, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-01 |
 | [Cybersecurity Specialist (DISA)](https://blueteamjobs.com/job/cybersecurity-specialist-disa-horizon-industries-fgk9b6/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret) | Horizon Industries | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-11 |
 | [Lead Cybersecurity Engineer/ISSO](https://blueteamjobs.com/job/lead-cybersecurity-engineer-isso-data-systems-analysts-inc-1t9kgt/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret) | Data Systems Analysts, Inc. | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Bridgeport, WV | [Lead / manager](../../jobs/levels/lead-manager.md) | $120k–$150k/yr | 2026-08-08 |
+| [Security Analyst](https://blueteamjobs.com/job/security-analyst-agile-defense-4ak306/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret) | Agile Defense | [SOC Analyst](../../jobs/roles/soc-analyst.md) | China Lake, CA | [Mid level](../../jobs/levels/mid-level.md) | $90k–$115k/yr | 2026-04-29 |
 | [Security Engineering Lead](https://blueteamjobs.com/job/security-engineering-lead-agile-defense-2rtzkw/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret) | Agile Defense | [Security Engineer](../../jobs/roles/security-engineer.md) | Reston, VA (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $165k–$201k/yr | 2026-02-19 |
 | [Cyber Security Incident Response Analyst – Intermediate](https://blueteamjobs.com/job/cyber-security-incident-response-analyst-intermediate-agile-defense-m8pdhr/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret) | Agile Defense | [Incident Responder](../../jobs/roles/incident-responder.md) | Fort Huachuca, AZ | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-01-26 |
 | [Cyber Security Incident Handler - Associate](https://blueteamjobs.com/job/cyber-security-incident-handler-associate-agile-defense-egz41g/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret) | Agile Defense | [Incident Responder](../../jobs/roles/incident-responder.md) | Fort Huachuca, AZ | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-01-26 |

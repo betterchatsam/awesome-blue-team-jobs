@@ -3,7 +3,7 @@
 
 Defensive security roles based in Australia, including hybrid and remote roles tied to it.
 
-**4 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-au)
+**4 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-au)
 
 [← All categories](../../README.md)
 

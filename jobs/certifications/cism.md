@@ -3,7 +3,7 @@
 
 Defensive security roles that mention CISM.
 
-**56 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cism/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism)
+**57 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cism/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism)
 
 [← All categories](../../README.md)
 
@@ -61,6 +61,7 @@ Defensive security roles that mention CISM.
 | [Vice President - Security Operations Center and Cyber Defense](https://blueteamjobs.com/job/vice-president-security-operations-center-and-cyber-defense-saviynt-acvztv/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism) | Saviynt | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | India (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-07-07 |
 | [Senior Security Advisor - IAM (Remote in the US)](https://blueteamjobs.com/job/senior-security-advisor-iam-remote-in-the-us-guidepoint-security-ykwagd/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism) | GuidePoint Security | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | Remote | [Senior](../../jobs/levels/senior.md) |  | 2026-06-23 |
 | [SCI Cleared SOC Chief (R-00159)](https://blueteamjobs.com/job/sci-cleared-soc-chief-r-00159-true-zero-technologies-m70b21/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism) | True Zero Technologies | [SOC Analyst](../../jobs/roles/soc-analyst.md) |  | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-05-14 |
+| [Security Analyst](https://blueteamjobs.com/job/security-analyst-agile-defense-4ak306/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism) | Agile Defense | [SOC Analyst](../../jobs/roles/soc-analyst.md) | China Lake, CA | [Mid level](../../jobs/levels/mid-level.md) | $90k–$115k/yr | 2026-04-29 |
 | [Security Engineer, GRC Frameworks & AI Governance](https://blueteamjobs.com/job/security-engineer-grc-frameworks-and-ai-governance-xai-b23c33/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism) | xAI | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | New York, NY | [Mid level](../../jobs/levels/mid-level.md) | $100k–$198k/yr | 2026-01-13 |
 | [Principal Cyber Defense Engineer](https://blueteamjobs.com/job/principal-cyber-defense-engineer-accenture-federal-services-c98675/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism) | Accenture Federal Services | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Washington, DC | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2025-12-02 |
 | [Information System Security Officer (ISSO)](https://blueteamjobs.com/job/information-system-security-officer-isso-accenture-federal-services-20c3n9/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism) | Accenture Federal Services | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Cincinnati, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2025-11-04 |

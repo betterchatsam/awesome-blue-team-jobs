@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GCIH.
 
-**70 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcih/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih)
+**69 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gcih/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih)
 
 [← All categories](../../README.md)
 
@@ -14,7 +14,6 @@ Defensive security roles that mention GCIH.
 | [Incident Response Engineer](https://blueteamjobs.com/job/incident-response-engineer-accenture-federal-services-7cwa3g/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | Accenture Federal Services | [Incident Responder](../../jobs/roles/incident-responder.md) | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-22 |
 | [Security Analyst](https://blueteamjobs.com/job/security-analyst-ahead-qpm10z/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | AHEAD | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (United States) | [Mid level](../../jobs/levels/mid-level.md) | $75k–$105k/yr | 2026-12-22 |
 | [Senior Incident Response Analyst](https://blueteamjobs.com/job/senior-incident-response-analyst-coalition-0zm9mz/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | Coalition | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote (United States) | [Senior](../../jobs/levels/senior.md) |  | 2026-12-21 |
-| [Incident Response Analyst](https://blueteamjobs.com/job/incident-response-analyst-ultraviolet-cyber-t4banq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | UltraViolet Cyber | [Incident Responder](../../jobs/roles/incident-responder.md) | Remote | [Mid level](../../jobs/levels/mid-level.md) | $120k–$140k/yr | 2026-12-21 |
 | [Security Operations Engineering Lead](https://blueteamjobs.com/job/security-operations-engineering-lead-accenture-federal-services-cb82w1/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | Accenture Federal Services | [Security Engineer](../../jobs/roles/security-engineer.md) | Bethesda, MD | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-18 |
 | [Senior Threat Hunter (R-00296)](https://blueteamjobs.com/job/senior-threat-hunter-r-00296-true-zero-technologies-amwf0a/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | True Zero Technologies | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Washington, DC (Hybrid) | [Senior](../../jobs/levels/senior.md) |  | 2026-12-17 |
 | [Information System Security Officer (ISSO) Senior - Top Secret Clearance Required](https://blueteamjobs.com/job/information-system-security-officer-isso-senior-top-secret-clearance-required-mbmc07/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gcih) | Agile Defense | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Washington, DC | [Senior](../../jobs/levels/senior.md) | $130k–$145k/yr | 2026-12-16 |

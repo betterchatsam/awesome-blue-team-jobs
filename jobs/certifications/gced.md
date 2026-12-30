@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GCED.
 
-**12 open jobs** · updated 2026-12-29 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gced/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced)
+**11 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gced/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced)
 
 [← All categories](../../README.md)
 
@@ -19,6 +19,5 @@ Defensive security roles that mention GCED.
 | [Cybersecurity Incident Response Triage Analyst](https://blueteamjobs.com/job/cybersecurity-incident-response-triage-analyst-accenture-federal-services-vjvjh2/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | Accenture Federal Services | [Incident Responder](../../jobs/roles/incident-responder.md) | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-11 |
 | [Cloud Security Engineer](https://blueteamjobs.com/job/cloud-security-engineer-guidepoint-security-f2scen/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | GuidePoint Security | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-08 |
 | [Cyber Forensic Specialist](https://blueteamjobs.com/job/cyber-forensic-specialist-accenture-federal-services-b92j5w/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | Accenture Federal Services | [Digital Forensics (DFIR)](../../jobs/roles/digital-forensics.md) | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-06-02 |
-| [Detection Engineer](https://blueteamjobs.com/job/detection-engineer-accenture-federal-services-9h4j8s/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | Accenture Federal Services | [Detection Engineer](../../jobs/roles/detection-engineer.md) | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-02-27 |
 | [Incident Response Team Lead (CBP)](https://blueteamjobs.com/job/incident-response-team-lead-cbp-agile-defense-a5rge7/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gced) | Agile Defense | [Incident Responder](../../jobs/roles/incident-responder.md) | Reston, VA (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $155k–$180k/yr | 2026-02-19 |
 
