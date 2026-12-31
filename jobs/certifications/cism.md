@@ -3,7 +3,7 @@
 
 Defensive security roles that mention CISM.
 
-**57 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cism/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism)
+**57 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cism/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cism)
 
 [← All categories](../../README.md)
 

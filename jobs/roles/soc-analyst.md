@@ -3,12 +3,13 @@
 
 Open SOC Analyst roles at defensive security teams.
 
-**59 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/soc-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst)
+**61 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/soc-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst)
 
 [← All categories](../../README.md)
 
 | Job | Company | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Senior Cybersecurity Analyst](https://blueteamjobs.com/job/senior-cybersecurity-analyst-skyepoint-decisions-zhc7sf/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | SkyePoint Decisions | Rosslyn, VA | [Senior](../../jobs/levels/senior.md) | $80k–$91k/yr | 2026-12-30 |
 | [Security Analyst](https://blueteamjobs.com/job/security-analyst-anavation-z5prjk/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | AnaVation | Quantico, VA | [Mid level](../../jobs/levels/mid-level.md) | $72k–$181k/yr | 2026-12-29 |
 | [Senior Auditor, SOC & Internal Audit](https://blueteamjobs.com/job/senior-auditor-soc-and-internal-audit-bitgo-pvexk8/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | BitGo | Sioux Falls, SD | [Senior](../../jobs/levels/senior.md) |  | 2026-12-28 |
 | [Cyber Security Analyst](https://blueteamjobs.com/job/cyber-security-analyst-lts-9zd8qg/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | LTS | Remote | [Mid level](../../jobs/levels/mid-level.md) | $105k–$115k/yr | 2026-12-23 |
@@ -51,6 +52,7 @@ Open SOC Analyst roles at defensive security teams.
 | [CyberSecurity Analyst](https://blueteamjobs.com/job/cybersecurity-analyst-avertium-52pv68/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Avertium | Remote (Mexico) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-03 |
 | [Security Analyst - Tier 2](https://blueteamjobs.com/job/security-analyst-tier-2-seven-ai-49w1e0/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Seven AI | Boston, MA (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $100k–$140k/yr | 2026-08-26 |
 | [Security Engineer III -SOC](https://blueteamjobs.com/job/security-engineer-iii-soc-anaplan-1w60h9/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Anaplan | India | [Senior](../../jobs/levels/senior.md) |  | 2026-08-04 |
+| [Operations Advisor, Cyber Defense Operations](https://blueteamjobs.com/job/operations-advisor-cyber-defense-operations-cyderes-fmhwwn/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Cyderes | United Kingdom (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-29 |
 | [MDR Analyst Skillbridge Intern (Active Duty Military only)](https://blueteamjobs.com/job/mdr-analyst-skillbridge-intern-active-duty-military-only-blackpoint-cyber-pjerxs/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Blackpoint Cyber | Remote (United States) | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-07-29 |
 | [SOC Analyst](https://blueteamjobs.com/job/soc-analyst-volexity-zmxm2r/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | Volexity | Remote | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-20 |
 | [Cyber Security Analyst-Senior Level (R-00172)](https://blueteamjobs.com/job/cyber-security-analyst-senior-level-r-00172-true-zero-technologies-64jh0n/?utm_source=github&utm_medium=job_list&utm_campaign=role-soc-analyst) | True Zero Technologies |  | [Senior](../../jobs/levels/senior.md) |  | 2026-07-01 |

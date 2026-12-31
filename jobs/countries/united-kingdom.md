@@ -3,7 +3,7 @@
 
 Defensive security roles based in United Kingdom, including hybrid and remote roles tied to it.
 
-**22 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb)
+**23 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb)
 
 [← All categories](../../README.md)
 
@@ -24,6 +24,7 @@ Defensive security roles based in United Kingdom, including hybrid and remote ro
 | [Sr. Infrastructure Security Engineer](https://blueteamjobs.com/job/sr-infrastructure-security-engineer-xai-54f2gv/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | xAI | [Security Engineer](../../jobs/roles/security-engineer.md) | United Kingdom | [Senior](../../jobs/levels/senior.md) |  | 2026-09-28 |
 | [Threat Response Engineer IV](https://blueteamjobs.com/job/threat-response-engineer-iv-anaplan-c1sx68/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Anaplan | [Incident Responder](../../jobs/roles/incident-responder.md) | United Kingdom | [Senior](../../jobs/levels/senior.md) |  | 2026-08-24 |
 | [Threat Intelligence Analyst, Threat Disruption](https://blueteamjobs.com/job/threat-intelligence-analyst-threat-disruption-xai-0marx4/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | xAI | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | United Kingdom | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-08-19 |
+| [Operations Advisor, Cyber Defense Operations](https://blueteamjobs.com/job/operations-advisor-cyber-defense-operations-cyderes-fmhwwn/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Cyderes | [SOC Analyst](../../jobs/roles/soc-analyst.md) | United Kingdom (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-29 |
 | [Manager, Exposure & Vulnerability Management](https://blueteamjobs.com/job/manager-exposure-and-vulnerability-management-anaplan-rmfz3y/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Anaplan | [Vulnerability Management](../../jobs/roles/vulnerability-management.md) | United Kingdom | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-07-13 |
 | [OKTA Engineer - SSO](https://blueteamjobs.com/job/okta-engineer-sso-wpp-bpk8v3/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | WPP | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | United Kingdom | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-13 |
 | [Senior Security Engineer, Detection and Response](https://blueteamjobs.com/job/senior-security-engineer-detection-and-response-roblox-vj8s1w/?utm_source=github&utm_medium=job_list&utm_campaign=country-gb) | Roblox | [Security Engineer](../../jobs/roles/security-engineer.md) | United Kingdom | [Senior](../../jobs/levels/senior.md) |  | 2026-07-06 |

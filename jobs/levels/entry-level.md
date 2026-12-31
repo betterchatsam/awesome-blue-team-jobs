@@ -3,7 +3,7 @@
 
 Entry level defensive security roles.
 
-**25 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/entry-level/?utm_source=github&utm_medium=job_list&utm_campaign=level-entry-level)
+**25 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/entry-level/?utm_source=github&utm_medium=job_list&utm_campaign=level-entry-level)
 
 [← All categories](../../README.md)
 

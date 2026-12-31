@@ -3,12 +3,13 @@
 
 Open Identity and Access Management (IAM) roles at defensive security teams.
 
-**34 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/identity-access-management/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management)
+**34 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/identity-access-management/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management)
 
 [← All categories](../../README.md)
 
 | Job | Company | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [SailPoint Developer](https://blueteamjobs.com/job/sailpoint-developer-accenture-federal-services-m20tkf/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | Accenture Federal Services | Fort Belvoir, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-30 |
 | [SailPoint Engineer Mid](https://blueteamjobs.com/job/sailpoint-engineer-mid-9th-way-insignia-s36kcy/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | 9th Way Insignia | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-21 |
 | [CyberArk Engineer Mid](https://blueteamjobs.com/job/cyberark-engineer-mid-9th-way-insignia-c83811/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | 9th Way Insignia | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-21 |
 | [Associate IGA Engineer (Remote in the US)](https://blueteamjobs.com/job/associate-iga-engineer-remote-in-the-us-guidepoint-security-pzd67h/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | GuidePoint Security | Remote | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-16 |
@@ -21,7 +22,6 @@ Open Identity and Access Management (IAM) roles at defensive security teams.
 | [Senior Technical Consultant – Access Management and IAM](https://blueteamjobs.com/job/senior-technical-consultant-access-management-and-iam-ahead-myqbjd/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | AHEAD | Remote (India) | [Senior](../../jobs/levels/senior.md) |  | 2026-11-20 |
 | [Senior Staff IAM Engineer](https://blueteamjobs.com/job/senior-staff-iam-engineer-sofi-9w6zrd/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | SoFi |  | [Senior](../../jobs/levels/senior.md) |  | 2026-11-18 |
 | [IAM Engineer - SSO](https://blueteamjobs.com/job/iam-engineer-sso-wpp-5hj1hn/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | WPP | United Kingdom | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-18 |
-| [Staff Security Engineer (Identity & Access Systems)](https://blueteamjobs.com/job/staff-security-engineer-identity-and-access-systems-zscaler-bg2tph/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | Zscaler | Santa Clara, CA | [Senior](../../jobs/levels/senior.md) | $157k–$196k/yr | 2026-11-16 |
 | [IAM Engineer](https://blueteamjobs.com/job/iam-engineer-xai-djnsbj/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | xAI | Austin, TX | [Mid level](../../jobs/levels/mid-level.md) | $100k–$198k/yr | 2026-11-07 |
 | [Delinea/PAM Engineer - Active TS/SCI](https://blueteamjobs.com/job/delinea-pam-engineer-active-ts-sci-guidepoint-security-8cbf8b/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | GuidePoint Security | MD, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-11-06 |
 | [Senior IT Engineer, Identity and Access Management](https://blueteamjobs.com/job/senior-it-engineer-identity-and-access-management-1password-e6z8kk/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | 1Password | Remote (Canada) | [Senior](../../jobs/levels/senior.md) |  | 2026-10-29 |

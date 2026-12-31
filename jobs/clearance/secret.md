@@ -3,12 +3,13 @@
 
 Defensive security roles that require a Secret clearance.
 
-**33 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/secret/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret)
+**34 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/secret/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [SailPoint Developer](https://blueteamjobs.com/job/sailpoint-developer-accenture-federal-services-m20tkf/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret) | Accenture Federal Services | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | Fort Belvoir, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-30 |
 | [Information Assurance & Compliance Specialist I](https://blueteamjobs.com/job/information-assurance-and-compliance-specialist-i-agile-defense-3tza5p/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret) | Agile Defense | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Fort Bragg, NC | [Entry level](../../jobs/levels/entry-level.md) | $55k–$60k/yr | 2026-12-28 |
 | [Senior Cybersecurity Engineer](https://blueteamjobs.com/job/senior-cybersecurity-engineer-dark-wolf-solutions-vtxd5r/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret) | Dark Wolf Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Arlington, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-12-14 |
 | [Security (SOC) Analyst, Secret Clearance Required](https://blueteamjobs.com/job/security-soc-analyst-secret-clearance-required-ultraviolet-cyber-gee4k2/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-secret) | UltraViolet Cyber | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Herndon, VA | [Mid level](../../jobs/levels/mid-level.md) | $70k–$82k/yr | 2026-12-11 |

@@ -3,12 +3,13 @@
 
 Open Threat Intelligence (CTI) Analyst roles at defensive security teams.
 
-**29 open jobs** · updated 2026-12-30 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-intelligence-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst)
+**30 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/threat-intelligence-analyst/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst)
 
 [← All categories](../../README.md)
 
 | Job | Company | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Cyber Threat Analyst](https://blueteamjobs.com/job/cyber-threat-analyst-skyepoint-decisions-4jrh02/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | SkyePoint Decisions | Rosslyn, VA | [Mid level](../../jobs/levels/mid-level.md) | $120k–$132k/yr | 2026-12-30 |
 | [Public Relations Director, Cybersecurity & Threat Intel](https://blueteamjobs.com/job/public-relations-director-cybersecurity-and-threat-intel-cloudflare-pq7dje/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Cloudflare | Austin, TX (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $186k–$256k/yr | 2026-12-23 |
 | [Associate Threat Intelligence Analyst (Global Response)](https://blueteamjobs.com/job/associate-threat-intelligence-analyst-global-response-recorded-future-pwwe9h/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Recorded Future | Japan | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-22 |
 | [Associate Threat Intelligence Analyst (Global Response)](https://blueteamjobs.com/job/associate-threat-intelligence-analyst-global-response-recorded-future-txnckn/?utm_source=github&utm_medium=job_list&utm_campaign=role-threat-intelligence-analyst) | Recorded Future | Singapore | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-22 |
