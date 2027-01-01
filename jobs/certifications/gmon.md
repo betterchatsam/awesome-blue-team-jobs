@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GMON.
 
-**5 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gmon/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon)
+**4 open jobs** · updated 2027-01-01 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gmon/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon)
 
 [← All categories](../../README.md)
 
@@ -13,5 +13,4 @@ Defensive security roles that mention GMON.
 | [AI/ML Security Engineer](https://blueteamjobs.com/job/ai-ml-security-engineer-age-solutions-0a9hbt/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon) | AGE Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Fort Meade, MD | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-27 |
 | [Cybersecurity Engineer (UAM)](https://blueteamjobs.com/job/cybersecurity-engineer-uam-horizon-industries-j233bq/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon) | Horizon Industries | [Security Engineer](../../jobs/roles/security-engineer.md) | Columbus, OH | [Mid level](../../jobs/levels/mid-level.md) | $155k–$165k/yr | 2026-10-27 |
 | [Cyber Security Incident Response Analyst – Intermediate](https://blueteamjobs.com/job/cyber-security-incident-response-analyst-intermediate-agile-defense-m8pdhr/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon) | Agile Defense | [Incident Responder](../../jobs/roles/incident-responder.md) | Fort Huachuca, AZ | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-01-26 |
-| [Cyber Security Incident Handler - Associate](https://blueteamjobs.com/job/cyber-security-incident-handler-associate-agile-defense-egz41g/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gmon) | Agile Defense | [Incident Responder](../../jobs/roles/incident-responder.md) | Fort Huachuca, AZ | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-01-26 |
 

@@ -3,12 +3,13 @@
 
 Defensive security roles that require a TS/SCI clearance.
 
-**67 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/ts-sci/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci)
+**68 open jobs** · updated 2027-01-01 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/clearance/ts-sci/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Senior Cyber Risk Assessment Analyst](https://blueteamjobs.com/job/senior-cyber-risk-assessment-analyst-computer-world-services-dn8ayy/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci) | Computer World Services | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Fort Meade, MD | [Senior](../../jobs/levels/senior.md) | $95k–$115k/yr | 2026-12-31 |
 | [Cyber Threat Analyst](https://blueteamjobs.com/job/cyber-threat-analyst-skyepoint-decisions-4jrh02/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci) | SkyePoint Decisions | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Rosslyn, VA | [Mid level](../../jobs/levels/mid-level.md) | $120k–$132k/yr | 2026-12-30 |
 | [Security Engineer](https://blueteamjobs.com/job/security-engineer-two-six-technologies-vky0bc/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci) | Two Six Technologies | [Security Engineer](../../jobs/roles/security-engineer.md) | Arlington, VA | [Mid level](../../jobs/levels/mid-level.md) | $140k–$185k/yr | 2026-12-30 |
 | [Information Systems Security Engineer (ISSE)](https://blueteamjobs.com/job/information-systems-security-engineer-isse-anavation-2akf4f/?utm_source=github&utm_medium=job_list&utm_campaign=clearance-ts-sci) | AnaVation | [Security Engineer](../../jobs/roles/security-engineer.md) | San Antonio, TX | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-16 |

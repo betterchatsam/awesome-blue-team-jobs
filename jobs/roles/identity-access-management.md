@@ -3,15 +3,15 @@
 
 Open Identity and Access Management (IAM) roles at defensive security teams.
 
-**34 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/identity-access-management/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management)
+**34 open jobs** · updated 2027-01-01 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/identity-access-management/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management)
 
 [← All categories](../../README.md)
 
 | Job | Company | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [SailPoint Developer](https://blueteamjobs.com/job/sailpoint-developer-accenture-federal-services-m20tkf/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | Accenture Federal Services | Fort Belvoir, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-30 |
-| [SailPoint Engineer Mid](https://blueteamjobs.com/job/sailpoint-engineer-mid-9th-way-insignia-s36kcy/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | 9th Way Insignia | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-21 |
-| [CyberArk Engineer Mid](https://blueteamjobs.com/job/cyberark-engineer-mid-9th-way-insignia-c83811/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | 9th Way Insignia | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-21 |
+| [Mid-Level SailPoint Engineer](https://blueteamjobs.com/job/mid-level-sailpoint-engineer-9th-way-insignia-s36kcy/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | 9th Way Insignia | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-21 |
+| [Mid-Level CyberArk Engineer](https://blueteamjobs.com/job/mid-level-cyberark-engineer-9th-way-insignia-c83811/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | 9th Way Insignia | Washington, DC | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-21 |
 | [Associate IGA Engineer (Remote in the US)](https://blueteamjobs.com/job/associate-iga-engineer-remote-in-the-us-guidepoint-security-pzd67h/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | GuidePoint Security | Remote | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-12-16 |
 | [Consultant II, SailPoint](https://blueteamjobs.com/job/consultant-ii-sailpoint-cyderes-1rhcsd/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | Cyderes | (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-11 |
 | [Staff Security Engineer, IAM](https://blueteamjobs.com/job/staff-security-engineer-iam-gitlab-p1b86f/?utm_source=github&utm_medium=job_list&utm_campaign=role-identity-access-management) | GitLab | Remote (United States) | [Senior](../../jobs/levels/senior.md) | $168k–$238k/yr | 2026-12-07 |

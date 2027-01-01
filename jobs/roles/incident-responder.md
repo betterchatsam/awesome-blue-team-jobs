@@ -3,7 +3,7 @@
 
 Open Incident Responder roles at defensive security teams.
 
-**40 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/incident-responder/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder)
+**39 open jobs** · updated 2027-01-01 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/incident-responder/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder)
 
 [← All categories](../../README.md)
 
@@ -30,8 +30,8 @@ Open Incident Responder roles at defensive security teams.
 | [Security Incident Manager](https://blueteamjobs.com/job/security-incident-manager-instacart-3bmg9z/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Instacart | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | CA$136k–CA$144k/yr | 2026-11-12 |
 | [Senior Cyber Security Incident Response Analyst](https://blueteamjobs.com/job/senior-cyber-security-incident-response-analyst-agile-defense-j1f4ff/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Agile Defense | Fort Huachuca, AZ | [Senior](../../jobs/levels/senior.md) | $89k–$91k/yr | 2026-11-09 |
 | [Incident Response Specialist](https://blueteamjobs.com/job/incident-response-specialist-anavation-7mc2vd/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | AnaVation | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) | $89k–$196k/yr | 2026-10-14 |
-| [Incident Response Analyst Senior](https://blueteamjobs.com/job/incident-response-analyst-senior-accenture-federal-services-pb24cp/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Accenture Federal Services | Leesburg, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-10-12 |
 | [Cyber Incident Response Analyst](https://blueteamjobs.com/job/cyber-incident-response-analyst-accenture-federal-services-ehjqhq/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Accenture Federal Services | Leesburg, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-10-12 |
+| [Incident Response Analyst Senior](https://blueteamjobs.com/job/incident-response-analyst-senior-accenture-federal-services-eqn32k/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Accenture Federal Services | Leesburg, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-10-09 |
 | [Technical Escalation & Incident Response Engineer](https://blueteamjobs.com/job/technical-escalation-and-incident-response-engineer-wiz-bj51gy/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Wiz | New York, NY | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-09-30 |
 | [Staff Cybersecurity Specialist – Incident Response (BE)](https://blueteamjobs.com/job/staff-cybersecurity-specialist-incident-response-be-eye-security-j23z9z/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Eye Security | Remote (Belgium) | [Senior](../../jobs/levels/senior.md) |  | 2026-09-30 |
 | [Staff Cybersecurity Specialist – Incident Response (DE)](https://blueteamjobs.com/job/staff-cybersecurity-specialist-incident-response-de-eye-security-19myty/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Eye Security | Remote (Germany) | [Senior](../../jobs/levels/senior.md) |  | 2026-09-30 |
@@ -48,5 +48,4 @@ Open Incident Responder roles at defensive security teams.
 | [Staff Cybersecurity Specialist – Incident Response (NL)](https://blueteamjobs.com/job/staff-cybersecurity-specialist-incident-response-nl-eye-security-2d1pg6/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Eye Security | Remote (Netherlands) | [Senior](../../jobs/levels/senior.md) |  | 2026-06-04 |
 | [Incident Response Team Lead (CBP)](https://blueteamjobs.com/job/incident-response-team-lead-cbp-agile-defense-a5rge7/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Agile Defense | Reston, VA (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) | $155k–$180k/yr | 2026-02-19 |
 | [Cyber Security Incident Response Analyst – Intermediate](https://blueteamjobs.com/job/cyber-security-incident-response-analyst-intermediate-agile-defense-m8pdhr/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Agile Defense | Fort Huachuca, AZ | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-01-26 |
-| [Cyber Security Incident Handler - Associate](https://blueteamjobs.com/job/cyber-security-incident-handler-associate-agile-defense-egz41g/?utm_source=github&utm_medium=job_list&utm_campaign=role-incident-responder) | Agile Defense | Fort Huachuca, AZ | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-01-26 |
 

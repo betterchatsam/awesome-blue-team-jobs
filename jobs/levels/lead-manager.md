@@ -3,7 +3,7 @@
 
 Lead / manager defensive security roles.
 
-**98 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager)
+**97 open jobs** · updated 2027-01-01 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager)
 
 [← All categories](../../README.md)
 
@@ -31,7 +31,6 @@ Lead / manager defensive security roles.
 | [Head of GSOC](https://blueteamjobs.com/job/head-of-gsoc-anthropic-71mhk6/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Anthropic | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Remote (New York, NY) | [Lead / manager](../../jobs/levels/lead-manager.md) | $280k–$340k/yr | 2026-12-10 |
 | [Manager, Threat Intelligence Analysis](https://blueteamjobs.com/job/manager-threat-intelligence-analysis-dragos-b0rd3a/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Dragos | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | United States | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-09 |
 | [Security Risk Management Operations Lead, Third Party Program](https://blueteamjobs.com/job/security-risk-management-operations-lead-third-party-program-affirm-6dgpx3/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Affirm | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $165k–$225k/yr | 2026-12-08 |
-| [Security Risk Management Operations Lead, Third Party Program](https://blueteamjobs.com/job/security-risk-management-operations-lead-third-party-program-affirm-f6dcyg/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Affirm | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $133k–$183k/yr | 2026-12-08 |
 | [Cybersecurity Engineering Lead (R-00283)](https://blueteamjobs.com/job/cybersecurity-engineering-lead-r-00283-true-zero-technologies-xwks15/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | True Zero Technologies | [Security Engineer](../../jobs/roles/security-engineer.md) | Washington, DC (Hybrid) | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-06 |
 | [SOC Watch Technical Manager, Day Shift - Weekends](https://blueteamjobs.com/job/soc-watch-technical-manager-day-shift-weekends-agile-defense-1wye02/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Agile Defense | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $135k–$165k/yr | 2026-12-04 |
 | [SOC Watch Technical Manager, Night Shift - Weekends](https://blueteamjobs.com/job/soc-watch-technical-manager-night-shift-weekends-agile-defense-yc1mnn/?utm_source=github&utm_medium=job_list&utm_campaign=level-lead-manager) | Agile Defense | [Security Operations Leadership](../../jobs/roles/security-operations-manager.md) | Remote | [Lead / manager](../../jobs/levels/lead-manager.md) | $135k–$165k/yr | 2026-12-04 |

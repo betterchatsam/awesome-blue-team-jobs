@@ -3,7 +3,7 @@
 
 Defensive security roles based in Singapore, including hybrid and remote roles tied to it.
 
-**5 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-sg)
+**5 open jobs** · updated 2027-01-01 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-sg)
 
 [← All categories](../../README.md)
 

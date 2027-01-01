@@ -3,7 +3,7 @@
 
 Defensive security roles that mention GSEC.
 
-**21 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gsec/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec)
+**20 open jobs** · updated 2027-01-01 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/gsec/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec)
 
 [← All categories](../../README.md)
 
@@ -29,5 +29,4 @@ Defensive security roles that mention GSEC.
 | [SCI Cleared SOC Chief (R-00159)](https://blueteamjobs.com/job/sci-cleared-soc-chief-r-00159-true-zero-technologies-m70b21/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | True Zero Technologies | [SOC Analyst](../../jobs/roles/soc-analyst.md) |  | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-05-14 |
 | [Security Analyst - Tier 3](https://blueteamjobs.com/job/security-analyst-tier-3-seven-ai-r2rc7y/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Seven AI | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Boston, MA (Hybrid) | [Senior](../../jobs/levels/senior.md) | $140k–$152k/yr | 2026-02-09 |
 | [Cyber Security Incident Response Analyst – Intermediate](https://blueteamjobs.com/job/cyber-security-incident-response-analyst-intermediate-agile-defense-m8pdhr/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Agile Defense | [Incident Responder](../../jobs/roles/incident-responder.md) | Fort Huachuca, AZ | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-01-26 |
-| [Cyber Security Incident Handler - Associate](https://blueteamjobs.com/job/cyber-security-incident-handler-associate-agile-defense-egz41g/?utm_source=github&utm_medium=job_list&utm_campaign=cert-gsec) | Agile Defense | [Incident Responder](../../jobs/roles/incident-responder.md) | Fort Huachuca, AZ | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-01-26 |
 

@@ -3,7 +3,7 @@
 
 Defensive security roles that mention CCSP.
 
-**34 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccsp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp)
+**34 open jobs** · updated 2027-01-01 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ccsp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ccsp)
 
 [← All categories](../../README.md)
 

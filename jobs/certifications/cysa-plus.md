@@ -3,7 +3,7 @@
 
 Defensive security roles that mention CySA+.
 
-**40 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cysa-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus)
+**39 open jobs** · updated 2027-01-01 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cysa-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus)
 
 [← All categories](../../README.md)
 
@@ -47,6 +47,5 @@ Defensive security roles that mention CySA+.
 | [Vulnerability Assessment Analyst](https://blueteamjobs.com/job/vulnerability-assessment-analyst-accenture-federal-services-wftgfv/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | Accenture Federal Services | [Vulnerability Management](../../jobs/roles/vulnerability-management.md) | Columbia, MD | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-08 |
 | [Cloud Security Engineer](https://blueteamjobs.com/job/cloud-security-engineer-guidepoint-security-f2scen/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | GuidePoint Security | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-08 |
 | [Cyber Security Incident Response Analyst – Intermediate](https://blueteamjobs.com/job/cyber-security-incident-response-analyst-intermediate-agile-defense-m8pdhr/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | Agile Defense | [Incident Responder](../../jobs/roles/incident-responder.md) | Fort Huachuca, AZ | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-01-26 |
-| [Cyber Security Incident Handler - Associate](https://blueteamjobs.com/job/cyber-security-incident-handler-associate-agile-defense-egz41g/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | Agile Defense | [Incident Responder](../../jobs/roles/incident-responder.md) | Fort Huachuca, AZ | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-01-26 |
 | [SOC Analyst - L3](https://blueteamjobs.com/job/soc-analyst-l3-fivesky-h3bkzk/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cysa-plus) | Fivesky | [SOC Analyst](../../jobs/roles/soc-analyst.md) |  | [Senior](../../jobs/levels/senior.md) |  | 2025-10-29 |
 

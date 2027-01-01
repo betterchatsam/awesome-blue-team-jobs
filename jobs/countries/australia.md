@@ -3,7 +3,7 @@
 
 Defensive security roles based in Australia, including hybrid and remote roles tied to it.
 
-**4 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-au)
+**3 open jobs** · updated 2027-01-01 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/?utm_source=github&utm_medium=job_list&utm_campaign=country-au)
 
 [← All categories](../../README.md)
 
@@ -12,5 +12,4 @@ Defensive security roles based in Australia, including hybrid and remote roles t
 | [Associate Principal Incident Responder - Australia](https://blueteamjobs.com/job/associate-principal-incident-responder-australia-dragos-8g9nvc/?utm_source=github&utm_medium=job_list&utm_campaign=country-au) | Dragos | [Incident Responder](../../jobs/roles/incident-responder.md) | Australia | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-12-29 |
 | [Threat Intelligence Analyst](https://blueteamjobs.com/job/threat-intelligence-analyst-recorded-future-wre02w/?utm_source=github&utm_medium=job_list&utm_campaign=country-au) | Recorded Future | [Threat Intelligence (CTI) Analyst](../../jobs/roles/threat-intelligence-analyst.md) | Australia | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-22 |
 | [Security Operations Analyst](https://blueteamjobs.com/job/security-operations-analyst-huntress-4r0kqz/?utm_source=github&utm_medium=job_list&utm_campaign=country-au) | Huntress | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Australia | [Mid level](../../jobs/levels/mid-level.md) | A$110k–A$140k/yr | 2026-12-07 |
-| [Cyber Security Engineer](https://blueteamjobs.com/job/cyber-security-engineer-recorded-future-073v1p/?utm_source=github&utm_medium=job_list&utm_campaign=country-au) | Recorded Future | [Security Engineer](../../jobs/roles/security-engineer.md) | Australia | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-04 |
 

@@ -3,7 +3,7 @@
 
 Defensive security roles that mention SSCP.
 
-**21 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/sscp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp)
+**20 open jobs** · updated 2027-01-01 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/sscp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp)
 
 [← All categories](../../README.md)
 
@@ -29,5 +29,4 @@ Defensive security roles that mention SSCP.
 | [Senior Cybersecurity Engineer](https://blueteamjobs.com/job/senior-cybersecurity-engineer-dark-wolf-solutions-z7m1zn/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Dark Wolf Solutions | [Security Engineer](../../jobs/roles/security-engineer.md) | Alexandria, VA | [Senior](../../jobs/levels/senior.md) |  | 2026-07-15 |
 | [Cloud Security Engineer](https://blueteamjobs.com/job/cloud-security-engineer-guidepoint-security-f2scen/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | GuidePoint Security | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Reston, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-07-08 |
 | [Cyber Security Incident Response Analyst – Intermediate](https://blueteamjobs.com/job/cyber-security-incident-response-analyst-intermediate-agile-defense-m8pdhr/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Agile Defense | [Incident Responder](../../jobs/roles/incident-responder.md) | Fort Huachuca, AZ | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-01-26 |
-| [Cyber Security Incident Handler - Associate](https://blueteamjobs.com/job/cyber-security-incident-handler-associate-agile-defense-egz41g/?utm_source=github&utm_medium=job_list&utm_campaign=cert-sscp) | Agile Defense | [Incident Responder](../../jobs/roles/incident-responder.md) | Fort Huachuca, AZ | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-01-26 |
 

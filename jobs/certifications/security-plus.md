@@ -3,7 +3,7 @@
 
 Defensive security roles that mention Security+.
 
-**74 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/security-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus)
+**73 open jobs** · updated 2027-01-01 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/security-plus/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus)
 
 [← All categories](../../README.md)
 
@@ -76,7 +76,6 @@ Defensive security roles that mention Security+.
 | [Network Security Administrator II - Palo Alto Firewall Specialist](https://blueteamjobs.com/job/network-security-administrator-ii-palo-alto-firewall-specialist-digital-hands-8ap48d/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus) | Digital Hands | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote (Tampa, FL) | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-02-09 |
 | [RMF Analyst and Information Consultant (R-00114)](https://blueteamjobs.com/job/rmf-analyst-and-information-consultant-r-00114-true-zero-technologies-d6f4w1/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus) | True Zero Technologies | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Remote | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-01-27 |
 | [Cyber Security Incident Response Analyst – Intermediate](https://blueteamjobs.com/job/cyber-security-incident-response-analyst-intermediate-agile-defense-m8pdhr/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus) | Agile Defense | [Incident Responder](../../jobs/roles/incident-responder.md) | Fort Huachuca, AZ | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-01-26 |
-| [Cyber Security Incident Handler - Associate](https://blueteamjobs.com/job/cyber-security-incident-handler-associate-agile-defense-egz41g/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus) | Agile Defense | [Incident Responder](../../jobs/roles/incident-responder.md) | Fort Huachuca, AZ | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-01-26 |
 | [Information System Security Officer (ISSO)](https://blueteamjobs.com/job/information-system-security-officer-isso-accenture-federal-services-20c3n9/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus) | Accenture Federal Services | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Cincinnati, OH | [Mid level](../../jobs/levels/mid-level.md) |  | 2025-11-04 |
 | [SOC Analyst - L3](https://blueteamjobs.com/job/soc-analyst-l3-fivesky-h3bkzk/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus) | Fivesky | [SOC Analyst](../../jobs/roles/soc-analyst.md) |  | [Senior](../../jobs/levels/senior.md) |  | 2025-10-29 |
 | [Sr. Network Security Engineer](https://blueteamjobs.com/job/sr-network-security-engineer-xai-v7pn9h/?utm_source=github&utm_medium=job_list&utm_campaign=cert-security-plus) | xAI | [Security Engineer](../../jobs/roles/security-engineer.md) | Austin, TX | [Senior](../../jobs/levels/senior.md) | $152k–$258k/yr | 2025-07-28 |

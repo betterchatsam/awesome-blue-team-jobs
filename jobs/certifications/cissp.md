@@ -3,12 +3,13 @@
 
 Defensive security roles that mention CISSP.
 
-**135 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cissp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp)
+**136 open jobs** · updated 2027-01-01 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/cissp/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp)
 
 [← All categories](../../README.md)
 
 | Job | Company | Role | Location | Level | Pay | Posted |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Senior Cyber Risk Assessment Analyst](https://blueteamjobs.com/job/senior-cyber-risk-assessment-analyst-computer-world-services-dn8ayy/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | Computer World Services | [Governance, Risk and Compliance (GRC)](../../jobs/roles/grc.md) | Fort Meade, MD | [Senior](../../jobs/levels/senior.md) | $95k–$115k/yr | 2026-12-31 |
 | [SailPoint Developer](https://blueteamjobs.com/job/sailpoint-developer-accenture-federal-services-m20tkf/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | Accenture Federal Services | [Identity and Access Management (IAM)](../../jobs/roles/identity-access-management.md) | Fort Belvoir, VA | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-12-30 |
 | [Security Analyst](https://blueteamjobs.com/job/security-analyst-anavation-z5prjk/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | AnaVation | [SOC Analyst](../../jobs/roles/soc-analyst.md) | Quantico, VA | [Mid level](../../jobs/levels/mid-level.md) | $72k–$181k/yr | 2026-12-29 |
 | [Senior Security Engineer](https://blueteamjobs.com/job/senior-security-engineer-ahead-9qwdz6/?utm_source=github&utm_medium=job_list&utm_campaign=cert-cissp) | AHEAD | [Security Engineer](../../jobs/roles/security-engineer.md) | Remote (United States) | [Senior](../../jobs/levels/senior.md) | $135k–$165k/yr | 2026-12-23 |

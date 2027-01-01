@@ -3,7 +3,7 @@
 
 Defensive security roles that mention CEH.
 
-**29 open jobs** · updated 2026-12-31 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ceh/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh)
+**28 open jobs** · updated 2027-01-01 · [see them on BlueTeamJobs](https://blueteamjobs.com/jobs/certification/ceh/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh)
 
 [← All categories](../../README.md)
 
@@ -35,7 +35,6 @@ Defensive security roles that mention CEH.
 | [AWS Cloud Security Engineer (Top Secret)](https://blueteamjobs.com/job/aws-cloud-security-engineer-top-secret-ultraviolet-cyber-jcj6s8/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | UltraViolet Cyber | [Cloud Security Engineer](../../jobs/roles/cloud-security-engineer.md) | Springfield, VA (Hybrid) | [Mid level](../../jobs/levels/mid-level.md) | $150k–$180k/yr | 2026-06-11 |
 | [SCI Cleared SOC Chief (R-00159)](https://blueteamjobs.com/job/sci-cleared-soc-chief-r-00159-true-zero-technologies-m70b21/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | True Zero Technologies | [SOC Analyst](../../jobs/roles/soc-analyst.md) |  | [Lead / manager](../../jobs/levels/lead-manager.md) |  | 2026-05-14 |
 | [Cyber Security Incident Response Analyst – Intermediate](https://blueteamjobs.com/job/cyber-security-incident-response-analyst-intermediate-agile-defense-m8pdhr/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | Agile Defense | [Incident Responder](../../jobs/roles/incident-responder.md) | Fort Huachuca, AZ | [Mid level](../../jobs/levels/mid-level.md) |  | 2026-01-26 |
-| [Cyber Security Incident Handler - Associate](https://blueteamjobs.com/job/cyber-security-incident-handler-associate-agile-defense-egz41g/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | Agile Defense | [Incident Responder](../../jobs/roles/incident-responder.md) | Fort Huachuca, AZ | [Entry level](../../jobs/levels/entry-level.md) |  | 2026-01-26 |
 | [Senior Security Engineer, AI](https://blueteamjobs.com/job/senior-security-engineer-ai-justworks-zpepv9/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | Justworks | [Security Engineer](../../jobs/roles/security-engineer.md) | New York, NY | [Senior](../../jobs/levels/senior.md) |  | 2025-06-13 |
 | [Threat Hunter / Security Analyst](https://blueteamjobs.com/job/threat-hunter-security-analyst-galvanick-jdd7td/?utm_source=github&utm_medium=job_list&utm_campaign=cert-ceh) | Galvanick | [Threat Hunter](../../jobs/roles/threat-hunter.md) | Seattle, WA | [Mid level](../../jobs/levels/mid-level.md) |  | 2024-03-29 |
 
